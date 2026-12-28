@@ -1,0 +1,12 @@
+a: eps=+1 start (-395, 230): least period 7120206, odd steps 3560103, least norm 170975 (start norm 170975), greatest norm 4003 bits; ||u alpha|| = 0.000555103 ; 1/(4 sqrt u) = 0.000132498 ; conjectured cut holds: False
+a: eps=-1 start (381, -136): least period 2760754, odd steps 1380377, least norm 130337 (start norm 130337), greatest norm 2797 bits; ||u alpha|| = 0.000342617 ; 1/(4 sqrt u) = 0.000212785 ; conjectured cut holds: False
+b: eps=+1 ideal (sqrt-7), 7: classes seen 7 of 7; largest |r P - 1| = 0.0468 ; sampling scale sqrt(r/#words) = 0.0062
+b: eps=+1 ideal (3), 9: classes seen 9 of 9; largest |r P - 1| = 0.0041 ; sampling scale sqrt(r/#words) = 0.0070
+b: eps=+1 ideal (1+2tau), 11: classes seen 11 of 11; largest |r P - 1| = 0.0027 ; sampling scale sqrt(r/#words) = 0.0077
+b: eps=+1 ideal (3+2tau), 23: classes seen 23 of 23; largest |r P - 1| = 0.0269 ; sampling scale sqrt(r/#words) = 0.0112
+b: eps=+1 ideal (5), 25: classes seen 25 of 25; largest |r P - 1| = 0.0054 ; sampling scale sqrt(r/#words) = 0.0116
+b: eps=-1 ideal (sqrt-7), 7: classes seen 7 of 7; largest |r P - 1| = 0.0052 ; sampling scale sqrt(r/#words) = 0.0062
+b: eps=-1 ideal (3), 9: classes seen 9 of 9; largest |r P - 1| = 0.0004 ; sampling scale sqrt(r/#words) = 0.0070
+b: eps=-1 ideal (1+2tau), 11: classes seen 11 of 11; largest |r P - 1| = 0.1226 ; sampling scale sqrt(r/#words) = 0.0077
+b: eps=-1 ideal (3+2tau), 23: classes seen 23 of 23; largest |r P - 1| = 0.0031 ; sampling scale sqrt(r/#words) = 0.0112
+b: eps=-1 ideal (5), 25: classes seen 25 of 25; largest |r P - 1| = 0.0110 ; sampling scale sqrt(r/#words) = 0.0116

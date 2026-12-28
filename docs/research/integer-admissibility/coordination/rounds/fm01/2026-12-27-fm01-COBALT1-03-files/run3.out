@@ -1,0 +1,72 @@
+eps=+1 m=18 v=9  N(F)=50575 N(G)=998001  primitive necklaces P=252085716  halves of weight v: 48620
+  F: rooted words with F | c_W: 176400 ; proper powers among them: 0 ; primitive necklaces: 4900 (rem 0) ; uniform P/N: 4984.39 ; ratio 0.9831
+  F, equal cut, sum event: ordered pairs 49698 (diagonal removed: 0) ; uniform K^2/N: 46740.6 ; ratio 1.0633
+    N(q): count: 2:3068 4:7004 8:10554 14:1558 16:4024 18:1534 22:3318 28:3330 32:2062 36:1526 44:2872 46:1024 50:164 56:672 ... (72 values, largest 522)
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.087 0.924 2.662 7.062 17.026 35.727 114.075
+  G: rooted words with G | c_W: 49484 ; proper powers among them: 48620 ; primitive necklaces: 24 (rem 0) ; uniform P/N: 252.59 ; ratio 0.0950
+  G, equal cut, difference event: ordered pairs 104 (diagonal removed: 48620) ; uniform K^2/N: 2368.6 ; ratio 0.0439
+    N(q): count: 2:18 4:36 8:46 16:4
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.004 0.047 0.135 0.358 0.863 1.811 5.781
+eps=-1 m=18 v=9  N(F)=998001 N(G)=50575  primitive necklaces P=252085716  halves of weight v: 48620
+  F: rooted words with F | c_W: 9372 ; proper powers among them: 12 ; primitive necklaces: 260 (rem 0) ; uniform P/N: 252.59 ; ratio 1.0293
+  F, equal cut, sum event: ordered pairs 1342 (diagonal removed: 0) ; uniform K^2/N: 2368.6 ; ratio 0.5666
+    N(q): count: 2:464 4:628 8:202 14:6 16:18 18:10 22:6 28:2 32:2 44:2 50:2
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.012 0.124 0.339 0.895 2.194 4.808 17.695
+  G: rooted words with G | c_W: 217964 ; proper powers among them: 48620 ; primitive necklaces: 4704 (rem 0) ; uniform P/N: 4984.39 ; ratio 0.9437
+  G, equal cut, difference event: ordered pairs 41092 (diagonal removed: 48620) ; uniform K^2/N: 46740.6 ; ratio 0.8792
+    N(q): count: 2:276 4:1188 8:3768 14:1252 16:3872 18:390 22:2050 28:1774 32:3876 36:146 44:434 46:750 50:638 56:2952 ... (145 values, largest 2494)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.235 2.456 6.689 17.663 43.285 94.875 349.183
+eps=+1 m=20 v=10  N(F)=2751903 N(G)=1442401  primitive necklaces P=3446158600  halves of weight v: 184756
+  F: rooted words with F | c_W: 44600 ; proper powers among them: 0 ; primitive necklaces: 1115 (rem 0) ; uniform P/N: 1252.28 ; ratio 0.8904
+  F, equal cut, sum event: ordered pairs 8974 (diagonal removed: 0) ; uniform K^2/N: 12404.1 ; ratio 0.7235
+    N(q): count: 2:3354 4:2448 8:2918 14:56 16:84 18:12 22:68 28:28 32:2 46:4
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.007 0.079 0.234 0.636 1.527 3.224 10.991
+  G: rooted words with G | c_W: 252580 ; proper powers among them: 184820 ; primitive necklaces: 1694 (rem 0) ; uniform P/N: 2389.18 ; ratio 0.7090
+  G, equal cut, difference event: ordered pairs 17650 (diagonal removed: 184756) ; uniform K^2/N: 23665.2 ; ratio 0.7458
+    N(q): count: 2:1606 4:3358 8:8356 14:534 16:2574 18:174 22:140 28:62 32:802 36:6 44:4 46:6 56:10 64:6 ... (17 values, largest 88)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.014 0.152 0.447 1.213 2.913 6.152 20.970
+eps=-1 m=20 v=10  N(F)=2751903 N(G)=1442401  primitive necklaces P=3446158600  halves of weight v: 184756
+  F: rooted words with F | c_W: 50200 ; proper powers among them: 0 ; primitive necklaces: 1255 (rem 0) ; uniform P/N: 1252.28 ; ratio 1.0022
+  F, equal cut, sum event: ordered pairs 10678 (diagonal removed: 0) ; uniform K^2/N: 12404.1 ; ratio 0.8608
+    N(q): count: 2:894 4:2892 8:3538 14:1024 16:440 18:124 22:228 28:820 32:214 36:120 44:54 46:28 50:16 56:48 ... (26 values, largest 158)
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.016 0.171 0.486 1.362 3.553 8.112 32.133
+  G: rooted words with G | c_W: 245060 ; proper powers among them: 184820 ; primitive necklaces: 1506 (rem 0) ; uniform P/N: 2389.18 ; ratio 0.6303
+  G, equal cut, difference event: ordered pairs 12832 (diagonal removed: 184756) ; uniform K^2/N: 23665.2 ; ratio 0.5422
+    N(q): count: 2:450 4:1164 8:4214 14:684 16:2802 18:192 22:348 28:302 32:1516 36:12 44:58 46:128 50:32 56:92 ... (41 values, largest 296)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.031 0.326 0.928 2.599 6.778 15.478 61.305
+eps=+1 m=22 v=11  N(F)=16622767 N(G)=154449  primitive necklaces P=47820414961  halves of weight v: 705432
+  F: rooted words with F | c_W: 101464 ; proper powers among them: 0 ; primitive necklaces: 2306 (rem 0) ; uniform P/N: 2876.80 ; ratio 0.8016
+  F, equal cut, sum event: ordered pairs 11656 (diagonal removed: 0) ; uniform K^2/N: 29936.9 ; ratio 0.3894
+    N(q): count: 2:4434 4:4044 8:2874 14:36 16:70 18:14 22:118 28:54 32:2 36:2 44:6 46:2
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.005 0.054 0.160 0.453 1.132 2.484 9.232
+  G: rooted words with G | c_W: 14110560 ; proper powers among them: 705432 ; primitive necklaces: 304662 (rem 0) ; uniform P/N: 309619.45 ; ratio 0.9840
+  G, equal cut, difference event: ordered pairs 3063016 (diagonal removed: 705432) ; uniform K^2/N: 3221997.6 ; ratio 0.9507
+    N(q): count: 2:16790 4:39176 8:114456 14:44596 16:116882 18:19530 22:43956 28:43518 32:207470 36:18226 44:33698 46:40156 50:35916 56:69988 ... (796 values, largest 12716)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.524 5.768 17.258 48.802 121.829 267.311 993.641
+eps=-1 m=22 v=11  N(F)=154449 N(G)=16622767  primitive necklaces P=47820414961  halves of weight v: 705432
+  F: rooted words with F | c_W: 13625832 ; proper powers among them: 0 ; primitive necklaces: 309678 (rem 0) ; uniform P/N: 309619.45 ; ratio 1.0002
+  F, equal cut, sum event: ordered pairs 3208524 (diagonal removed: 0) ; uniform K^2/N: 3221997.6 ; ratio 0.9958
+    N(q): count: 2:9428 4:31990 8:54552 14:19370 16:37434 18:11894 22:28714 28:60374 32:37600 36:37576 44:83924 46:35022 50:20264 56:37332 ... (1930 values, largest 65368)
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 1.225 12.996 37.028 105.198 284.152 674.621 2833.319
+  G: rooted words with G | c_W: 762940 ; proper powers among them: 705432 ; primitive necklaces: 1307 (rem 0) ; uniform P/N: 2876.80 ; ratio 0.4543
+  G, equal cut, difference event: ordered pairs 8312 (diagonal removed: 705432) ; uniform K^2/N: 29936.9 ; ratio 0.2777
+    N(q): count: 2:534 4:1336 8:3756 14:336 16:1334 18:90 22:278 28:92 32:322 36:4 44:14 46:22 50:14 56:26 ... (25 values, largest 134)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.011 0.121 0.344 0.977 2.640 6.268 26.326
+eps=+1 m=24 v=12  N(F)=31312575 N(G)=35796289  primitive necklaces P=671825020128  halves of weight v: 2704156
+  F: rooted words with F | c_W: 1078576 ; proper powers among them: 112 ; primitive necklaces: 22468 (rem 0) ; uniform P/N: 21455.44 ; ratio 1.0472
+  F, equal cut, sum event: ordered pairs 182688 (diagonal removed: 0) ; uniform K^2/N: 233531.1 ; ratio 0.7823
+    N(q): count: 2:41142 4:66354 8:52454 14:1714 16:4464 18:1640 22:6292 28:3464 32:1092 36:586 44:1932 46:212 50:84 56:220 ... (40 values, largest 400)
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.011 0.115 0.342 0.988 2.604 6.044 24.547
+  G: rooted words with G | c_W: 3064828 ; proper powers among them: 2704156 ; primitive necklaces: 7514 (rem 0) ; uniform P/N: 18768.01 ; ratio 0.4004
+  G, equal cut, difference event: ordered pairs 48398 (diagonal removed: 2704156) ; uniform K^2/N: 204279.8 ; ratio 0.2369
+    N(q): count: 2:4562 4:12234 8:20116 14:3954 16:3854 18:616 22:290 28:594 32:1392 36:36 44:50 46:74 50:124 56:106 ... (32 values, largest 344)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.009 0.101 0.299 0.865 2.278 5.287 21.473
+eps=-1 m=24 v=12  N(F)=31312575 N(G)=35796289  primitive necklaces P=671825020128  halves of weight v: 2704156
+  F: rooted words with F | c_W: 1159280 ; proper powers among them: 224 ; primitive necklaces: 24147 (rem 0) ; uniform P/N: 21455.44 ; ratio 1.1254
+  F, equal cut, sum event: ordered pairs 204074 (diagonal removed: 0) ; uniform K^2/N: 233531.1 ; ratio 0.8739
+    N(q): count: 2:32272 4:59436 8:44206 14:7040 16:10220 18:3938 22:9728 28:11806 32:3194 36:3624 44:4552 46:1096 50:678 56:1144 ... (82 values, largest 1192)
+    N(c_U)/N(F) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.030 0.312 0.888 2.497 6.678 15.970 70.068
+  G: rooted words with G | c_W: 3287788 ; proper powers among them: 2704156 ; primitive necklaces: 12159 (rem 0) ; uniform P/N: 18768.01 ; ratio 0.6479
+  G, equal cut, difference event: ordered pairs 94328 (diagonal removed: 2704156) ; uniform K^2/N: 204279.8 ; ratio 0.4618
+    N(q): count: 2:3658 4:12042 8:31898 14:5012 16:15450 18:1512 22:6256 28:2238 32:5802 36:54 44:560 46:1078 50:414 56:2636 ... (60 values, largest 596)
+    N(c_U)/N(G) quantiles 1%,10%,25%,50%,75%,90%,99%: 0.026 0.273 0.777 2.184 5.841 13.970 61.292

@@ -1,0 +1,16 @@
+eps=+1 m=26 v=13 K=10400600  mean N(c_U)=3.846e+08  N(mean c_U)=2.656e+06  difference event
+  d=3 norm 9: pairs 12019155157176 ; uniform 12019163328822.2 ; ratio 1.0000 ; mean N(xi) 8.488e+07 ; classes occupied 9 of 9
+  d=53 norm 2809: pairs 38501833062 ; uniform 38509245268.6 ; ratio 0.9998 ; mean N(xi) 2.72e+05 ; classes occupied 2809 of 2809
+  d=103 norm 10609: pairs 10190363424 ; uniform 10196292766.5 ; ratio 0.9994 ; mean N(xi) 7.201e+04 ; classes occupied 10609 of 10609
+  d=159 norm 25281: pairs 4274127922 ; uniform 4278805029.8 ; ratio 0.9989 ; mean N(xi) 3.022e+04 ; classes occupied 25281 of 25281
+  d=309 norm 95481: pairs 1129664010 ; uniform 1132921418.5 ; ratio 0.9971 ; mean N(xi) 8001 ; classes occupied 95481 of 95481
+  d=5459 norm 29800681: pairs 2530366 ; uniform 3629865.7 ; ratio 0.6971 ; mean N(xi) 25.63 ; classes occupied 9203296 of 29800681
+  d=16377 norm 268206129: pairs 41004 ; uniform 403318.4 ; ratio 0.1017 ; mean N(xi) 2.848 ; classes occupied 10380098 of 268206129
+eps=-1 m=26 v=13 K=10400600  mean N(c_U)=1.039e+09  N(mean c_U)=3.723e+07  sum event
+  d=3 norm 9: pairs 12019164484360 ; uniform 12019164484444.4 ; ratio 1.0000 ; mean N(xi) 2.392e+08 ; classes occupied 9 of 9
+  d=53 norm 2809: pairs 38510272136 ; uniform 38509248971.2 ; ratio 1.0000 ; mean N(xi) 7.664e+05 ; classes occupied 2809 of 2809
+  d=103 norm 10609: pairs 10196316632 ; uniform 10196293746.8 ; ratio 1.0000 ; mean N(xi) 2.029e+05 ; classes occupied 10609 of 10609
+  d=159 norm 25281: pairs 4278853500 ; uniform 4278805441.2 ; ratio 1.0000 ; mean N(xi) 8.515e+04 ; classes occupied 25281 of 25281
+  d=309 norm 95481: pairs 1131884912 ; uniform 1132921527.4 ; ratio 0.9991 ; mean N(xi) 2.255e+04 ; classes occupied 95481 of 95481
+  d=5459 norm 29800681: pairs 3601350 ; uniform 3629866.1 ; ratio 0.9921 ; mean N(xi) 72.24 ; classes occupied 9004676 of 29800681
+  d=16377 norm 268206129: pairs 309316 ; uniform 403318.5 ; ratio 0.7669 ; mean N(xi) 8.026 ; classes occupied 10337286 of 268206129

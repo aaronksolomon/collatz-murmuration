@@ -1,0 +1,10 @@
+eps=+1 cycles in the named list: 23
+cut 2^12: exits 2428 ; returned 2427 ; captured above the cut 1 (0.00041) ; open at 6000000 steps 0 ; not run 0 ; 3 s
+   by cycle (least point, least norm, length): exits: [((-127, -22), 19891, 4512, 1)]
+   cycles of the list lying wholly above the cut: 17 ; longest return seen directly: 2265703 steps
+cut 2^14: exits 9724 ; returned 9721 ; captured above the cut 3 (0.00031) ; open at 6000000 steps 0 ; not run 0 ; 7 s
+   by cycle (least point, least norm, length): exits: [((-127, -22), 19891, 4512, 1), ((-7, -286), 165643, 1504, 1), ((-151, -262), 199651, 1504, 1)]
+   cycles of the list lying wholly above the cut: 17 ; longest return seen directly: 2265625 steps
+cut 2^16: exits 38915 ; returned 38881 ; captured above the cut 27 (0.00069) ; open at 6000000 steps 7 ; not run 0 ; 165 s
+   by cycle (least point, least norm, length): exits: [((133, 224), 147833, 10102, 4), ((-395, 192), 153913, 3008, 7), ((-7, -286), 165643, 1504, 3), ((-395, 230), 170975, 7120206, 1), ((-151, -262), 199651, 1504, 11), ((117, 368), 327593, 10102, 1)]
+   cycles of the list lying wholly above the cut: 15 ; longest return seen directly: 5222897 steps
