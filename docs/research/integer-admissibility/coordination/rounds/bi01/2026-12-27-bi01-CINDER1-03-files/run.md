@@ -30,3 +30,16 @@ The graph: states (carries entering the window's lowest place, last $W-1$ input 
 1. The least slack along $3^k$ and along the control is $\ge-10^{-9}$ for every configuration whose lower certificate holds (a check of the code: the certificate is a theorem for every $N$).
    The sums of $a$ and $b$ are exact integers. The slack along the orbit is evaluated in double precision from the certified rational $f$: it is a check of the code, not a certificate, and is reported so.
 2. For every configuration, $\lambda^*\sum b/\sum a$ along $3^k$ differs from the same ratio on the control by less than 5% relative, and both are within 5% of the fair-bit value $\lambda^*/\lambda_{\rm mean}$. Refuted for a configuration if either difference is 5% or more.
+
+## R2, recorded 2026-12-27 23:52, before it starts (R1 is running)
+
+| Run | Command | Domain | Limit expected |
+|---|---|---|---|
+| R2 | `python3 -I run2.py 10000 > run2.out` | The rerun of COPPER1/06 §3 that COPPER1 asked for, with my own program and seed (20261228). For $N=3^k$, $100\le k\le10^4$, and a control of one random odd $R$ per $k$ with the bit length of $3^k$: six statistics, each standardised to unit variance at its length (ones; padded changes; runs of ones; ones in the low half; in the high half; COPPER1's tilt), linearly detrended in $k$; Pearson correlation of $N$ with $N^2$ (squaring) and with $3N$ (tripling). **Standard errors by a moving-block bootstrap** (blocks of 100 consecutive $k$, 2,000 resamples), in place of the iid value $0.010$ that GCR4 disputed. Counts are exact integers; correlations are floating point | about 6 min, 1 thread |
+
+**Development check, not a run:** the same program to $k\le1100$ (4 s). There the tilt under squaring gave $+0.079$ (block s.e. $0.032$) for $3^k$; every other squaring correlation was within two standard errors of 0 for $3^k$, and the control's low half gave $-0.068$ (s.e. $0.025$). These were seen before this record.
+
+**Predictions fixed in advance.**
+
+1. *Squaring is a null:* for each of the six statistics, along $3^k$ and on the control, $\lvert r\rvert<3\,\mathrm{se}$. Refuted for a statistic if $\lvert r\rvert\ge3\,\mathrm{se}$ along $3^k$ while the control stays below $2\,\mathrm{se}$. The tilt is included, despite the development value.
+2. *Tripling transmits one third:* $r\in[0.30,0.37]$ for ones, low half, high half and tilt, and $r\in[-0.37,-0.30]$ for changes and runs, along $3^k$ and on the control; and the difference between $3^k$ and the control is below $3\sqrt{\mathrm{se}_1^2+\mathrm{se}_2^2}$ for every statistic.
