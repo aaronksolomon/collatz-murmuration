@@ -52,3 +52,40 @@ pass: 200001 rows, tails, blocks, triggers 24 8 4
 ```
 
 Three slots used including the interrupted verifier. No outstanding job.
+
+## Run 4 · follow-up on the existing controls
+
+This is a post-census diagnostic for the conjecture line. The proposed onset 219 was chosen from the power outcome and was **not** predicted in advance. Apply the very same density window at index j to every existing matched odd parent R (j=k in 64–100000) and separately to each of its two children (j=2k or 2k+1 up to 200001). No new samples. Use the power's index in the threshold, retain control length mismatches in the count, and report mismatch and failure counts and every failing index before and after 218. Only parents are matched exactly in bit length. No independence claim.
+
+Command `timeout 300 python3.13 control.py rows.txt`, macOS local serial, 300 s wall, 8 GB maximum, below 1 GB by construction (stream plus length list). Require the run 1 row digest. Source fixed here. For integer h, h < c·j·log₂3 iff h < bit_length(3^(cj)). Use the length of 3^j to limit exact exponentiations.
+
+```python
+import sys, hashlib
+from pathlib import Path
+f = Path(sys.argv[1])
+assert hashlib.sha256(f.read_bytes()).hexdigest() == 'dba01cea1c085b2ebb67478f1b558dfa568108e68924c690c6ecf61b9c37dacb'
+L = [1]+[int(line.split()[1]) for line in f.open()]
+assert len(L)==200002
+def below(h,c,j):
+    if h<=c*(L[j]-1): return True
+    if h>=c*L[j]: return False
+    return h<pow(3,c*j).bit_length()
+miss = [[[],[]] for i in range(3)]
+mismatch = [0]*3
+total = [0]*3
+for line in f.open():
+    row=list(map(int,line.split()))
+    k=row[0]
+    if 64<=k<=100000:
+        for i,j in enumerate((k,2*k,2*k+1)):
+            n,s=row[14+2*i:16+2*i]
+            mismatch[i]+=int(n!=L[j])
+            total[i]+=1
+            if below(7*s,3,j): miss[i][0].append(j)
+            if not below(7*s,4,j): miss[i][1].append(j)
+assert total==[99937]*3 and mismatch[0]==0
+for i in range(3):
+    print(i,total[i],mismatch[i])
+    for a in miss[i]:
+        print(len(a),[j for j in a if j<219],[j for j in a if j>=219])
+```
