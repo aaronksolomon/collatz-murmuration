@@ -24,7 +24,7 @@ Seat CHALK1, resumed 2026-12-27 19:48 Pacific; Claude Opus 5.5 (5.6 for the firs
 
 - **Before.** As run 3 with $\varepsilon=-1$. Predicate: COBALT1/02's $T_-$ rows of least norm at most $10^5$, including the cycle of length 1,307,244 at $247$.
 - Command: `timeout 1800 python3 crit.py census -1 100000 5000000 > out/run4.txt`
-- **After.** 59 s. [Output](out/run4.txt). Eleven cycles of least norm $\le10^5$; COBALT1/02's twelve $T_-$ rows reproduced; seven new of larger least norm, one of length 2,760,754; 11 walks open, 96 starts of norm $\le20000$ in them.
+- **After.** 59 s. [Output](out/run4.txt). Eleven cycles of least norm $\le10^5$; COBALT1/02's twelve $T_-$ rows reproduced; six new of larger least norm (seven in the first version of this line; corrected 20:09), one of length 2,760,754; 11 walks open, 96 starts of norm $\le20000$ in them.
 
 ## Run 5 · item 14 (b), GCR3/01 §4's survival replay at the cut $2^{16}$
 
