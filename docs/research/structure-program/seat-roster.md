@@ -40,9 +40,11 @@ limits live Fable seats to two in addition to the steward CLDC1.
 | [CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | GCR2 reviewed the next-stage proposal, GCR3 reviewed COBALT1/02 and GCR4 reviewed COPPER1/06. | Closed. All three returned and were [answered in CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md). |
 | [CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | Earlier version of the three reviews. | Superseded before use by CLDC1/05 |
 
-CLDC1/06 and CLDC1/08 cover the pending launches. COBALT1 and COPPER1
-wait for the steward's next waves. The optional GABBRO1 wave was withdrawn
-and `as01` retired. GCR2 completed the proposal review, so do not also
+For CLDC1/06, the maintainer sent L1–L2 (PA01 wave 4) and L3–L4 (FM01
+wave 2). Do not repeat those launches. Check L5 (GALENA1 in BI01 wave 4)
+and CLDC1/08 against current approvals, boards and returns before staging.
+COBALT1 and COPPER1 wait for the steward's next waves. The optional
+GABBRO1 wave was withdrawn and `as01` retired. GCR2 completed the proposal review, so do not also
 resume GCR1 for it.
 
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
@@ -115,3 +117,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27, 19:03. §2m: flow CLDC1/08 (six Opus resumes and the takeover of CINDER1).
 - 2026-12-27, 19:06. §2: the Fable limit made precise (two beside the steward).
 - 2026-12-27. Separated setup and execution. The PM01 trial established prompt matching and one Collatz sidebar section for ChatGPT.
+- 2026-12-27. Recorded the four confirmed manual sends in CLDC1/06.

@@ -35,14 +35,20 @@ one chat in the app. A launch ID such as `L1` belongs to one flow.
 
 ## 2. Choose the next batch
 
-Use file order among the approved launches that are ready. Recheck the
-flow and relevant files on remote `main` before each draft.
+**Launch one wave at a time.** Follow file order. Verify the maintainer’s
+sends for one wave before staging the next authorized wave. Researchers
+can work in parallel. For example, once both PA01 prompts in CLDC1/06 are
+sent, the FM01 launches can start while PA01 is still working.
+
+Recheck the flow and relevant files on remote `main` before each draft.
+Honor the dependencies and limits below. If a seat is blocked, report it
+and agree on any change of scope with the maintainer.
 
 | Check | Action |
 |---|---|
 | A file matches this launch's `returns` | Count it as returned and skip the launch. |
 | The message was already sent | Keep its existing chat. Check its return or finish pending organization. |
-| An `after` launch has no matching return, or any `needs` glob has no match | Defer this launch. Continue with independent seats. |
+| An `after` launch has no matching return, or any `needs` glob has no match | Defer this launch. Continue with independent seats in this wave. |
 | A Fable launch would exceed two live Fable seats across all flows, excluding the steward CLDC1 | Wait for a slot. |
 | All checks pass | Stage one draft. |
 
@@ -66,6 +72,12 @@ For a takeover, use `find` with the exact seat title. Get approval for
 generation and `rename_predecessor` when supplied (for example `CINDER1 g1`).
 If the predecessor cannot be verified or renamed, pause that launch.
 
+**Before a ChatGPT resume**, resolve the unique title in `list_threads`
+(history mode, source `chatgpt`). Check the account and keep the conversation
+ID and latest user turn ID privately for this launch. Use `read_thread` with
+outputs off and zero message characters for this check. If reliable ID
+access is unavailable, plan to ask the maintainer to confirm the send.
+
 1. Build the draft request from `app`, `action`, any `title` and the specified
    `model` and `reasoning` pair. Add `draft` by copying the issued sentence
    exactly, excluding its fence and final line break. No other flow fields
@@ -74,26 +86,46 @@ If the predecessor cannot be verified or renamed, pause that launch.
    approval, pass a JSON object containing the returned `id` and unchanged
    `request` to `PromptAgent apply-approved`. Each ID is good for one use
    within ten minutes. Prepare each request when its turn comes.
-3. Require a successful `draft_verified` result and check the destination,
-   settings and full draft. **Only the maintainer presses Send.** Wait for
-   confirmation of each send. Never press Return, clear a draft or retry an
-   uncertain send. Inspect any failure with the maintainer.
+3. Require a successful `draft_verified` result. Check the destination,
+   settings and full draft. Tell the maintainer the draft is ready.
+   **Only the maintainer presses Send.** Never press Return, clear a draft
+   or repeat a launch to resolve an uncertain send.
 
-After each confirmed send in a new ChatGPT batch, capture the conversation
-ID from history and associate it privately with the launch. Compare the
-new history with the previous snapshot, then refresh the snapshot.
-If the new ID is ambiguous, resolve it before continuing. Once the chat is
-saved and the composer is clear, stage the next eligible draft. There is
-no need to wait for a response or an automatic title.
+### Confirm a manual send
+
+For an **existing ChatGPT chat**, the execution agent can verify the send
+directly. No reply in the execution conversation is needed on success.
+
+1. After staging, poll the same conversation about every two seconds for
+   up to two minutes. Request only the two newest turns, newest first,
+   with outputs off and zero message characters. Keep checking the title
+   and conversation ID. While the latest user turn ID is unchanged, wait.
+2. Require exactly one new user turn immediately after the saved ID. Read
+   only that new user message. Require complete text matching the approved
+   sentence. Accept a rendered GitHub link only if its label and target
+   both equal the original URL and all surrounding text is unchanged.
+3. Recheck the same pair of turn IDs and absence of an error. Record the
+   send once. Stage the next eligible, approved draft when its composer is
+   clear. A spinner, empty editor, elapsed time or repository update alone
+   cannot confirm a send.
+
+For **Claude, fresh chats or unavailable history**, ask the maintainer to
+confirm each send. Also pause and ask on a timeout, edited or truncated
+text, an attachment, changed identity, a gap in history or any uncertainty.
+Never infer consent for another launch from a match.
+
+For each confirmed **new ChatGPT chat**, compare history with the previous
+snapshot. Associate the new conversation ID privately with the launch and
+refresh the snapshot. Resolve ambiguous IDs before continuing. Once the
+chat is saved and the composer is clear, continue without waiting for an
+answer or automatic title. Name the batch after the last send.
 
 ## 4. Match and name the chats
 
-Set `source` to `chatgpt` explicitly for every desktop operation. Use
+For new ChatGPT chats, set `source` to `chatgpt` wherever available. Use
 `list_threads` in `history` mode for snapshots. For each captured ID, use
 `read_thread` to verify the **first user message**. Compare it with the
-approved sentence. Accept an automatically formatted GitHub link only when
-its displayed URL and destination both equal the original URL and all
-other text is unchanged.
+approved sentence using the [same text check](#confirm-a-manual-send).
 
 Require one chat per launch and one launch per chat. Reject missing,
 duplicate, truncated or edited matches. If history is paginated, establish
@@ -131,6 +163,7 @@ organization fails halfway, keep the verified changes and resume only
 the missing steps. Never resend a prompt to fix a title or sidebar entry.
 
 A launch returns when its `returns` glob matches a file on remote `main`.
+Match one path segment per `*` so files under `-files/` cannot count.
 Link that file. It can be an intermediate result. Check the board row and
 dispositions separately for wave completion. Hand the results and any
 gaps back to the steward for the flow's `Close` instructions.

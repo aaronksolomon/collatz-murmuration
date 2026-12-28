@@ -21,11 +21,12 @@ what to check. It tells each researcher where to find the assignment. The
    [launcher labels](#labels) exactly. Give the work to the researcher in
    the round intake or in the launch remit. Explain any change in reasoning
    since the last wave in the remit. Keep the prompt to one sentence.
-3. Put launches in the preferred order. List only real prerequisites in
-   `after` and `needs`. Independent reviews can all use `after: []`, even when
-   they use the same app. Schedule at most two live Fable seats
-   across all flows in addition to the steward CLDC1. Use `after` to
-   stagger them where needed. GPT and Opus have no such cap.
+3. Keep each wave's launches together in file order. Identify the round,
+   wave and launch IDs in the handoff. Successive waves may run concurrently
+   once their prompts are sent. Use `after` only for a required return and
+   `needs` for other required files. Independent seats can use `after: []`.
+   Allow at most two live Fable seats across all flows in addition to the
+   steward CLDC1. GPT and Opus have no such cap.
 4. Choose a specific `returns` pattern for each seat's next publication.
    Check that it cannot match another seat, an earlier file or an artifact.
    State the follow-up work in `Close`.
@@ -133,7 +134,7 @@ marking it ready.
   each return pattern against remote `main`. Explain any unmet prerequisite.
 - Complete applicable round readiness and review checks. Publish the flow,
   verify its bytes on remote `main` and give the maintainer its path, commit,
-  ready launch IDs and outstanding dependencies.
+  launch IDs grouped by wave and outstanding dependencies.
 
 **Setup ends here.** The maintainer names the flow and authorized scope in
 the execution conversation. The [execution guide](launch-execution.md)

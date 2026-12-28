@@ -122,7 +122,7 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.
 - 2026-12-18, 20:05. **Launched by the maintainer at 19:47: CY01 wave 3 (VEGA1, RIGEL1), BI01 wave 1 (COPPER1, CINDER1, GALENA1), PA01 wave 1 (GRANITE1, GEODE1, CITRINE1).** Frozen directions at first claim, as GCR1/01 §7 asked: `bi01-direct.md` blob `a033113d45db`, first claim `bd112878`; `pa01-direct.md` blob `2b72a0b356d7`, first claim `d19ab60b`. Both blobs are unchanged from steward commit `69343c45`, the last before any claim. For CY01 the board's wave-3 text governs, not the wave-1 direction.
 - 2026-12-19, 23:00. Three digests posted; nine conjectures entered; `as01` on hold; §11 added with the current state and the review of the method.
-- 2026-12-27. Consolidated launch setup, execution and the PM01 review handoff.
+- 2026-12-27. Consolidated launch setup, execution and the PM01 review handoff. Added the FM01 send check and wave sequencing to §20.
 
 ## 10. Which seat chats are finished
 
@@ -238,8 +238,12 @@ in the execution conversation and sends the messages.
   after the first run. New ChatGPT seats are matched by conversation ID and
   first prompt after sending, then named and grouped in **Collatz**. The
   steward checks return files on remote `main` and consults the boards for
-  wave completion. Only the maintainer or the execution record can confirm
-  a send before a return appears.
+  wave completion.
+- The execution agent verifies the maintainer’s sends for each wave before
+  staging the next. Independent waves can overlap in research time. On FM01 wave 2,
+  the execution agent [verified both manual sends](../integer-admissibility/coordination/launch-execution.md#confirm-a-manual-send)
+  in existing ChatGPT chats by matching each new user message to its prompt.
+  Claude and fresh chats still use maintainer confirmation.
 
 ## 21. First review and checks on 2026-12-27
 
