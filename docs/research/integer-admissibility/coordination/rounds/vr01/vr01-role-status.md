@@ -1,6 +1,6 @@
 # VR01 reservations and work directions
 
-**Launch gate: wave 2 returned 2026-12-27 and is digested in [CLDC1/02](2026-12-27-vr01-CLDC1-02-int.md); wave 3 is drafted below and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* **Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-vr01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
+**ON HOLD by the maintainer's direction of 2026-12-27, 22:17: reproduction waits until the program has chosen which statements to pursue.** Wave 3 below is kept as a draft and will be cut down to those statements. *Earlier gate text:* **Launch gate: wave 2 returned 2026-12-27 and is digested in [CLDC1/02](2026-12-27-vr01-CLDC1-02-int.md); wave 3 is drafted below and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* **Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-vr01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
 [Direction](vr01-direct.md) · [Intake](AGENTS.md) · [Priors](vr01-prior-map.md).
 
 ## Current wave instructions

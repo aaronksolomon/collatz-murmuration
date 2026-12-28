@@ -4,6 +4,20 @@ Updated: 2026-12-27 (America/Los_Angeles). Maintained by the steward, CLDC1.
 
 The program's stock of falsifiable statements about the integers, and about the systems compared with them. From 2026-12-18 every wave returns at least one (local rule 9 of each round), and the steward enters them here. **An entry is a conjecture and nothing more.** Each gives its scope, what would refute it, what it has been tested against and what is proved toward it. "No reference known" means only that; the prior-art round PA01 is to check. The entries were revised on 2026-12-18 after the independent review [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) §7, whose dispositions are accepted throughout.
 
+## Focus from 2026-12-27
+
+**The maintainer's direction, 2026-12-27, 22:17: for some time the program works on the few statements that could interest mathematicians outside it, and looks for the right conjectures to tackle. Verification waits until a statement is chosen.** The steward's list, with where each stands:
+
+| # | Theme | Rows and files | Lead | What is wanted |
+|---|---|---|---|---|
+| F1 | **Cycles of the critical systems** on $\mathbb Z[\tau]$: are there infinitely many, and where do they sit | C29a, C29b, C29c, C35, C37 | COBALT1 (Fable), with GORGE1 and GROVE1 | A law for the number of cycles on a row that survives counts of whole rows; or a proof of infinitely many cycles in some critical system |
+| F2 | **The average bound from any starting number:** do $N,3N,\dots,3^{J-1}N$ carry at least $J^{3/2}/C$ digit changes together, for every odd $N$ | No row yet; BI01 wave 5 | COPPER1 (Fable) | A proof, or the seed where it fails. It would bound runs of consecutive poor rows |
+| F3 | **Tripling and block counts:** no window count increases under tripling (proved), and the only ones that never decrease are zero | C36; GCR2/01 §3; CLOVER1/02 | The seat taking over CINDER1 (Opus) | The signed trade-off that does hold for every $N$, which is the local form of F2 |
+| F4 | **Digit growth of $x^n$ in a polynomial base:** bounded, slow or power, decided by the base | C18, C19, C28; COPPER1/03; COMET1/03 | COMET1 (Opus); no open round | The classification as a theorem; the exponent as a computable number |
+| F5 | **Divergence with carries:** in the tower on $2^{1/4}$ almost every start diverges; the quadratic tower is undecided | GROVE1/01, GROVE1/02; no row | GROVE1 (GPT) | Which systems with two real places diverge, and whether the quadratic tower does |
+
+Other rows stay as they are and get no new work unless one of these needs it.
+
 $s_b(N)$ is the number of nonzero digits of $N$ in base $b$; $D_b(N)$ the number of adjacent digit changes.
 
 | ID | Statement | Scope | Refuted by | Evidence and controls | Proved toward it | Origin |
