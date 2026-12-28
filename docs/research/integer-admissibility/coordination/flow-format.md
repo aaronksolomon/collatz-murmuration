@@ -56,6 +56,7 @@ The keys `app`, `action`, `title`, `model` and `reasoning` are the launcher's ow
 | `action` | `draft-new`: a fresh chat. `draft-existing`: the seat's existing chat, found by its title |
 | `title` | Only with `draft-existing`: the name of the seat's chat, which is the seat ID (see "Chat names"), in double quotes |
 | `model`, `reasoning` | The launcher's names, from the table under "Labels". Give both. They may both be left out only with `draft-existing`, and then the chat keeps its settings |
+| `rename_predecessor` | Optional, only on a takeover: the new name of the predecessor's chat, in double quotes. The operating agent renames that chat (open it by the seat ID, then the rename request) before placing this launch |
 | `after` | The launches that must have **returned** before this one starts; `[]` for none |
 | `needs` | Optional. Repository paths, as globs, that must exist on `main` before this launch starts. For a wait on a file that no launch of this flow produces, such as a steward's digest |
 | `returns` | A path glob from the repository root. The launch has returned when the glob matches a file on remote `main`. For a round seat the glob names the seat's next file; the seat's board row says when its wave is finished |
@@ -70,7 +71,7 @@ One launch is one request to the launcher. The request holds `app`, `action`, `t
 {"app":"chatgpt","action":"draft-new","model":"6.3 Astra","reasoning":"Pro","draft":"You are agent GCR2; carry out launch L1 of the flow at …"}
 ```
 
-`launch`, `seat`, `after`, `needs` and `returns` are for ordering and for checking returns. They never go into a request: the launcher rejects keys it does not know.
+`launch`, `seat`, `rename_predecessor`, `after`, `needs` and `returns` are for ordering, for the renames and for checking returns. They never go into a request: the launcher rejects keys it does not know.
 
 A `draft-new` launch has a second request, the rename, made after the maintainer has sent the message and the app's automatic title has settled:
 
@@ -129,4 +130,5 @@ A resume names its pair like any other launch (the maintainer, 2026-12-27). The 
 
 - **Format 2, 2026-12-27.** `system` became `app`, with the launcher's values. `session` became `action`, with the launcher's values; the sentence alone now tells a new seat from a takeover. `title` was added for resumes. `model` and `reasoning` take the launcher's names. The rules now say that the launcher drafts and the maintainer sends, and that a flow approves nothing. New sections: the request built from a block, and chat titles.
 - **Format 2, additions of 2026-12-27, 18:15.** The maintainer's rule that a chat's name is its agent ID; the rename request after a new chat's first message, which his launcher now supports; the renaming of a predecessor's chat before a takeover; what `returns` names for a round seat. No flow already issued changes.
+- **Format 2, addition of 2026-12-27, 19:03.** The optional key `rename_predecessor` for a takeover; the board governs over a remit's wording. No flow already issued changes.
 - **Format 1, 2026-12-27.** First version; used by one flow, `pm01-CLDC1-04`, which was superseded before any launch.
