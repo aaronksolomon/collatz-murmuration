@@ -1,0 +1,11 @@
+== s.4.2: all nonzero starts with at most 14 digits; 3000 steps; escape past 240 digits
+T_1: {'periodic': 16383} cycles 1 lengths [2] reached l=10..14 [1, 1, 1, 1, 1] exponent max -0.144 mean -0.144
+T_2: {'periodic': 16383} cycles 2 lengths [1, 3] reached l=10..14 [2, 2, 2, 2, 2] exponent max -0.072 mean -0.072
+T_3: {'escape': 16354, 'periodic': 29} cycles 1 lengths [2] reached l=10..14 [1, 1, 1, 1, 1] exponent max +0.247 mean +0.135
+T_4: {'escape': 16383} cycles 0 lengths [] reached l=10..14 [0, 0, 0, 0, 0] exponent max +0.361 mean -0.036
+T_5: {'escape': 16373, 'periodic': 10} cycles 1 lengths [2] reached l=10..14 [1, 1, 1, 1, 1] exponent max +0.416 mean -0.029
+T_6: {'escape': 16367, 'periodic': 16} cycles 1 lengths [1] reached l=10..14 [1, 1, 1, 1, 1] exponent max +0.447 mean +0.068
+T_7: {'escape': 16381, 'periodic': 2} cycles 1 lengths [2] reached l=10..14 [0, 0, 0, 1, 1] exponent max +0.467 mean -0.021
+T_8: {'escape': 16383} cycles 0 lengths [] reached l=10..14 [0, 0, 0, 0, 0] exponent max +0.481 mean -0.018
+model over F_2: {'periodic': 15371, 'escape': 796, 'undecided': 216} cycles 686 reached l=10..14 [46, 85, 177, 345, 686]
+Collatz shortcut: {'periodic': 16383} cycles 1 [2] reached l=10..14 [1, 1, 1, 1, 1]

@@ -1,0 +1,7 @@
+== s.4.3: nonzero starts of degree at most 7 over Z/4; 4000 steps; escape above degree 64
+multiply on [1, 3]: {'periodic': 62975, 'escape': 2560} cycles 4303 by degree 0..7 [3, 5, 11, 35, 135, 431, 1359, 4303]
+multiply on [1, 2]: {'periodic': 64545, 'escape': 990} cycles 2330 by degree 0..7 [3, 3, 10, 25, 69, 201, 698, 2330]
+multiply on [2, 3]: {'periodic': 64545, 'escape': 990} cycles 2330 by degree 0..7 [3, 3, 10, 25, 69, 201, 698, 2330]
+multiply on [0, 1]: {'periodic': 62726, 'escape': 2809} cycles 1935 by degree 0..7 [2, 3, 12, 22, 54, 163, 551, 1935]
+multiply on [0, 3]: {'periodic': 62726, 'escape': 2809} cycles 1935 by degree 0..7 [2, 3, 12, 22, 54, 163, 551, 1935]
+multiply on [0, 2]: {'periodic': 55178, 'escape': 10357} cycles 3281 by degree 0..7 [1, 1, 5, 17, 73, 225, 849, 3281]
