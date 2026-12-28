@@ -43,3 +43,5 @@ Command `clang++ -std=c++17 -O3 -ftrapv -I/opt/homebrew/include inner.cpp -L/opt
 ## G · Final deepening of the 15 inner terminals · before execution
 
 Command `clang++ -std=c++17 -O3 -ftrapv -I/opt/homebrew/include inner.cpp -L/opt/homebrew/lib -lgmpxx -lgmp -o inner && ./inner 268435456`. Independent replay from the four E graphs with the F program at the larger depth (it replaces local F-prefixed scratch output). Same order and stopping rule, up to 268435456 for each missing edge now, following newly exposed edges as well. Same 1550 s cutoff for initiating work, 1800 s and 8 GB maximum. Checkpoint each map. Preserve every actual cutoff and compare to F. Retain the uniform disk cap of 8388608, independently of any deeper result. The 15 terminal exits motivate this further run. No prediction of their fates.
+
+**G outcome.** Exit 0 in 143 seconds, same inactive function warning. The larger run resolved two more pm exits, with no new cycle. All 13 remaining inner terminal exits were followed to 268435456 steps. Earlier E coverage remains uniform. Final cycles, individual maps and per-exit horizons are packaged in H.
