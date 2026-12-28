@@ -35,3 +35,20 @@ Same local environment, serial, ≤1500 s wall and 8 GB, working storage below 1
 ## Run 3 · registered verifier repair
 
 Same command `timeout 1500 python3.13 verify.py rows.txt`, environment, scope, digests, checkpoints and limits as run 2. Replace only `set(u[-f])` with `set(u[-f:])` in the verifier to take the upper tail slice. No change to run 1 code, output or selection.
+
+**Run 3 outcome.** [Verifier](verify.py), exit 0. The run 2 source is exactly this file with the one slice change reversed. Both file digests, direct power data, margins, density tests, the first five controls including the failing specimen, and all 24 tail, 8 block and 4 mechanism lines passed. Independent rank keys use signed squares multiplied by 2^60 and floored after division. Distinct fractions with denominators at most 320000 differ by at least 1/320000², so the keys preserve all strict comparisons. Stable sort preserves k on ties.
+
+```text
+pass 64 100000 0 6 78 37/24 78
+pass 64 10000 0 6 78 37/24 78
+pass 10001 100000 0 7236 10054 437/225 10627
+pass 64 100000 1 30 78 111/67 218
+pass 64 10000 1 30 78 111/67 218
+pass 10001 100000 1 7260 10128 16423/8479 10498
+edge 3 4 104 226 (359, 154)
+edge 4 28 218 262 (416, 231)
+control 68 263403104201679852087412820457827 [108, 61, 216, 86, 217, 108, -11, 33, 113, 88, 64]
+pass: 200001 rows, tails, blocks, triggers 24 8 4
+```
+
+Three slots used including the interrupted verifier. No outstanding job.
