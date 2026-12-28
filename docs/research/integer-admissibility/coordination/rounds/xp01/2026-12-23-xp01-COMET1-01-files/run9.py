@@ -57,11 +57,16 @@ for D in (3, 4, 5, 6):
         N = S.N
         a = family_counts(S, 1, (0,), 2 * N + 4, cap=1 << 62)
         C, L = berlekamp_massey(a)
-        poly = sp_.Poly(sum(-C[i] * x_ ** (L - i) if i else x_ ** L for i in range(L + 1)), x_)
-        roots = [complex(r) for r in poly.nroots(n=30)]
-        rho0 = max(abs(r) for r in roots)
+        # BM convention: s[n] + sum_{i>=1} C[i] s[n-i] = 0, so the characteristic polynomial is t^L + sum C[i] t^(L-i)
+        poly = sp_.Poly(sum(C[i] * x_ ** (L - i) for i in range(L + 1)), x_)
+        rho0 = max(abs(r) for r in np.roots([float(c) for c in poly.all_coeffs()]))
         fac = [f for f, _ in sp_.factor_list(poly.as_expr())[1]]
-        rhofac = min((f for f in fac if any(abs(abs(complex(r)) - rho0) < 1e-9 for r in sp_.Poly(f, x_).nroots(n=30))), key=lambda f: sp_.degree(f, x_))
+
+        def fmod(f):
+            co = [float(c) for c in sp_.Poly(f, x_).all_coeffs()]
+            return max(abs(r) for r in np.roots(co)) if len(co) > 1 else 0.0
+
+        rhofac = min((f for f in fac if abs(fmod(f) - rho0) < 1e-7), key=lambda f: sp_.degree(f, x_))
         best = min((growth_rate(S, 1, w, iters=300), "".join(map(str, w))) for w in words)
         lc = [u[0] for u in least_counts(S, 16)]
         meas = (lc[16] / lc[12]) ** 0.25

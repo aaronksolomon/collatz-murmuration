@@ -1,0 +1,42 @@
+x^3+x^2 | rho0 1.00000 root of t**2 + t + 1 (recurrence order 2) | best word 0001 1.41954 | measured 1.4196 | certified none in ladder | 0.1s
+x^3+x | rho0 1.00000 root of t**2 + t + 1 (recurrence order 2) | best word 0111 1.41954 | measured 1.4157 | certified none in ladder | 0.1s
+x^3+x^2+x | rho0 1.41421 root of t**2 + 2 (recurrence order 2) | best word 0 1.41421 | measured 1.4142 | certified 38/27 (1.4074), rows 42, const 2/3 | 0.1s
+x^3+x^2+1 | rho0 1.41421 root of t**2 - t + 2 (recurrence order 3) | best word 00001 1.47772 | measured 1.4953 | certified 38/27 (1.4074), rows 21, const 25/36 | 0.1s
+x^3+x+1 | rho0 1.41421 root of t**2 - t + 2 (recurrence order 3) | best word 0 1.52138 | measured 1.5111 | certified 38/27 (1.4074), rows 32, const 2/3 | 0.1s
+x^4+x^3+x^2 | rho0 1.84118 root of t**5 + 2*t**4 + t**3 - 3*t**2 + 1 (recurrence order 6) | best word 0001 1.58217 | measured 1.5377 | certified 43/28 (1.5357), rows 121, const 5/9 | 2.8s
+x^4+x^3+x | rho0 1.71762 root of t**7 + t**6 + t**5 + 2*t**4 - 3*t**3 - t**2 - t + 2 (recurrence order 7) | best word 0 1.52138 | measured 1.5205 | certified 56/37 (1.5135), rows 166, const 4/9 | 0.1s
+x^4+x^3+1 | rho0 1.81890 root of t**7 + t**6 + 2*t**5 - 2*t**4 + t**3 - t**2 - 2*t + 2 (recurrence order 7) | best word 0 1.41421 | measured 1.4218 | certified 38/27 (1.4074), rows 30, const 25/36 | 0.1s
+x^4+x^3+x^2+1 | rho0 1.71762 root of t**7 + t**6 + t**5 + 2*t**4 - 3*t**3 - t**2 - t + 2 (recurrence order 7) | best word 0 1.52138 | measured 1.5052 | certified 31/21 (1.4762), rows 210, const 5/9 | 2.0s
+x^4+x^3+x+1 | rho0 1.84118 root of t**5 + 2*t**4 + t**3 - 3*t**2 + 1 (recurrence order 6) | best word 0 1.61803 | measured 1.5780 | certified 20/13 (1.5385), rows 26, const 1/2 | 0.4s
+x^4+x^3+x^2+x+1 | rho0 1.81890 root of t**7 + t**6 + 2*t**5 - 2*t**4 + t**3 - t**2 - 2*t + 2 (recurrence order 7) | best word 01 1.41421 | measured 1.4122 | certified 38/27 (1.4074), rows 31, const 5/12 | 0.1s
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 3729, in nroots
+    roots = mpmath.polyroots(coeffs, maxsteps=maxsteps,
+            cleanup=cleanup, error=False, extraprec=f.degree()*10)
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/polynomials.py", line 196, in polyroots
+    raise ctx.NoConvergence("Didn't converge in maxsteps=%d steps." \
+            % maxsteps)
+mpmath.libmp.libhyper.NoConvergence: Didn't converge in maxsteps=50 steps.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 3739, in nroots
+    roots = mpmath.polyroots(coeffs, maxsteps=maxsteps,
+        cleanup=cleanup, error=False, extraprec=f.degree()*15)
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/polynomials.py", line 196, in polyroots
+    raise ctx.NoConvergence("Didn't converge in maxsteps=%d steps." \
+            % maxsteps)
+mpmath.libmp.libhyper.NoConvergence: Didn't converge in maxsteps=50 steps.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "USER_HOME/collatz_project/docs/research/integer-admissibility/coordination/rounds/xp01/2026-12-23-xp01-COMET1-01-files/run9.py", line 61, in <module>
+    roots = [complex(r) for r in poly.nroots(n=30)]
+                                 ~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/sympy/polys/polytools.py", line 3744, in nroots
+    raise NoConvergence(
+        'convergence to root failed; try n < %s or maxsteps > %s' % (
+        n, maxsteps))
+mpmath.libmp.libhyper.NoConvergence: convergence to root failed; try n < 30 or maxsteps > 50
