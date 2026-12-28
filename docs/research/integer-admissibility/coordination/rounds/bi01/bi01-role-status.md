@@ -54,7 +54,7 @@
 | Agent | Claim | Immutable token | First contribution |
 |---|---|---|---|
 | <!-- claim:COPPER1 --> COPPER1 | claimed | `23f8dc02-2947-4df5-b842-4c02e5c1ca02` | [COPPER1/01](2026-12-18-bi01-COPPER1-01-work.md) |
-| <!-- claim:CINDER1 --> CINDER1 | claimed | `08463751-f6e9-4856-858e-aa5cd8ed61b3` | [01](2026-12-18-bi01-CINDER1-01-work.md) |
+| <!-- claim:CINDER1 --> CINDER1 | claimed | `08463751-f6e9-4856-858e-aa5cd8ed61b3` · g2:`8b0d58bf-5f92-4ead-968c-71f50433151a` | [01](2026-12-18-bi01-CINDER1-01-work.md) |
 | <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | [01](2026-12-18-bi01-GALENA1-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
