@@ -45,3 +45,35 @@ Definitions used: a half-word of length $m$ and weight $v$ under $z\mapsto z/B$ 
 - Commands: `python3 -I identity.py 10000 1 40`; `python3 -I identity.py 10000 2 12` (more short rows, where gcds are larger).
 - Checks: the composition formula against the concatenated word; comaximality of $A\pm Q$; the identity; the count of nontrivial $(D,c_{UV})$; the control must fail on some nontrivial cases or the test has no power.
 - Limits: 30 minutes, under 1 GB.
+
+### Run 4 · outcome (2026-12-27)
+
+Completed; wall 3 s. Over the six batches ($3$ systems $\times$ two ranges, $10^4$ pairs each): **0 composition failures, 0 non-comaximal pairs, 0 identity failures**; nontrivial $(D,c_{UV})$ in 2249, 1536, 1590 (to $m=40$) and 2927, 2210, 2122 (to $m=12$) pairs; the sign-exchanged control fails in 3286, 2452, 2393 and 3696, 2851, 2785.
+
+## Item 16 · GROVE1/01 §7 (every positive scalar start in the fourth-root tower)
+
+Definitions used: $\mathbb Z[\pi]$, $\pi^4=2$, $S(z)=z/\pi$ or $((1+\pi)z+1)/\pi$ by the parity of $a_0$; $w(z)=z(-p)$, $p=2^{1/4}$; $J=[-1,1/p]$; the strip inverse and the start $(3h-1,4h,6h,4h)$ as §7 gives them. Every sign decided exactly in $\mathbb Z[\sqrt2]$. Program [`scalar_tower.py`](scalar_tower.py).
+
+### Run 5 · the 208 starts (prerecorded)
+
+- Command: `python3 -I scalar_tower.py`.
+- Checks: 208 odd $a\le415$; four initial odd steps reach $(3h-1,4h,6h,4h)$ strictly inside $J$; each inverse step satisfies $S(x)=y$ and $w(x)\in J$; every case reaches a negative coefficient within 59 inverse steps; $a=1$ gives $(-1,1,1,0)$ after 6; the longest is $a=247$, ending at $(3899585,130911,-114559,2129807)$.
+- Limits: 30 minutes, under 100 MB.
+
+### Run 5 · outcome (2026-12-27)
+
+Completed; wall under 1 s. **All 208 starts reach a negative coefficient**; no check failed (four initial odd steps, the time-four point strictly inside $J$, $S(x)=y$ and $w(x)\in J$ at every inverse step). Maximum 59 inverse steps, at $a=247$, ending at $(3899585,130911,-114559,2129807)$; $a=1$ ends at $(-1,1,1,0)$ after 6. Step counts range over 4–59. Inline arithmetic after the run (floating point, as checks of the stated inequalities, not of the proof): $19/16<p<6/5$, $p<25/21$, $\lvert1+1/(ip)\rvert<1.31$, $p^{-1/2}<0.918$, $\sqrt{p^2+1}/(p-1)<9$, $1.31/0.082<16$, $\beta=0.438<1/2$, $288>16\sqrt{289}+9$, $288(6/5)^3(4/25)^4<1/3$, $288p^2=407.3<415$: all true.
+
+## Item 16, continued · the box $[0,512)^2$ and the joins (GROVE1/01 §8, GROVE1/02 §3)
+
+Definitions used: the quadratic strip $-1<a-\sqrt2b<1/\sqrt2$ on nonnegative $(a,b)\ne(0,0)$, decided exactly by squaring with signs; $(a,b)\mapsto(b,a/2)$ or $(a+b,b+(a+1)/2)$; heads are box states with no predecessor in the box; a chain runs from a head to its first state outside (the exit); a join is a first return to the box from an exit within 2048 steps. Program [`joins.py`](joins.py).
+
+### Run 6 · the box and its joins (prerecorded)
+
+- Command: `python3 -I joins.py`.
+- Checks: 617 strip states; cycles of lengths 3, 8, 18; 128 chains, the longest 65 steps including the exit; 77 joins, all at distinct heads, the latest at step 37 from exit $(739,523)$ to $(457,323)$; 51 paths of joined chains; no closed component; the mark: head $(504,356)$, 20 steps to $(7,5)$, 13 more to exit $(576,408)$, one step back to the head $(408,288)$, 12 steps to exit $(527,373)$, no re-entry in 2048 steps, first coordinate of bit length 291.
+- Limits: 30 minutes, under 1 GB.
+
+### Run 6 · outcome (2026-12-27)
+
+Completed; wall under 2 s. Every check agrees: 617 strip states, no check failure (strip preserved, map injective); cycles 3, 8, 18; 128 chains, longest 65 steps; **77 joins at 77 distinct heads**, latest at step 37 from $(739,523)$ to $(457,323)$; 51 paths; no closed component. The mark: head $(504,356)$, 20 steps to $(7,5)$, 13 to exit $(576,408)$, one step back to the head $(408,288)$, 12 steps to exit $(527,373)$, no re-entry in 2048 steps, first coordinate of 291 bits at step 2048.
