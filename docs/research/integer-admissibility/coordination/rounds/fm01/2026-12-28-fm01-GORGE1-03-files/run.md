@@ -33,3 +33,9 @@ Command `python3 design.py 28 28 hold && ./pairs hold && python3 summarize.py ho
 ## E · Larger balanced row · before execution
 
 Command `python3 design.py 30 30 high && ./pairs high && python3 summarize.py high`. Both signs, m=30 v=15, K=155117520, same grid, executable and checks as D. Three buffers of 8K bytes each, expected under 4 GB. Stream over moduli, no pair storage. 1800 s, 8 GB.
+
+**E outcome.** Exit 0 in 116.74 s. Reported peak RSS 3724181504 bytes. D9 0.475570 and 0.549562, S9 0.838247 and 0.793493. Three of four new D9 values at or below the early reference, all four below S9. Persistence by the frozen rule. One miss in the comparison to the early reference. See [report §2](../2026-12-28-fm01-GORGE1-03-work.md) for links to all of B–E.
+
+## F · Directions · before execution
+
+Command `clang++ -std=c++17 -O3 -ftrapv control.cpp -o control && python3 controls.py ring && ./control ring && python3 controls.py ring report`. Same two signs. Balanced m=14,16,...,28,30. For each of nine directions (u,2) with u=-13,-7,-4,-2,-1,0,2,5,11 choose a primitive odd element near the ray at target squared size L_D/5, using a local box around the componentwise floor. Minimize squared distance to that lattice anchor, then norm error and coordinates. Use the cyclic quotient for each. Also test exact zero sums with an injective signed encoding. Direct small-cell checks. Forecast the median difference below the paired sum at 28 and 30 for both signs. The scalar decision stands either way. 1800 s, 8 GB, estimate under 4 GB.
