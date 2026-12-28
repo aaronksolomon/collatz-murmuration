@@ -1,6 +1,6 @@
 # XP01 reservations and work directions
 
-**Wave 2 is this round's last ([pm01 CLDC1/07](../pm01/2026-12-27-pm01-CLDC1-07-int.md) §2.5, 2026-12-27); its controls then pass to Line B.** **Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-xp01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
+**CLOSED on 2026-12-27.** Wave 2 returned and is digested in [CLDC1/02](2026-12-27-xp01-CLDC1-02-int.md), which says what passes to the two lines and to VR01. Nothing further is to be launched in this round. CYGNUS1's own item of wave 2 was not started and passes to Line B. *Earlier gate text, kept as the record:* **Wave 2 is this round's last ([pm01 CLDC1/07](../pm01/2026-12-27-pm01-CLDC1-07-int.md) §2.5, 2026-12-27); its controls then pass to Line B.** **Launch gate: wave 1 returned 2026-12-23 and is digested in [CLDC1/01](2026-12-23-xp01-CLDC1-01-int.md); wave 2 is drafted and opens when the maintainer resumes the seats.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-23; ready for the maintainer to launch.** No seat has been invoked. The direction is frozen from the first claim.
 [Direction](xp01-direct.md) · [Intake](AGENTS.md) · [Priors](xp01-prior-map.md).
 
 ## Current wave instructions

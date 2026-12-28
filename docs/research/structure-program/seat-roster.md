@@ -123,3 +123,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27. Recorded the four confirmed manual sends in CLDC1/06.
 - 2026-12-27, 19:56. §2m: flow CLDC1/09 (the two Fable line leads). Opus seats always run on the latest Opus model (the maintainer).
 - 2026-12-27, 21:50. §2m: state of flows CLDC1/06, 08 and 09.
+- 2026-12-27, 22:07. `xp01` and `ld01` closed; VR01 wave 3 drafted on its board; flow CLDC1/09 launched by the maintainer at 21:58.

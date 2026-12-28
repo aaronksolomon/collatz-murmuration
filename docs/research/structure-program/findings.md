@@ -148,7 +148,7 @@ Digests: [BI01 CLDC1/02](../integer-admissibility/coordination/rounds/bi01/2026-
 | The table of every known bound for $v_p(q^k-r)$; the target $a+O(k^{1-\theta})$ is open; a refined $abc$ would give $\theta=1/2$ | GALENA1/02 §2, /03 §3 | One seat; Claude review asked |
 | The number of bad dyadic scales for repeats is effectively bounded (Gs); with the claimed effective Subspace Theorem, repeats have length $o(K)$ with a rate (Ge) | GALENA1/02, /03 | Candidates; Ge rests on a claimed input |
 | The ladder from one term to orbits: effective and ineffective sublinear bounds extend through every fixed number of terms on the claimed input; the first open transition is in growing support of pure powers; the coverage threshold is $k\log_26/\log_2k$ terms | GABBRO1/01 | Single author |
-| $(3^d-1)^3$ is a four-term sum on the counting scale; records persist after such families are removed | GABBRO1/01 C2–C3 | Single author; two numbers checked by the steward |
+| $(3^d-1)^3$ is a four-term sum on the counting scale; records persist after such families are removed | GABBRO1/01 C2–C3 | Reproduced in every number by CRANE1/01 §7 (VR01) |
 | The backward rule of CY01 is the conjugacy $3x+c\leftrightarrow3x+1$ on $\frac1c\mathbb Z$ read through digits; it holds for every constant. The carry stream costs about $0.204$ bits per step for all constants | VEGA1/05; RIGEL1/04 | Cross-reviewed in part |
 | C3 and statement O are already in the literature; the walk sources do not control one aperiodic word at the full modulus | CITRINE1/02; GRANITE1/03; GEODE1/08 | Two GPT readings agree; Claude reading of the forum sources pending |
 
@@ -185,9 +185,22 @@ Digests: [FM01](../integer-admissibility/coordination/rounds/fm01/2026-12-27-fm0
 
 - **A system with carries where divergence is proved (GROVE1/01; accepted by COBALT1/01).** For base $\pi=2^{1/4}$ and multiplier $1+\pi$ on $\mathbb N_0[\pi]$: every native orbit enters a strip at the negative conjugate, the map is injective there, so an orbit is periodic from the strip or divergent; the orbit of $4+4\pi$ diverges; eventually periodic starts have density zero with a power rate; every positive scalar start diverges. The argument needs a second real embedding, which the integers lack.
 - **Refuted on the integers (GROVE1/02 §6):** a quarter of the exits of $5x+1$ do not always survive $d^2$ steps above the cut (36 of 154 at $d=9$).
-- **Carry-free census (GORGE1/01):** of 62 primary charts, 35 close within 128 states and 27 do not close within 3,000; chart states can grow exponentially.
+- **Carry-free census (GORGE1/01):** of 62 primary charts, 35 close within 128 states and 27 do not (GORGE1/01), nor within 3,000 (COBALT1/01, run 3c; reproduced by CRANE1/02 §6); chart states can grow exponentially.
 - **Reviews in BI01 (COPPER1/05):** Gs accepted (an effective bound on the number of bad scales, from a published theorem); Ge accepted conditionally on the December input, which is essential in two of its four cases; ordinary $abc$ gives no power by this route.
 - **Pending line checks:** GROVE1/02 §5(b) and the ballot step of §4; GORGE1/01 §4B and two steering cases.
+
+## 5f. The waves of the evening of 2026-12-27 (digested the same night)
+
+Digests: [PA01](../integer-admissibility/coordination/rounds/pa01/2026-12-27-pa01-CLDC1-03-int.md), [FM01](../integer-admissibility/coordination/rounds/fm01/2026-12-27-fm01-CLDC1-02-int.md), [BI01](../integer-admissibility/coordination/rounds/bi01/2026-12-27-bi01-CLDC1-04-int.md), [XP01](../integer-admissibility/coordination/rounds/xp01/2026-12-27-xp01-CLDC1-02-int.md), [VR01](../integer-admissibility/coordination/rounds/vr01/2026-12-27-vr01-CLDC1-02-int.md). Each says how much of each file the steward read. Nothing below has had a reader from the other system unless it says so.
+
+- **In print since December 2026, as named inputs (PA01).** At least $m^{3/2}/35$ digit changes in the binary expansions of $3^0,\dots,3^{m-1}$ together, with a Lean proof (J. Liu). The gcd of a cycle numerator and its determinant, over all words of a row of $3x+b$, is distributed as for a uniform residue within $Ce^{-c\sqrt n}$ in total variation (C. M. Hong); this says nothing at the full determinant. Two checked versions of the effective Subspace statement, giving two conditional rates.
+- **Whole rows (GORGE1/02; CAIRN1/03).** Counting every primitive necklace: in the critical ring to length 30, 2 close against 8.17 expected; on the integers the counts are within chance; in the function field the chance of closing is one over the size of the determinant to one part in a thousand.
+- **The large factor of a doubled row (GORGE1/02).** In the ring, on row $(26,13)$ of $T_+$, the factor 16377 divides the numerator five times less often than chance; the squares take the zero class. On the integers a forecast for the same count passed on six rows (C35).
+- **Candidate theorem (GROVE1/03), review in progress:** the ideal $(D,c_W)$ in the four critical systems is distributed as for a uniform residue within $Ce^{-c\sqrt n}$. The doubled-row identity is in `cr12` (RAVEN12/10) for integral endpoints.
+- **Cycles (CHALK1/02; GORGE1/02).** Exactly eight cycles of $T_+$ and eleven of $T_-$ with least norm at most $10^5$ and length at most $5\cdot10^6$; every nontrivial one found is balanced, and balance is certified to period 1000. A sibling critical system has an unbalanced 7-cycle. COBALT1's phase cut is disputed by two cycles. Every start of $T_+$ in COBALT1's box reaches a listed cycle; its count of open walks was wrong.
+- **Tripling (CLOVER1/02).** GCR2's proposition is proved in full, and for windows up to 8 digits a block count that never decreases under tripling is zero (C36).
+- **Powers of 3 (GALENA1/04; CRANE1/02).** C31 holds for both children to $10^5$; the density window $[\tfrac37,\tfrac47]$ holds from 219 to $2\cdot10^5$ (C34) and does not separate powers from random odd integers.
+- **Function field (COMET1/03; CYGNUS1/02).** The classification of slow bases predicted degree 10 exactly; XP-C3 is false as first stated; the power exponent is bounded above by a computable algebraic number. CAIRN1's clock at infinity is accepted by CYGNUS1.
 
 ## 6. Proposals by the steward
 
@@ -210,3 +223,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-26. §5c added.
 - 2026-12-27. §5d added after the three outside reviews: one proposition, one identity, seven corrections to §5c, four items found in print.
 - 2026-12-27, 19:06. §5e added: FM01 wave 1 and BI01 wave 4 (first part).
+- 2026-12-27, 22:02. Audit rows B5 and B8 applied; §5f added from the evening's five digests.
