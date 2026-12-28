@@ -1,0 +1,13 @@
+# run3: checks (count, failures)
+identity        316      0
+residue        3503      0
+size           3503      0
+persist        5457      0
+step           1954      0
+multi          1954      0
+life           3503      0
+birth          2494      0
+S            246480      0
+P            125114      0
+Theorem S with surviving runs: least slack 1.4150 at (seed, k, m, surviving) = (1, 0, 1, 0)
+Theorem P: largest |S_r(N) - S_r(u) - S_r(|s|)| seen = 2
