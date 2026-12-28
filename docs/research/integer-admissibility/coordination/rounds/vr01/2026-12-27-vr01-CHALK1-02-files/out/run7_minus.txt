@@ -1,0 +1,26 @@
+T-: exits 38915
+  S(n), y_1..y_n above: {16: 7697, 32: 5424}  exit counted as step one, S(n-1): {16: 7699, 32: 5425}
+  ratio S(n)/(exits F_n), n=2^4..2^17: min 0.932063 max 1.609081; other reading: min 0.932063 max 1.609081
+  ratios 1.007177 0.995933 0.980063 0.955432 0.932063 0.963147 0.987562 1.039323 1.109000 1.139798 1.199644 1.410869 1.484079 1.609081
+  survivors at n=131072: 138 sources, 138 distinct endpoints, 36 connected groups
+  survivors whose window contains a whole cycle (so the cycle lies above the cut): 7
+    cycle with least point (379, -188), norm 143077, length 13862: 6 sources
+    cycle with least point (-469, 350), norm 300811, length 1504: 1 sources
+T-: 4199 starts of norm <= 20000 with entry > 1e6 by the census; longest five and a random five of the rest, walked directly:
+  census: (-131, 59) entry 5128490
+  census: (-126, -4) entry 5128476
+  census: (-127, -3) entry 5128476
+  census: (-67, 63) entry 5128475
+  census: (-37, 96) entry 5128474
+  start (-131, 59) norm 16394: on cycle (-1, 0) after 5128490 steps
+  start (-126, -4) norm 16412: on cycle (-1, 0) after 5128476 steps
+  start (-127, -3) norm 16528: on cycle (-1, 0) after 5128476 steps
+  start (-67, 63) norm 8206: on cycle (-1, 0) after 5128475 steps
+  start (-37, 96) norm 16249: on cycle (-1, 0) after 5128474 steps
+  start (-98, -48) norm 18916: on cycle (-1, 0) after 4990012 steps
+  start (27, 86) norm 17843: on cycle (-1, 0) after 4995788 steps
+  start (-131, 78) norm 19111: on cycle (-1, 0) after 4989966 steps
+  start (-65, 104) norm 19097: on cycle (-1, 0) after 5000160 steps
+  start (83, 59) norm 18748: on cycle (-1, 0) after 5000018 steps
+  and 300 random starts of norm <= 20000:
+   {'on a known cycle within 1e6': 283, 'within 6e6': 17}

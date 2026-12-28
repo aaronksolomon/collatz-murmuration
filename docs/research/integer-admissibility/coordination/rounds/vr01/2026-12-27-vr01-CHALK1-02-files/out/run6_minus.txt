@@ -1,0 +1,15 @@
+T-: starts of norm <= 20000; steps to the first cycle point (entry), by cycle
+  cycle (-1, 0) length 1: 41237 starts; entry steps max 5128490; entry+period <= 1e6: 37038, in (1e6, 5e6]: 3533, > 5e6: 666
+  cycle (-109, -66) length 326: 21 starts; entry steps max 108; entry+period <= 1e6: 21, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (-117, -114) length 10854: 11 starts; entry steps max 277; entry+period <= 1e6: 11, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (-17, 32) length 12358: 3401 starts; entry steps max 8009; entry+period <= 1e6: 3401, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (11, -26) length 126: 1092 starts; entry steps max 41223; entry+period <= 1e6: 1092, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (135, -32) length 1504: 104 starts; entry steps max 145150; entry+period <= 1e6: 104, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (229, 40) length 13862: 10 starts; entry steps max 158; entry+period <= 1e6: 10, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (247, 0) length 1307244: 1 starts; entry steps max 5; entry+period <= 1e6: 0, in (1e6, 5e6]: 1, > 5e6: 0
+  cycle (379, -188) length 13862: 1 starts; entry steps max 142; entry+period <= 1e6: 1, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (43, 102) length 1178: 19 starts; entry steps max 81; entry+period <= 1e6: 19, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (65, -22) length 3334: 251 starts; entry steps max 13030; entry+period <= 1e6: 251, in (1e6, 5e6]: 0, > 5e6: 0
+  cycle (7, 24) length 126: 1256 starts; entry steps max 11233; entry+period <= 1e6: 1256, in (1e6, 5e6]: 0, > 5e6: 0
+  open: 96
+  totals, entry + one period: {'le1e6': 43204, '1e6-5e6': 3534, 'gt5e6': 666}

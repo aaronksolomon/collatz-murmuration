@@ -1,0 +1,18 @@
+T+: starts 0 < N <= 100000: 237494 (of norm <= 20000: 47500); cap 5000000 steps from each start
+  cycle length 3 odd 1 least point (-1, 0) norm 1 top 3 bits; starts reaching it: 22977 of norm <= 20000, 111376 of norm <= 100000
+  cycle length 52 odd 26 least point (5, 0) norm 25 top 17 bits; starts reaching it: 7882 of norm <= 20000, 40147 of norm <= 100000
+  cycle length 226 odd 113 least point (1, 12) norm 301 top 21 bits; starts reaching it: 6188 of norm <= 20000, 35755 of norm <= 100000
+  cycle length 452 odd 226 least point (21, 0) norm 441 top 41 bits; starts reaching it: 746 of norm <= 20000, 3367 of norm <= 100000
+  cycle length 1304 odd 652 least point (21, 8) norm 737 top 49 bits; starts reaching it: 319 of norm <= 20000, 2958 of norm <= 100000
+  cycle length 426 odd 213 least point (-11, -24) norm 1537 top 27 bits; starts reaching it: 560 of norm <= 20000, 5083 of norm <= 100000
+  cycle length 4512 odd 2256 least point (-127, -22) norm 19891 top 112 bits; starts reaching it: 8816 of norm <= 20000, 38301 of norm <= 100000
+  cycle length 14614 odd 7307 least point (29, -144) norm 38137 top 147 bits; starts reaching it: 1 of norm <= 20000, 19 of norm <= 100000
+  cycle length 10102 odd 5051 least point (133, 224) norm 147833 top 178 bits; starts reaching it: 1 of norm <= 20000, 27 of norm <= 100000
+  cycle length 3008 odd 1504 least point (-395, 192) norm 153913 top 84 bits; starts reaching it: 8 of norm <= 20000, 109 of norm <= 100000
+  cycle length 1504 odd 752 least point (-7, -286) norm 165643 top 74 bits; starts reaching it: 1 of norm <= 20000, 212 of norm <= 100000
+  cycle length 1504 odd 752 least point (-151, -262) norm 199651 top 53 bits; starts reaching it: 1 of norm <= 20000, 82 of norm <= 100000
+  cycle length 1504 odd 752 least point (-527, 10) norm 272659 top 83 bits; starts reaching it: 0 of norm <= 20000, 1 of norm <= 100000
+  cycle length 10102 odd 5051 least point (117, 368) norm 327593 top 159 bits; starts reaching it: 0 of norm <= 20000, 14 of norm <= 100000
+  cycle length 1504 odd 752 least point (473, 186) norm 380899 top 86 bits; starts reaching it: 0 of norm <= 20000, 1 of norm <= 100000
+  cycle length 1504 odd 752 least point (-1183, 524) norm 1328749 top 74 bits; starts reaching it: 0 of norm <= 20000, 13 of norm <= 100000
+  open after 5000000 steps: 9 walks; starts leading into them: 0 of norm <= 20000, 29 of norm <= 100000

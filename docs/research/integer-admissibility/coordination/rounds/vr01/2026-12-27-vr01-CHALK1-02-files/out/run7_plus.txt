@@ -1,0 +1,30 @@
+T+: exits 38915
+  S(n), y_1..y_n above: {16: 7634, 32: 5423}  exit counted as step one, S(n-1): {16: 7635, 32: 5424}
+  ratio S(n)/(exits F_n), n=2^4..2^17: min 0.928150 max 1.107700; other reading: min 0.928150 max 1.107700
+  ratios 0.998933 0.995749 0.992737 0.957623 0.941347 0.928150 0.996840 0.998508 0.985320 0.953233 0.935805 0.938636 0.964651 1.107700
+  survivors at n=131072: 95 sources, 95 distinct endpoints, 47 connected groups
+  survivors whose window contains a whole cycle (so the cycle lies above the cut): 28
+    cycle with least point (133, 224), norm 147833, length 10102: 4 sources
+    cycle with least point (-395, 192), norm 153913, length 3008: 7 sources
+    cycle with least point (-7, -286), norm 165643, length 1504: 3 sources
+    cycle with least point (-151, -262), norm 199651, length 1504: 11 sources
+    cycle with least point (117, 368), norm 327593, length 10102: 1 sources
+    cycle with least point (-1183, 524), norm 1328749, length 1504: 2 sources
+T+: 26 starts of norm <= 20000 with entry > 1e6 by the census; longest five and a random five of the rest, walked directly:
+  census: (-53, -49) entry 2265722
+  census: (-19, 75) entry 2265708
+  census: (-20, 76) entry 2265708
+  census: (66, 10) entry 2265707
+  census: (43, -33) entry 2265706
+  start (-53, -49) norm 10208: on cycle (1, 12) after 2265722 steps
+  start (-19, 75) norm 10186: on cycle (1, 12) after 2265708 steps
+  start (-20, 76) norm 10432: on cycle (1, 12) after 2265708 steps
+  start (66, 10) norm 5216: on cycle (1, 12) after 2265707 steps
+  start (43, -33) norm 2608: on cycle (1, 12) after 2265706 steps
+  start (83, -67) norm 10306: on cycle (1, 12) after 2265694 steps
+  start (-98, 56) norm 10388: on cycle (1, 12) after 2265698 steps
+  start (80, 29) norm 10402: on cycle (1, 12) after 2265692 steps
+  start (-31, 54) norm 5119: on cycle (1, 12) after 2265705 steps
+  start (-7, -70) norm 10339: on cycle (1, 12) after 2265704 steps
+  and 300 random starts of norm <= 20000:
+   {'on a known cycle within 1e6': 300}
