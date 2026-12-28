@@ -29,3 +29,9 @@ Run 1 saw zero violations and zero equalities on 199874 power margins. The last 
 ## Run 2 · independent check registered after the first output
 
 Same local environment, serial, ≤1500 s wall and 8 GB, working storage below 1 GB by construction. Command `timeout 1500 python3.13 verify.py rows.txt`. Rebuild all 200001 powers with CPython integers and bit_count. Check the saved power tuples, both minima and ratio witnesses, all failures and equalities. Verify the density-window predicates using integer powers of 2 and 3 at every uncertain boundary from the integer bit length. Check the claimed absolute and relative minimizers after 218 by differences of exponents and cross multiplication. Independently regenerate the window ranks for both populations by integer keys and compare all tail and block lines to summary.txt. Recheck the four trigger lines. The control generator itself is not replicated wholesale. Recover its failing parent from the seed with a separate implementation of the first few MT19937-64 words and check the pair. Require the file digests above. No change to the first run's design or new prediction.
+
+**Run 2 outcome.** Both digests, 200001 power counts and lengths, 99937 pairs in both populations against the recorded identities, all power minima and ratios, both edge tests and both types of minimizer passed. Recovered the failing square control at 68 as R=263403104201679852087412820457827 and confirmed its counts 61,86,108. Then exit 1 before the first independent rank comparison. Python TypeError from passing the single integer `u[-f]` to set in stats.
+
+## Run 3 · registered verifier repair
+
+Same command `timeout 1500 python3.13 verify.py rows.txt`, environment, scope, digests, checkpoints and limits as run 2. Replace only `set(u[-f])` with `set(u[-f:])` in the verifier to take the upper tail slice. No change to run 1 code, output or selection.
