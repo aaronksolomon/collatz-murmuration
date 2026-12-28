@@ -1,0 +1,68 @@
+S1 W3 up: F=0 lam=1 [low True, up 1]; free F lam=1 [low True, exact True, up 1]; mean bound 2; max|f|=2; 12 states  t=0s
+S1 W3 down: F=0 lam=1 [low True, up 1]; free F lam=1 [low True, exact True, up 1]; mean bound 3; max|f|=3/2; 12 states  t=0s
+S1 W4 up: F=0 lam=1 [low True, up 1]; free F lam=5/2 [low True, exact True, up 5/2]; mean bound 4; max|f|=7/2; 24 states  t=0s
+S1 W4 down: F=0 lam=5/2 [low True, up 5/2]; free F lam=3 [low True, exact True, up 3]; mean bound 6; max|f|=2; 24 states  t=0s
+S1 W5 up: F=0 lam=1 [low True, up 1]; free F lam=19/5 [low True, exact True, up 19/5]; mean bound 8; max|f|=72/5; 48 states  t=0s
+S1 W5 down: F=0 lam=3 [low True, up 3]; free F lam=4 [low True, exact True, up 4]; mean bound 12; max|f|=85/8; 48 states  t=0s
+S1 W6 up: F=0 lam=1 [low True, up 1]; free F lam=109/22 [low True, exact True, up 109/22]; mean bound 16; max|f|=33/2; 96 states  t=0s
+S1 W6 down: F=0 lam=9/2 [low True, up 9/2]; free F lam=6 [low True, exact True, up 6]; mean bound 24; max|f|=1113/79; 96 states  t=0s
+S1 W7 up: F=0 lam=1 [low True, up 1]; free F lam=35/6 [low True, exact True, up 35/6]; mean bound 32; max|f|=403/20; 192 states  t=0s
+S1 W7 down: F=0 lam=5 [low True, up 5]; free F lam=8 [low True, exact True, up 8]; mean bound 48; max|f|=530227/38682; 192 states  t=0s
+S1 W8 up: F=0 lam=1 [low True, up 1]; free F lam=1779/259 [low True, exact True, up 1779/259]; mean bound 64; max|f|=1602584/59681; 384 states  t=1s
+S1 W8 down: F=0 lam=13/2 [low True, up 13/2]; free F lam=2999997/250000 [low True, exact False, up 12]; mean bound 96; max|f|=22227357043/916812943; 384 states  t=7s
+S1 W9 up: F=0 lam=1 [low True, up 1]; free F lam=3587927412069/450286000000 [low True, exact False, up 3587931/450286]; mean bound 128; max|f|=35305454179/809916086; 768 states  t=39s
+S1 W9 down: F=0 lam=7 [low True, up 7]; free F lam=999999/62500 [low True, exact False, up 16]; mean bound 192; max|f|=11490832550/626028039; 768 states  t=70s
+S2 W3 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W3 down: F=0 lam=4 [low True, up 4]; free F lam=4 [low True, exact True, up 4]; mean bound 18; max|f|=2; 36 states  t=70s
+S2 W4 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W4 down: F=0 lam=6 [low True, up 6]; free F lam=8 [low True, exact True, up 8]; mean bound 36; max|f|=6; 72 states  t=70s
+S2 W5 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W5 down: F=0 lam=6 [low True, up 6]; free F lam=8 [low True, exact True, up 8]; mean bound 72; max|f|=200925/17351; 144 states  t=70s
+S2 W6 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W6 down: F=0 lam=8 [low True, up 8]; free F lam=2999997/250000 [low True, exact False, up 12]; mean bound 144; max|f|=9899729361/596789351; 288 states  t=74s
+S2 W7 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W7 down: F=0 lam=8 [low True, up 8]; free F lam=512612/26031 [low True, exact True, up 512612/26031]; mean bound 288; max|f|=2375924/130155; 576 states  t=74s
+S2 W8 up: surviving births on reachable edges = 0; lambda unbounded (no event)
+S2 W8 down: F=0 lam=10 [low True, up 10]; free F lam=263296/11295 [low True, exact True, up 263296/11295]; mean bound 576; max|f|=475921/13554; 1152 states  t=77s
+orbit of 3^k, k<10000
+control S1 W3 up: sum a=39638798 sum b=19821299 lam*sum b/sum a=0.500048 min slack=1.0
+orbit S1 W3 up: sum a=39638436 sum b=19827938 lam*sum b/sum a=0.500220 min slack=1.0 at k=0 sum slack=19824397.0
+control S1 W3 down: sum a=39638798 sum b=13209322 lam*sum b/sum a=0.333242 min slack=0.5
+orbit S1 W3 down: sum a=39638436 sum b=13216830 lam*sum b/sum a=0.333435 min slack=0.5 at k=0 sum slack=26425594.5
+control S1 W4 up: sum a=39638798 sum b=9915999 lam*sum b/sum a=0.625397 min slack=0.0
+orbit S1 W4 up: sum a=39638436 sum b=9913256 lam*sum b/sum a=0.625230 min slack=0.0 at k=0 sum slack=14867229.5
+control S1 W4 down: sum a=39638798 sum b=6605824 lam*sum b/sum a=0.499951 min slack=2.5
+orbit S1 W4 down: sum a=39638436 sum b=6603199 lam*sum b/sum a=0.499757 min slack=2.0 at k=11 sum slack=19839779.5
+control S1 W5 up: sum a=39638798 sum b=4960837 lam*sum b/sum a=0.475574 min slack=-2.6645352591003757e-15
+orbit S1 W5 up: sum a=39638436 sum b=4962496 lam*sum b/sum a=0.475737 min slack=-8.881784197001252e-16 at k=0 sum slack=20805681.8
+control S1 W5 down: sum a=39638798 sum b=3302370 lam*sum b/sum a=0.333246 min slack=2.625
+orbit S1 W5 down: sum a=39638436 sum b=3301418 lam*sum b/sum a=0.333153 min slack=3.125 at k=0 sum slack=26449920.0
+control S1 W6 up: sum a=39638798 sum b=2486405 lam*sum b/sum a=0.310782 min slack=-1.7763568394002505e-15
+orbit S1 W6 up: sum a=39638436 sum b=2485920 lam*sum b/sum a=0.310724 min slack=-8.881784197001252e-16 at k=1 sum slack=27349198.5
+control S1 W6 down: sum a=39638798 sum b=1652319 lam*sum b/sum a=0.250106 min slack=4.1075949367088604
+orbit S1 W6 down: sum a=39638436 sum b=1650346 lam*sum b/sum a=0.249810 min slack=4.1075949367088604 at k=0 sum slack=29756397.8
+control S1 W7 up: sum a=39638798 sum b=1248734 lam*sum b/sum a=0.183766 min slack=-8.881784197001252e-16
+orbit S1 W7 up: sum a=39638436 sum b=1247431 lam*sum b/sum a=0.183576 min slack=-8.881784197001252e-16 at k=0 sum slack=32394688.4
+control S1 W7 down: sum a=39638798 sum b=826645 lam*sum b/sum a=0.166836 min slack=3.7871749133964094
+orbit S1 W7 down: sum a=39638436 sum b=824976 lam*sum b/sum a=0.166500 min slack=3.7871749133964094 at k=1 sum slack=33066633.7
+control S1 W8 up: sum a=39638798 sum b=629286 lam*sum b/sum a=0.109045 min slack=-7.993605777301127e-15
+orbit S1 W8 up: sum a=39638436 sum b=629570 lam*sum b/sum a=0.109095 min slack=-4.440892098500626e-15 at k=1 sum slack=35353982.9
+control S1 W8 down: sum a=39638798 sum b=413198 lam*sum b/sum a=0.125089 min slack=2.4266443282937447
+orbit S1 W8 down: sum a=39638436 sum b=413541 lam*sum b/sum a=0.125194 min slack=2.4266443282937447 at k=1 sum slack=34681481.7
+control S1 W9 up: sum a=39638798 sum b=319175 lam*sum b/sum a=0.064160 min slack=1.9999999629760623e-06
+orbit S1 W9 up: sum a=39638436 sum b=319255 lam*sum b/sum a=0.064177 min slack=1.9999999629760623e-06 at k=1 sum slack=37139561.8
+control S1 W9 down: sum a=39638798 sum b=206572 lam*sum b/sum a=0.083382 min slack=3.1392036135866377
+orbit S1 W9 down: sum a=39638436 sum b=206355 lam*sum b/sum a=0.083295 min slack=3.1392036135866377 at k=0 sum slack=36354769.5
+control S2 W3 down: sum a=79289168 sum b=4401534 lam*sum b/sum a=0.222050 min slack=4.5
+orbit S2 W3 down: sum a=79284896 sum b=4402110 lam*sum b/sum a=0.222091 min slack=4.5 at k=0 sum slack=61686298.5
+control S2 W4 down: sum a=79289168 sum b=2201981 lam*sum b/sum a=0.222172 min slack=4.0
+orbit S2 W4 down: sum a=79284896 sum b=2200442 lam*sum b/sum a=0.222029 min slack=4.0 at k=0 sum slack=61697300.0
+control S2 W5 down: sum a=79289168 sum b=1101309 lam*sum b/sum a=0.111118 min slack=0.18246786928707337
+orbit S2 W5 down: sum a=79284896 sum b=1100698 lam*sum b/sum a=0.111063 min slack=0.18246786928707337 at k=0 sum slack=70448979.1
+control S2 W6 down: sum a=79289168 sum b=551419 lam*sum b/sum a=0.083454 min slack=7.659945579833419
+orbit S2 W6 down: sum a=79284896 sum b=550863 lam*sum b/sum a=0.083375 min slack=7.659945579833419 at k=0 sum slack=72724341.0
+control S2 W7 down: sum a=79289168 sum b=275288 lam*sum b/sum a=0.068371 min slack=8.89629032051528
+orbit S2 W7 down: sum a=79284896 sum b=275537 lam*sum b/sum a=0.068436 min slack=8.89629032051528 at k=1 sum slack=73907850.6
+control S2 W8 down: sum a=79289168 sum b=137693 lam*sum b/sum a=0.040481 min slack=9.109251881363434
+orbit S2 W8 down: sum a=79284896 sum b=137354 lam*sum b/sum a=0.040384 min slack=9.109251881363434 at k=0 sum slack=76122216.9
+done 149 s

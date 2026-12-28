@@ -43,3 +43,19 @@ The graph: states (carries entering the window's lowest place, last $W-1$ input 
 
 1. *Squaring is a null:* for each of the six statistics, along $3^k$ and on the control, $\lvert r\rvert<3\,\mathrm{se}$. Refuted for a statistic if $\lvert r\rvert\ge3\,\mathrm{se}$ along $3^k$ while the control stays below $2\,\mathrm{se}$. The tilt is included, despite the development value.
 2. *Tripling transmits one third:* $r\in[0.30,0.37]$ for ones, low half, high half and tilt, and $r\in[-0.37,-0.30]$ for changes and runs, along $3^k$ and on the control; and the difference between $3^k$ and the control is below $3\sqrt{\mathrm{se}_1^2+\mathrm{se}_2^2}$ for every statistic.
+
+## Outcomes, appended 2026-12-27 23:32
+
+**Correction to the R2 header.** The R2 record says "recorded 2026-12-27 23:52"; the clock read 23:29 when it was written and pushed (`9670e167`, before R2 started at 23:29:27). The commit time is the reliable date. Nothing else in the record changes.
+
+**R1** (`3cb6a679` holds its record and code; started 23:28:28, 2 min 30 s, one thread). Output `run1.out`, full data `run1.json` (every optimum, both certificates, the dual's cycles with weights and 2-adic values, the potential $f$ for $W\le6$, orbit sums). All 20 certified configurations: the exact upper and lower values agree in 15; in 5 (one step $W=8,9$ down, $W=9$ up; two steps $W=6$ down) the lower certificate holds at $(1-10^{-6})$ times the exact upper value. Two steps, *up*: no surviving birth exists on any reachable edge for $W=3,\dots,8$ (so no $\lambda$ is defined).
+
+- Prediction 1 **holds**: least slack $-8.0\cdot10^{-15}$ (double rounding of an exact zero), never below $-10^{-9}$.
+- Prediction 2 **holds**: the largest relative difference between $\lambda^*\sum b/\sum a$ on $3^k$ and on the control is $0.6\%$ (one step, $W=9$ up: $0.064177$ against $0.064160$), and from the fair-bit value $\lambda^*/\lambda_{\rm mean}$ is $3.1\%$ (same configuration, $0.064177$ against $0.062251$).
+
+**R2** (`9670e167`; started 23:29:27, 57 s, one thread). Output `run2.out`.
+
+- Prediction 1 **holds**: every squaring correlation is within $1.3$ block standard errors of zero, along $3^k$ and on the control. Largest along $3^k$: tilt $+0.0125$ (se $0.0103$); the development value $+0.079$ at $k\le1100$ did not persist.
+- Prediction 2 **holds**: tripling correlations along $3^k$ from $+0.3267$ to $+0.3484$ and $-0.3322$, $-0.3324$; on the control from $+0.3206$ to $+0.3321$ and $-0.3464$, $-0.3469$; the largest difference between the two, $0.0206$ (low half), is below its bound $0.0396$.
+
+Runs used by g2 this wave: two (R1, R2). With the predecessor's W1 to W6 counted, the seat is at its limit of eight.
