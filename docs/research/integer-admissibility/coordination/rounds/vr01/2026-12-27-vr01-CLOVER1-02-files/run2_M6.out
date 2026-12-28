@@ -1,0 +1,22 @@
+n=0 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=1 cycles=1 unresolved=0 v2len: 0 1 0 0 0 0 0 0
+n=2 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=3 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=4 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=5 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=6 cycles=3 unresolved=0 v2len: 0 0 0 1 2 0 0 0
+n=7 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=8 cycles=2 unresolved=0 v2len: 0 0 0 0 1 1 0 0
+n=9 cycles=0 unresolved=0 v2len: 0 0 0 0 0 0 0 0
+n=10 cycles=6 unresolved=0 v2len: 0 0 0 0 5 1 0 0
+n=11 cycles=19 unresolved=0 v2len: 0 0 0 0 17 2 0 0
+n=12 cycles=28 unresolved=0 v2len: 0 0 0 0 23 4 1 0
+n=13 cycles=54 unresolved=0 v2len: 0 0 0 0 46 8 0 0
+n=14 cycles=107 unresolved=0 v2len: 0 0 0 0 94 13 0 0
+n=15 cycles=115 unresolved=0 v2len: 0 0 0 0 87 26 2 0
+n=16 cycles=81 unresolved=0 v2len: 0 0 0 0 0 78 3 0
+n=17 cycles=182 unresolved=0 v2len: 0 0 0 0 0 175 7 0
+n=18 cycles=378 unresolved=0 v2len: 0 0 0 0 0 359 19 0
+n=19 cycles=711 unresolved=0 v2len: 0 0 0 0 0 680 31 0
+n=20 cycles=1464 unresolved=0 v2len: 0 0 0 0 0 1391 72 1
+total=3151

@@ -1,0 +1,61 @@
+M0 k=1: N=0 E=0.75 (exact 3/4); balanced words: N=0 E=0.00
+M0 k=2: N=0 E=1.31 (exact 21/16); balanced words: N=0 E=1.00
+M0 k=3: N=0 E=0.70 (exact 45/64); balanced words: N=0 E=0.00
+M0 k=4: N=4 E=1.88 (exact 481/256); balanced words: N=4 E=1.50
+M0 k=5: N=0 E=0.68 (exact 693/1024); balanced words: N=0 E=0.00
+M0 k=6: N=0 E=1.03 (exact 4233/4096); balanced words: N=0 E=0.62
+M0 k=7: N=0 E=0.66 (exact 10797/16384); balanced words: N=0 E=0.00
+M0 k=8: N=12 E=4.80 (exact 314593/65536); balanced words: N=12 E=4.38
+M0 k=9: N=0 E=0.65 (exact 169317/262144); balanced words: N=0 E=0.00
+M0 k=10: N=0 E=0.93 (exact 973561/1048576); balanced words: N=0 E=0.49
+M0 k=11: N=0 E=0.64 (exact 2666205/4194304); balanced words: N=0 E=0.00
+M0 k=12: N=4 E=1.35 (exact 22587985/16777216); balanced words: N=4 E=0.90
+M0 k=13: N=0 E=0.63 (exact 42103701/67108864); balanced words: N=0 E=0.00
+M0 k=14: N=0 E=0.87 (exact 233193961/268435456); balanced words: N=0 E=0.42
+M0 k=15: N=0 E=0.62 (exact 666257805/1073741824); balanced words: N=0 E=0.00
+M0 k=16: N=92 E=50.73 (exact 217873739713/4294967296); balanced words: N=92 E=50.27
+M5 k=1: N=0 E=1.00 (exact 1); balanced words: N=0 E=0.50
+M5 k=2: N=0 E=0.88 (exact 7/8); balanced words: N=0 E=0.25
+M5 k=3: N=0 E=0.91 (exact 29/32); balanced words: N=0 E=0.41
+M5 k=4: N=0 E=3.55 (exact 455/128); balanced words: N=0 E=3.06
+M5 k=5: N=0 E=0.78 (exact 397/512); balanced words: N=0 E=0.24
+M5 k=6: N=0 E=1.00 (exact 2053/2048); balanced words: N=0 E=0.47
+M5 k=7: N=0 E=0.77 (exact 6337/8192); balanced words: N=0 E=0.26
+M5 k=8: N=72 E=29.40 (exact 963439/32768); balanced words: N=72 E=28.88
+M5 k=9: N=0 E=0.73 (exact 95645/131072); balanced words: N=0 E=0.20
+M6 k=1: N=0 E=1.38 (exact 11/8); balanced words: N=0 E=1.00
+M6 k=2: N=2 E=1.58 (exact 101/64); balanced words: N=2 E=1.00
+M6 k=3: N=0 E=0.99 (exact 509/512); balanced words: N=0 E=0.34
+M6 k=4: N=2 E=3.17 (exact 12993/4096); balanced words: N=2 E=2.50
+M6 k=5: N=0 E=0.98 (exact 32221/32768); balanced words: N=0 E=0.30
+M6 k=6: N=2 E=1.25 (exact 327545/262144); balanced words: N=2 E=0.55
+M6 k=7: N=0 E=0.97 (exact 2030053/2097152); balanced words: N=0 E=0.25
+M6 k=8: N=10 E=29.30 (exact 491584289/16777216); balanced words: N=10 E=28.56
+M6 k=9: N=0 E=0.96 (exact 128467373/134217728); balanced words: N=0 E=0.20
+M7 k=1: N=0 E=1.00 (exact 1); balanced words: N=0 E=0.50
+M7 k=2: N=0 E=0.88 (exact 7/8); balanced words: N=0 E=0.25
+M7 k=3: N=0 E=0.91 (exact 29/32); balanced words: N=0 E=0.41
+M7 k=4: N=16 E=13.68 (exact 1751/128); balanced words: N=16 E=13.19
+M7 k=5: N=0 E=0.78 (exact 397/512); balanced words: N=0 E=0.24
+M7 k=6: N=6 E=3.81 (exact 7813/2048); balanced words: N=6 E=3.28
+M7 k=7: N=0 E=0.77 (exact 6337/8192); balanced words: N=0 E=0.26
+M7 k=8: N=432 E=423.71 (exact 13883983/32768); balanced words: N=432 E=423.18
+M7 k=9: N=0 E=0.73 (exact 95645/131072); balanced words: N=0 E=0.20
+INT k=1: N=1 E=2.00
+INT k=2: N=3 E=2.53
+INT k=3: N=4 E=3.80
+INT k=4: N=3 E=1.61
+INT k=5: N=1 E=2.75
+INT k=6: N=6 E=1.84
+INT k=7: N=1 E=1.53
+INT k=8: N=3 E=5.16
+INT k=9: N=4 E=1.44
+INT k=10: N=3 E=1.54
+INT k=11: N=12 E=3.30
+INT k=12: N=6 E=1.31
+INT k=13: N=1 E=1.67
+INT k=14: N=3 E=1.59
+INT k=15: N=4 E=1.27
+INT k=16: N=3 E=2.16
+INT k=17: N=1 E=1.29
+INT k=18: N=6 E=1.28
