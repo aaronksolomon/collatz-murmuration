@@ -27,3 +27,9 @@ I predict **no weakening**. From the last four even training rows I expect the m
 Decision rule for these scalar panels. Call the depletion persistent if at least three of four new sign-row difference medians are at or below their sign's early reference and all four are below the corresponding sum medians. Call weakening if at least three are above their early references and the gap to 1 shrinks in those cells. Otherwise undecided. If only 28 fits, require both signs in place of three of four. Use unrounded comparisons. This tests a finite trend, without a power fit or a claim for determinant factors.
 
 Command `python3 design.py 28 28 hold && ./pairs hold && python3 summarize.py hold`. Both signs, balanced m=28 v=14, A's grid rule, B's executable and C's reporting. Bound 1800 s, 8 GB, expected under 1.3 GB.
+
+**D outcome.** Exit 0 in 20 s. Peak RSS 964247552 bytes. At m=28 the respective medians 0.595841 and 0.486120 meet both intervals and both inequalities. Single centers 0.632255 and 0.457675. Proceed at 30 under the frozen rule.
+
+## E · Larger balanced row · before execution
+
+Command `python3 design.py 30 30 high && ./pairs high && python3 summarize.py high`. Both signs, m=30 v=15, K=155117520, same grid, executable and checks as D. Three buffers of 8K bytes each, expected under 4 GB. Stream over moduli, no pair storage. 1800 s, 8 GB.
