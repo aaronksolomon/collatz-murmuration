@@ -98,3 +98,12 @@ Completed; wall about 1 s. To $10^4$: 9937 parents, **no failure**, least double
 ### Run 8 · outcome (2026-12-27)
 
 Completed; wall about 1 s. **No failure of C20 for $2\le k\le10^5$**; least margin 1 at $k=2$; least margin for $k>10^4$ is 7646 (at $k=10016$). Eight of twelve runs used.
+
+### Run 9 · ledger C32 (inverse strings with capped exponents) (prerecorded)
+
+- Commands: `python3 -I inverse.py 3 1 21`, `3 -1 21`, `5 1 9`, `5 -1 9`, `7 1 11`, `7 -1 11` ([`inverse.py`](inverse.py)).
+- Checks against GROVE1/01 §9: last counts 67661, 43297 ($q=3$, depth 21), 184026, 170289 ($q=5$, depth 9), 116117 and 0 ($q=7$, depth 11); the window $\tfrac12\le A_d\,q^d/B^d\le2$ at every depth for the five accessible series. Limits: 30 minutes, under 4 GB.
+
+### Run 9 · outcome (2026-12-27)
+
+Completed; wall about 1 s each. Last counts agree with GROVE1/01 §9: 67661, 43297 ($q=3$, $d=21$); 184026, 170289 ($q=5$, $d=9$); 116117 ($q=7$, $+1$, $d=11$); 0 for the control $(7,-1)$ at every depth. **The window $[\tfrac12,2]$ holds at every depth for all five accessible series**; ratios $A_dq^d/B^d$: $1.200$–$1.555$, $0.778$–$1.200$, $1.053$–$1.115$, $1.031$–$1.053$, $1.050$–$1.121$. For $(3,+1)$ the ratio is $1.482$ at $d=12$ and dips to $1.476$ at $d=14,15$; for $(3,-1)$ it is $0.927$ at $d=12$. Nine of twelve runs used.
