@@ -85,7 +85,7 @@ A `draft-new` launch has a second request, the rename, made after the maintainer
 
 Take the launches in the order listed. A launch waits only for what its `after` and `needs` name. Launches that are not waiting may be placed one after another without waiting for returns. A new chat is renamed before the next launch is placed in the same app, because the rename acts on the chat that is selected.
 
-The issuer arranges `after` so that no more than two Claude Fable sessions are open at once across all flows in progress (the maintainer's limit of 2026-12-20). Opus and GPT sessions are not limited by the format.
+The issuer arranges `after` so that no more than two Claude Fable seats are open at once across all flows in progress, **not counting the steward** (the maintainer's limit of 2026-12-20, made precise on 2026-12-27: two Fable agents beside CLDC1, three with it). Opus and GPT sessions are not limited by the format.
 
 ## Rules for the operating agent
 

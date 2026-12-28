@@ -22,7 +22,7 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 ## 2. What can be launched now
 
-**Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
+**Limit from 2026-12-20: at most two Claude seats running at once.** *Made precise by the maintainer on 2026-12-27, 19:04: the limit is on Claude Fable agents, two beside the steward CLDC1, three with it. Opus seats are outside it.* GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
 ### 2m. From 2026-12-27: launch orders are flow files
 
@@ -398,3 +398,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-27, 18:55. §2m: flow CLDC1/05 launched; L1 returned.
 - 2026-12-27, 19:00. §2m: flow CLDC1/05 closed and answered; GABBRO1's optional wave withdrawn; `as01` retired.
 - 2026-12-27, 19:03. §2m: flow CLDC1/08 (six Opus resumes and the takeover of CINDER1).
+- 2026-12-27, 19:06. §2: the Fable limit made precise (two beside the steward).

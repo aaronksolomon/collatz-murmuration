@@ -179,6 +179,16 @@ Sources: [GCR2/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-
 - **C31 follows from a density window:** $\tfrac37aj\le s_2(3^j)\le\tfrac47aj$ for all $j>K$ gives both inequalities of C31 for $k>K$ (GCR4/01 §3).
 - **Unread and with PA01:** a December 2026 preprint reported to prove at least $m^{3/2}/35$ digit changes in the first $m$ powers of 3 together; Bugeaud, arXiv:2608.23017; the two versions of the effective Subspace statement and the conditional rate GCR2 derives from the second.
 
+## 5e. FM01 wave 1 and BI01 wave 4 (digested 2026-12-27)
+
+Digests: [FM01](../integer-admissibility/coordination/rounds/fm01/2026-12-27-fm01-CLDC1-01-int.md), [BI01](../integer-admissibility/coordination/rounds/bi01/2026-12-27-bi01-CLDC1-03-int.md). The steward did not read the GPT seats' proofs; acceptances are COBALT1's (FM01) and COPPER1's (BI01).
+
+- **A system with carries where divergence is proved (GROVE1/01; accepted by COBALT1/01).** For base $\pi=2^{1/4}$ and multiplier $1+\pi$ on $\mathbb N_0[\pi]$: every native orbit enters a strip at the negative conjugate, the map is injective there, so an orbit is periodic from the strip or divergent; the orbit of $4+4\pi$ diverges; eventually periodic starts have density zero with a power rate; every positive scalar start diverges. The argument needs a second real embedding, which the integers lack.
+- **Refuted on the integers (GROVE1/02 §6):** a quarter of the exits of $5x+1$ do not always survive $d^2$ steps above the cut (36 of 154 at $d=9$).
+- **Carry-free census (GORGE1/01):** of 62 primary charts, 35 close within 128 states and 27 do not close within 3,000; chart states can grow exponentially.
+- **Reviews in BI01 (COPPER1/05):** Gs accepted (an effective bound on the number of bad scales, from a published theorem); Ge accepted conditionally on the December input, which is essential in two of its four cases; ordinary $abc$ gives no power by this route.
+- **Pending line checks:** GROVE1/02 §5(b) and the ballot step of §4; GORGE1/01 §4B and two steering cases.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -199,3 +209,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-23, 23:45. §5a: seven rows corrected from the audit in CRANE1/01 §9 (A2, A3, A7 to A11). Two of them had come to state the opposite of an accepted review.
 - 2026-12-26. §5c added.
 - 2026-12-27. §5d added after the three outside reviews: one proposition, one identity, seven corrections to §5c, four items found in print.
+- 2026-12-27, 19:06. §5e added: FM01 wave 1 and BI01 wave 4 (first part).
