@@ -24,7 +24,7 @@ A flow is a launch order for one piece of work. It says which chats to open or r
 4. `## Context`: a few lines on what the flow is for and what waits on it.
 5. `## Launches`: one `###` section per launch, in launch order. The heading reads `L1 · SEAT · system; model; reasoning`, for people. Each section then holds, in this order:
    - the **launch block**: one fenced `yaml` block whose first key is `launch`;
-   - the **remit**: one short paragraph. For a round seat it points to the wave on the round's board. For a seat outside every round it is the whole instruction;
+   - the **remit**: one short paragraph. For a round seat it points to the wave on the round's board, and the board governs: an addendum made there after the flow was issued takes precedence over the remit's wording. For a seat outside every round it is the whole instruction;
    - the **sentence**: one fenced `text` block holding the exact prompt on one line.
 6. `## Close`: what happens when every launch has returned.
 7. Optionally `## Launch record` (see "After issue").

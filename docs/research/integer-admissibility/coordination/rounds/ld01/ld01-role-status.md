@@ -1,6 +1,6 @@
 # LD01 reservations and work directions
 
-**Launch gate: wave 1 returned 2026-12-20 and is digested in [CLDC1/01](2026-12-23-ld01-CLDC1-01-int.md). A second wave is drafted; optional.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-20; ready for the maintainer to launch.** One seat, one wave. The seat has not been invoked. The direction is frozen from the first claim. No outside review of the direction was made; see the [local contract](AGENTS.md).
+**The optional second wave is withdrawn (2026-12-27, [pm01 CLDC1/07](../pm01/2026-12-27-pm01-CLDC1-07-int.md) §2.5). The round closes when GALENA1 has given its second reading of GABBRO1/01 B3 and B6 in BI01 wave 4; its growing-support problem passes to Line A.** *Earlier gate text, kept as the record:* **Launch gate: wave 1 returned 2026-12-20 and is digested in [CLDC1/01](2026-12-23-ld01-CLDC1-01-int.md). A second wave is drafted; optional.** *Earlier gate text, kept as the record:* PREPARED on 2026-12-20; ready for the maintainer to launch.** One seat, one wave. The seat has not been invoked. The direction is frozen from the first claim. No outside review of the direction was made; see the [local contract](AGENTS.md).
 [Direction](ld01-direct.md) · [Intake](AGENTS.md) · [Priors](ld01-prior-map.md).
 
 ## Current wave instructions

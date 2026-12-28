@@ -168,6 +168,17 @@ Digests: [XP01 CLDC1/01](../integer-admissibility/coordination/rounds/xp01/2026-
 | Gs accepted; Ge accepted conditionally on the claimed effective Subspace Theorem | COPPER1/05 | Cross-system |
 | A null: for $3^k$, $k\le10^4$, no measured quantity at $3^k$ predicts its value at $9^k$; tripling transmits one third per step | COPPER1/06 | Not reviewed |
 
+## 5d. After the three outside reviews of 2026-12-27
+
+Sources: [GCR2/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR2-01-rev.md), [GCR3/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR3-01-rev.md), [GCR4/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR4-01-rev.md); the steward's [answer](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md) has the dispositions and the reruns.
+
+- **Proved (GCR2/01 §3; read and accepted by the steward). Block counts under tripling.** For $f$ on binary windows of length $L$ with $f(0\cdots0)=0$ and $F(N)$ the sum of $f$ over the zero-padded expansion of $N$: if $F(3N)\ge F(N)$ for every $N$, then $F(3N)=F(N)$ for every $N$. Reason: $N\mapsto3N$ preserves the uniform measure on digits. No universal block inequality with a positive gain exists; signed trade-offs, lifetimes of runs and the single sequence $3^k$ are not covered.
+- **An identity for doubled rows (GCR2/01 §2; checked by the steward on 10,800 integer pairs).** For halves $U,V$ of length $m$ and weight $v$, $A=B^m$, $Q=M^v$: $(D,c_{UV})=(A-Q,c_U+c_V)(A+Q,c_U-c_V)$. Valid for $(2,3)$ and for $(\tau,\pm\mu)$. The repository's `cr12` round met a doubled row as the case its exclusion arguments could not reach.
+- **Corrections to §5c.** (1) "Criticality is one function" holds when gains of both signs occur; the one-sided clause needs strictness. (2) "Exactly four critical systems" is within a class whose normalisation must be stated. (3) The baseline counts primitive necklaces and uses the complete quotient; nothing shows that a necklace closes with chance $1/N(D)$; a census by starts is not a count of a row's cycles. (4) "Cycles sit on convergent denominators" is not literally true: row 7307. (5) "Every long cycle is balanced" is an observation the baseline does not predict. (6) "Survival follows the fair walk" holds for $n\le2^{17}$ at the cut $2^{16}$; at least 25 of 95 and 6 of 138 survivors sit on cycles wholly above the cut, so at a fixed cut the ratio must in the end grow. (7) COPPER1's null is a null for the correlations it measured, at a resolution lower than stated.
+- **In print, found by the reviewers.** The limit in COPPER1/06 Proposition H: correlation $3^{-t}$ between $s_2(N)$ and $s_2(3^tN)$ (Schmid 1984; Drmota and Krattenthaler 2019). Independence in the limit of $s_2(t)$ and $s_2(t^2)$ for random $t$ (Steiner 2002). The general framework containing the four critical maps (M. C. Siegel, arXiv:2601.17030v5). The polynomial control $1+x^2$ over $\mathbb F_2[x]$ with a divergent trajectory (Matthews and Leigh 1987, Example 2).
+- **C31 follows from a density window:** $\tfrac37aj\le s_2(3^j)\le\tfrac47aj$ for all $j>K$ gives both inequalities of C31 for $k>K$ (GCR4/01 §3).
+- **Unread and with PA01:** a December 2026 preprint reported to prove at least $m^{3/2}/35$ digit changes in the first $m$ powers of 3 together; Bugeaud, arXiv:2608.23017; the two versions of the effective Subspace statement and the conditional rate GCR2 derives from the second.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -187,3 +198,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-23. §5b added.
 - 2026-12-23, 23:45. §5a: seven rows corrected from the audit in CRANE1/01 §9 (A2, A3, A7 to A11). Two of them had come to state the opposite of an accepted review.
 - 2026-12-26. §5c added.
+- 2026-12-27. §5d added after the three outside reviews: one proposition, one identity, seven corrections to §5c, four items found in print.

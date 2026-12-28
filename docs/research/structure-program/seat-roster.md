@@ -30,7 +30,7 @@ The maintainer now starts sessions with a launcher. Launch orders are issued as 
 
 | Flow | What it starts | State |
 |---|---|---|
-| [pm01 CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | Three fresh ChatGPT chats, GCR2, GCR3 and GCR4, on `6.3 Astra` with `Pro`, one review each: the next-stage proposal, COBALT1/02, COPPER1/06 | Launched 2026-12-27 by the maintainer's launcher. L1 returned at 18:38 ([GCR2/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR2-01-rev.md)); L2 and L3 not yet returned at 18:46 |
+| [pm01 CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | Three fresh ChatGPT chats, GCR2, GCR3 and GCR4, on `6.3 Astra` with `Pro`, one review each: the next-stage proposal, COBALT1/02, COPPER1/06 | **Closed 2026-12-27.** Launched by the maintainer's launcher; GCR2/01 returned at 18:38, GCR3/01 and GCR4/01 at 18:49; answered in [CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md) |
 | [pm01 CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes in existing chats: GEODE1 and GRANITE1 (`pa01` wave 4), GORGE1 and GROVE1 (`fm01` wave 2), GALENA1 (`bi01` wave 4) | Ready, 2026-12-27 |
 | [pm01 CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | The same three launches as CLDC1/05, in format 1 | Superseded by CLDC1/05 before any launch |
 
@@ -38,7 +38,7 @@ Item 1 of §2l (GCR1 or GCR2 on the proposal) is the same task as launch L1 of t
 
 **Chat names (the maintainer's rule, 2026-12-27, 18:10): the name of a seat's chat is its agent ID, and every chat already used as an agent follows it.** So a resume is a flow launch with `title` equal to the seat ID. A new chat is renamed to its seat ID after its first message; before a takeover the predecessor's chat is renamed `ID g1`. Details in the [format](../integer-admissibility/coordination/flow-format.md), "Chat names".
 
-Not yet issued as flows: the six Opus resumes (`xp01`, `vr01`), the takeover of CINDER1, and the optional GABBRO1 wave. Their sentences are in §2k.
+Not yet issued as flows: the six Opus resumes (`xp01`, `vr01`) and the takeover of CINDER1; their sentences are in §2k. The optional GABBRO1 wave is withdrawn and `as01` is retired (2026-12-27). COBALT1 and COPPER1 are not to be resumed until the steward drafts their next waves ([CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md) §4).
 
 ### 2l. Launch sheet of 2026-12-26 (the sentences of 2k are unchanged; this is their order)
 
@@ -395,3 +395,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-27, later. §2m: flow CLDC1/05 replaces CLDC1/04 (format 2, fitted to the launcher); note on chat titles.
 - 2026-12-27, 18:15. §2m: chat names; flow CLDC1/06 (five GPT resumes).
 - 2026-12-27, 18:55. §2m: flow CLDC1/05 launched; L1 returned.
+- 2026-12-27, 19:40. §2m: flow CLDC1/05 closed and answered; GABBRO1's optional wave withdrawn; `as01` retired.
