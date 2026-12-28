@@ -35,6 +35,7 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-27 |
 |---|---|---|
+| [CLDC1/09](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-09-flow.md) | Two Fable resumes, one wave each. COBALT1 in `fm01` (wave 2), COPPER1 in `bi01` (wave 5). | Ready |
 | [CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes. GEODE1 and GRANITE1 in `pa01`, GORGE1 and GROVE1 in `fm01`, GALENA1 in `bi01`. | Ready |
 | [CLDC1/08](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-08-flow.md) | Six Opus resumes. CAIRN1, CYGNUS1 and COMET1 in `xp01`, CLOVER1, CHALK1 and CRANE1 in `vr01`. Last comes the CINDER1 takeover in a fresh chat. | Ready |
 | [CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md) | GCR2 reviewed the next-stage proposal, GCR3 reviewed COBALT1/02 and GCR4 reviewed COPPER1/06. | Closed. All three returned and were [answered in CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md). |
@@ -118,3 +119,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27, 19:06. §2: the Fable limit made precise (two beside the steward).
 - 2026-12-27. Separated setup and execution. The PM01 trial established prompt matching and one Collatz sidebar section for ChatGPT.
 - 2026-12-27. Recorded the four confirmed manual sends in CLDC1/06.
+- 2026-12-27, 19:56. §2m: flow CLDC1/09 (the two Fable line leads). Opus seats always run on the latest Opus model (the maintainer).

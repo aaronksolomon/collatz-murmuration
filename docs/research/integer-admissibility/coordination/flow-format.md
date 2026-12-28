@@ -120,6 +120,10 @@ it GPT 6 Pro. Use the launcher's current names when preparing a new flow.
 For example, older Opus 5.5 assignments need an explicit supported choice
 for the next wave. Never silently substitute a model or level.
 
+**Opus seats always run on the latest Opus model the launcher offers**
+(the maintainer, 2026-12-27). Today that is `Opus 5.6`. Write the model
+by name in each launch block, as for any other seat.
+
 ## Validate and hand off
 
 Read the file back as the execution agent will. Check the whole file before
