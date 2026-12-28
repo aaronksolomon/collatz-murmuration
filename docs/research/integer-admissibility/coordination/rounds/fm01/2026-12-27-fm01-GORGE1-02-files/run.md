@@ -37,3 +37,5 @@ Command `clang++ -std=c++17 -O3 -ftrapv -I/opt/homebrew/include extend.cpp -L/op
 ## F · Paths from the inner disk · before execution
 
 Command `clang++ -std=c++17 -O3 -ftrapv -I/opt/homebrew/include inner.cpp -L/opt/homebrew/lib -lgmpxx -lgmp -o inner && ./inner 67108864`. Same tools, 1800 s, 8 GB. Load E's four local graphs. Traverse all inner starts N<=100000 in order of increasing norm and coordinates. On encountering a missing edge recompute it from its source through 67108864 steps, then follow any newly established return as well. Visit each graph vertex at most once in this pass. Record first inner source, exit, tested steps and whether it returned. If 1550 s have elapsed leave remaining E edges in place and mark their true bound. Recompute graph and cycle checks for each map. Preserve the exact uniform E coverage and gains beyond it separately.
+
+**F outcome.** Exit 0 in 42 s. [Code](inner.cpp), [basins after F](deep.csv). Same inactive function warning as E. In pp,pm,mp,mm order the inner traversal reached 6,11,7,4 missing edges. 3,4,3,3 returned. This leaves just 15 distinct terminal exits for all unresolved inner starts. Cycle sets unchanged.
