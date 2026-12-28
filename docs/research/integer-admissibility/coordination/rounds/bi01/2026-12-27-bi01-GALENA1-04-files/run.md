@@ -19,3 +19,13 @@ clang++ -std=c++17 -O3 rows.cpp $(pkg-config --cflags --libs gmp) -o rows
 ./rows > rows.txt
 python3.13 summarize.py rows.txt > summary.txt
 ```
+
+**Run 1 record.** Freeze [ed90ce10](https://github.com/aaronksolomon/Collatz_Project/commit/ed90ce1078fbbd5793c4334da3062a73c0b68dbd). [Generator](rows.cpp), [analysis](summarize.py), [all summary lines](summary.txt). All six stderr checkpoints reached, 200001 rows (17521123 bytes), 72 summary lines through both trigger windows. The outer macOS /usr/bin/time -l reported 50.49 seconds real and then exited 1 on a prohibited kern.clockrate query for profiling. No Python traceback or assertion failure. Peak RSS unavailable. Treat as a completed output with failed wrapper, verify below without profiling. The regenerable row table stays local, SHA-256 dba01cea1c085b2ebb67478f1b558dfa568108e68924c690c6ecf61b9c37dacb. Summary SHA-256 c6a24ada232aff508b39a5d7a9e9b8b836d7cfd8ab1f3d341e2aa486292da510.
+
+Each row begins j,L,S. At parent indices two tuples follow, power first, each (L,S,L₀,S₀,L₁,S₁,M₀,M₁,s(E),κ₂,κ). In the summary, edge 0 means lower. Window stops are exclusive. Tail 0 means low parent and 1 means high. Triples count low even, low odd, both. Blocks prepend the denominator. Trigger arrays give sample size, sums of L,S,s(E),κ₂,κ,M₀,M₁ then sums of 2X−L for the four counts S,s(E),κ₂,κ, first for the intersection then for all corresponding parents.
+
+Run 1 saw zero violations and zero equalities on 199874 power margins. The last lower and upper misses were 104 and 218. One square control failed at k=68. Only high parent to low odd child triggered the mechanism comparison. No significance claim.
+
+## Run 2 · independent check registered after the first output
+
+Same local environment, serial, ≤1500 s wall and 8 GB, working storage below 1 GB by construction. Command `timeout 1500 python3.13 verify.py rows.txt`. Rebuild all 200001 powers with CPython integers and bit_count. Check the saved power tuples, both minima and ratio witnesses, all failures and equalities. Verify the density-window predicates using integer powers of 2 and 3 at every uncertain boundary from the integer bit length. Check the claimed absolute and relative minimizers after 218 by differences of exponents and cross multiplication. Independently regenerate the window ranks for both populations by integer keys and compare all tail and block lines to summary.txt. Recheck the four trigger lines. The control generator itself is not replicated wholesale. Recover its failing parent from the seed with a separate implementation of the first few MT19937-64 words and check the pair. Require the file digests above. No change to the first run's design or new prediction.
