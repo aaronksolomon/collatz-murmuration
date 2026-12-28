@@ -24,6 +24,16 @@ Which system every seat of the [structure program](README.md) runs on, and the s
 
 **Limit from 2026-12-20: at most two Claude seats running at once.** GPT seats have no such limit. Order for the Claude slots: COPPER1, VEGA1, CINDER1 (all resumed on 12-20), then CITRINE1, then COBALT1. See the [handoff](steward-handoff.md) §12.
 
+### 2m. From 2026-12-27: launch orders are flow files
+
+The maintainer now starts sessions with a launcher. Launch orders are issued as `-flow` files, which the launcher reads ([format](../integer-admissibility/coordination/flow-format.md)). Sections 2a to 2l below stay as the record, and their sentences remain valid for a launch by hand.
+
+| Flow | What it starts | State |
+|---|---|---|
+| [pm01 CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) | Three fresh GPT sessions, GCR2, GCR3 and GCR4, one review each: the next-stage proposal, COBALT1/02, COPPER1/06 | Ready, 2026-12-27 |
+
+Item 1 of §2l (GCR1 or GCR2 on the proposal) is the same task as launch L1 of this flow. Start one of the two, not both. The other items of §2l have not been issued as flows yet.
+
 ### 2l. Launch sheet of 2026-12-26 (the sentences of 2k are unchanged; this is their order)
 
 Nothing drafted on 2026-12-23 has run except COBALT1 and COPPER1, which have returned. In order of value:
@@ -329,6 +339,7 @@ A key for the names that predate the first-letter rule: TAHOE1 and RIGEL1 are GP
 | **G**ROVE1 | `fm01` | GPT | Reserved |
 | **C**ORAL1 | `as01` | Claude | Reserved |
 | **G**LACIER1 | `as01` | GPT | Reserved |
+| **G**CR2, **G**CR3, **G**CR4 | `pm01`, outside every round | GPT | Reserved 2026-12-27 by flow CLDC1/04; one review each |
 
 ## 4. Seats of finished rounds
 
@@ -374,3 +385,4 @@ Take over as ID in FOLDER_URL under the seat takeover rule, and read and follow 
 - 2026-12-23, later. §2j added after four digests.
 - 2026-12-23, 23:55. §2k added.
 - 2026-12-26. §2l added.
+- 2026-12-27. §2m added: launch orders are now flow files; GCR2, GCR3 and GCR4 reserved.
