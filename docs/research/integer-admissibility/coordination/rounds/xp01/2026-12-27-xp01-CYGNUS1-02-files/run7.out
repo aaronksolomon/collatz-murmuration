@@ -1,0 +1,7 @@
+(a) model: G= cycles 81, violations 0, equality in 0
+(a) M_star: G={1: 16, 2: 17, 3: 8, 4: 18, 5: 9, 6: 10, 7: 12} cycles 15, violations 0, equality in 3
+(b) D'': comparisons 18648, disagreements 0
+(c) E'' all as stated: True [(2, 2, 1, True), (2, 4, 1, True), (2, 8, 1, True), (3, 3, 1, True), (3, 3, 2, True), (3, 9, 1, True), (3, 9, 2, True), (5, 5, 1, True), (5, 5, 2, True), (5, 5, 3, True), (5, 5, 4, True)]
+(d) F: h=0b110 violations 0
+(d) F: h=0b11000 violations 0
+(d) largest ratio count/bound 0.500
