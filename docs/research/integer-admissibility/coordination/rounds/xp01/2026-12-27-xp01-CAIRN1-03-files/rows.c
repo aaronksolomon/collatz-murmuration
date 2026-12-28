@@ -175,6 +175,9 @@ int main(int argc, char **argv) {
         for (int s = 0; s < 3; s++) if (L[s])
             printf("row %s n=%d stratum=%s lyndon=%ld closes=%ld in_domain=%ld E=%.6f EL=%.6f\n", sys, n, SYS == 2 ? "all" : nm[s], L[s], C[s], CD[s], E[s], EL[s]);
         if (Q == 2) printf("moebius_check n=%d mismatched_classes=%d\n", n, bad);
+        if (getenv("CLASSES"))
+            for (uint32_t i = 0; i < HC; i++) if (cused[i] && cls[i].n == n)
+                printf("class n=%d log2D=%.3f lyndon=%ld pass=%ld closes=%ld stratum=%d\n", n, cls[i].absD_log2, cls[i].lyn, cls[i].pass, cls[i].close, cls[i].balanced);
         fflush(stdout);
     }
     return 0;
