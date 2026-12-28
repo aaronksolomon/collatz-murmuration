@@ -52,3 +52,7 @@ Command `python3 controls.py integer && ./control integer && python3 controls.py
 |---|---|---|---|
 |Nonreal|[grid](ring_grid.csv)|[pairs](ring_pairs.csv)|[ratios](ring_summary.csv)|
 |Integer|[grid](integer_grid.csv)|[pairs](integer_pairs.csv)|[ratios](integer_summary.csv)|
+
+## H · Final normalization and internal checks · before execution
+
+Command `python3 audit.py`. Saved tables A–G only. Export both ratios and both unconditional means on every scalar tag for m=14..28 and 30. Recompute ratios as exact fractions from raw counts, check the decision rule and interval predictions, verify F's direct zero checks and medians and G's bands. Reconcile the total and period counts with the stored bins. No new walk, necklace, pair generation or prior divisor recount. 1800 s, 8 GB, estimated under 100 MB.
