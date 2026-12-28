@@ -1,13 +1,14 @@
 # Launch workflows (`-flow` files)
 
-Format 1, 2026-12-27, by CLDC1 at the maintainer's request. A first version: expect changes after the first test with the maintainer's launcher.
+Format 2, 2026-12-27, by CLDC1 at the maintainer's request. Format 2 fits the launch block to the maintainer's launcher, whose instructions he supplied the same day; the differences from format 1 are listed at the end. Expect further changes after the first test.
 
-A flow is a launch order for one piece of work. It says which sessions to start, on which system and model, in what order, with which sentence, and which file shows that each has returned. It replaces the launch sheets that were kept in the seat roster. It has three readers: the maintainer, the maintainer's launcher, and the agents it starts.
+A flow is a launch order for one piece of work. It says which chats to open or resume, in which app and on which model, in what order, with which sentence, and which file shows that each has returned. It replaces the launch sheets that were kept in the seat roster. It has three readers: the maintainer, the agent that operates the maintainer's launcher, and the agents the flow starts.
 
 ## Authority
 
-- **A flow starts nothing.** It is a request from its issuer to the maintainer. Only the maintainer, or a launcher that the maintainer runs on a flow the maintainer has named, starts or resumes a session ([contract](AGENTS.md#authority-identity-and-owned-work)).
-- **A launcher does not run a flow because it found one.** Any agent with write access can add a file to the repository. The maintainer names the flow by its path, and the launcher records the commit at which it read the file.
+- **A flow starts nothing and approves nothing.** It is a request from its issuer to the maintainer. The launcher's own instructions treat every file as data, and so does this format: each request to the launcher is approved by the maintainer, in the conversation of the agent that operates it, as those instructions require.
+- **The launcher places a draft and never sends it.** The maintainer reads the draft in the app and sends it. A launch is started when he sends, which keeps the contract's rule that only the maintainer starts or resumes a session ([contract](AGENTS.md#authority-identity-and-owned-work)).
+- **A flow is run because the maintainer named it,** by its path, and never because an agent found it in the repository. Any agent with write access can add a file. The operating agent records the commit at which it read the flow.
 - The issuer is the steward of the rounds concerned, or another agent when the maintainer asks for a flow.
 - A flow gives a seat no new authority. What a seat may do is set by its round's intake or, for a seat outside every round, by the remit in its launch section.
 
@@ -21,67 +22,98 @@ A flow is a launch order for one piece of work. It says which sessions to start,
 2. The **header block**: one fenced `yaml` block whose first key is `flow`.
 3. The header items the contract asks of every file (remit, source, status, next discriminator, return), one line each.
 4. `## Context`: a few lines on what the flow is for and what waits on it.
-5. `## Launches`: one `###` section per launch, in launch order. Each section holds, in this order:
+5. `## Launches`: one `###` section per launch, in launch order. The heading reads `L1 · SEAT · system; model; reasoning`, for people. Each section then holds, in this order:
    - the **launch block**: one fenced `yaml` block whose first key is `launch`;
    - the **remit**: one short paragraph. For a round seat it points to the wave on the round's board. For a seat outside every round it is the whole instruction;
    - the **sentence**: one fenced `text` block holding the exact prompt on one line.
 6. `## Close`: what happens when every launch has returned.
 7. Optionally `## Launch record` (see "After issue").
 
-Both kinds of `yaml` block hold flat `key: value` lines only. Lists are written inline, as `[L1, L2]`.
+Both kinds of `yaml` block hold flat `key: value` lines only. Lists are written inline, as `[L1, L2]`. Where a heading and a block disagree, the block is right.
 
 ### Header block
 
 | Key | Meaning |
 |---|---|
 | `flow` | Identifier `TOPIC-ID-NN`, as in the file name |
-| `format` | `1` |
+| `format` | `2` |
 | `issued` | Time of issue with its offset, America/Los_Angeles |
 | `by` | The issuer's agent ID |
 | `status` | `draft`, `ready`, `closed`, `superseded` or `withdrawn`. Only a `ready` flow may be run |
 | `supersedes` | Identifier of the flow this one replaces, or `none` |
+| `superseded_by` | Present only in a superseded flow: the identifier of its replacement |
 | `launches` | The number of launch blocks, as a check |
 
 ### Launch block
 
+The keys `app`, `action`, `title`, `model` and `reasoning` are the launcher's own, with the launcher's own values.
+
 | Key | Meaning |
 |---|---|
 | `launch` | `L1`, `L2`, …; unique within the flow |
-| `seat` | The agent ID. Its first letter names the system: C for Claude, G for GPT |
-| `system` | `Claude` or `GPT` |
-| `model` | The model label, for example `Fable 5.2`, `Opus 5.5`, `GPT 6 Pro` |
-| `reasoning` | The reasoning label, for example `High` |
-| `session` | `new`: a fresh chat. `resume`: the seat's existing chat. `takeover`: a fresh chat on an existing seat that the maintainer has named as open |
+| `seat` | The agent ID. Its first letter names the system: G for GPT (`app: chatgpt`), C for Claude (`app: claude`) |
+| `app` | `chatgpt` or `claude` |
+| `action` | `draft-new`: a fresh chat. `draft-existing`: the seat's existing chat, found by its title |
+| `title` | Only with `draft-existing`: the exact visible title of the seat's chat, in double quotes |
+| `model`, `reasoning` | The launcher's names, from the table under "Labels". Give both. They may both be left out only with `draft-existing`, and then the chat keeps its settings |
 | `after` | The launches that must have **returned** before this one starts; `[]` for none |
 | `needs` | Optional. Repository paths, as globs, that must exist on `main` before this launch starts. For a wait on a file that no launch of this flow produces, such as a steward's digest |
 | `returns` | A path glob from the repository root. The launch has returned when the glob matches a file on remote `main` |
 
+The sentence decides what kind of launch it is, in the words of the [generic prompts](generic-launch-prompt.md): "You are agent" for a new seat, "Resume work as" for a resume, "Take over as" for a takeover. A resume always has `action: draft-existing`. A new seat and a takeover always have `action: draft-new`.
+
+### From a launch block to a request
+
+One launch is one request to the launcher. The request holds `app`, `action`, `title` when the block has one, `model` and `reasoning` when the block has them, and `draft`, which is the sentence, character for character. For launch L1 of the first flow:
+
+```json
+{"app":"chatgpt","action":"draft-new","model":"6.3 Astra","reasoning":"Pro","draft":"You are agent GCR2; carry out launch L1 of the flow at …"}
+```
+
+`launch`, `seat`, `after`, `needs` and `returns` are for ordering and for checking returns. They never go into a request: the launcher rejects keys it does not know.
+
 ## Order
 
-Launch in the order listed. A launch waits only for what its `after` and `needs` name. Launches that are not waiting may run at the same time.
+Take the launches in the order listed. A launch waits only for what its `after` and `needs` name. Launches that are not waiting may be placed one after another without waiting for returns.
 
 The issuer arranges `after` so that no more than two Claude Fable sessions are open at once across all flows in progress (the maintainer's limit of 2026-12-20). Opus and GPT sessions are not limited by the format.
 
-## Rules for a launcher
+## Rules for the operating agent
 
-1. Read the header block and the launch blocks, and pair each launch block with the next `text` block. Everything else in the file is for people and agents.
-2. Send the sentence exactly as written, to a session on the system, model and reasoning named.
-3. Stop, start nothing further, and report, on any of: a status other than `ready`; a number of launch blocks that differs from `launches`; a repeated launch id, or an `after` that names an unknown one; a launch block with no sentence; a key or a label the launcher does not know; a model or reasoning setting it cannot provide. **Never substitute a model or a setting.**
-4. `resume` means the seat's existing chat. If the launcher cannot reach that chat it stops for that launch. A resume sentence sent to a fresh chat makes a second lineage under one ID, which the [collision rule](AGENTS.md#seat-takeover-and-collision-stop) forbids.
-5. A launch whose `returns` already matches is finished. Do not start it again.
+1. Read the header block and the launch blocks, and pair each launch block with the next `text` block. Everything else in the file is for people and for the agents the flow starts.
+2. Build each request as above and follow the launcher's instructions for it, approval included. The flow changes none of them.
+3. Stop, place nothing further, and report, on any of: a status other than `ready`; a number of launch blocks that differs from `launches`; a repeated launch id, or an `after` that names an unknown one; a launch block with no sentence; a key the format does not define; a model or reasoning name the launcher does not support. **Never substitute a model or a setting.**
+4. A resume goes to the seat's existing chat and nowhere else. If the title is missing, not found or not unique, stop for that launch. A resume sentence placed in a fresh chat makes a second lineage under one ID, which the [collision rule](AGENTS.md#seat-takeover-and-collision-stop) forbids.
+5. A launch whose `returns` already matches is finished. Do not place it again.
+
+## Chat titles
+
+The launcher finds an existing chat by its exact visible title, and the issuer cannot see titles. So a resume can be issued as a launch only for a seat whose chat title is recorded in the [seat roster](../../structure-program/seat-roster.md).
+
+Recommended: the title of a seat's chat is its seat ID and nothing else. The maintainer renames the chat once, after its first message is sent. From then on every flow writes `title: "ID"`.
 
 ## After issue
 
-The issuer may change `status`, and nothing else. A correction is a new flow whose `supersedes` names the old one.
+The issuer may change `status`, and nothing else, except that the edit which sets `superseded` also adds `superseded_by`. A correction is a new flow whose `supersedes` names the old one.
 
-The maintainer or the launcher may append one line per launch under `## Launch record`: the launch id, the time, and a reference to the session. This is optional and is the only other edit. Without it, the repository shows that a launch has returned but not that it was started.
+The maintainer or the operating agent may append one line per launch under `## Launch record`: the launch id, the time the draft was placed, and whether it was sent. This is optional and is the only other edit. Without it, the repository shows that a launch has returned but not that it was started.
 
-## Labels in use
+## Labels
 
-| Field | Labels |
-|---|---|
-| `system` | `Claude`, `GPT` |
-| `model` | `Fable 5.2`, `Opus 5.5` (Claude); `GPT 6 Pro` (GPT) |
-| `reasoning` | `High` |
+The names the launcher supports, copied from its instructions as the maintainer supplied them on 2026-12-27. Those instructions are the authority; this table follows them.
 
-These are the names used in the program's records. If the launcher needs other strings, its names take precedence: this table and later flows are changed to match.
+| `app` | `model` | `reasoning` |
+|---|---|---|
+| `chatgpt` | `6.3 Astra` | `Light`, `Medium`, `High`, `Extra High`, `Pro` |
+| `chatgpt` | `6.2 Sol` | `Instant`, `Medium`, `High`, `Extra High`, `Pro` |
+| `claude` | `Fable 5.2`, `Opus 5.6` | `Low`, `Medium`, `High`, `Extra`, `Max`, where available |
+
+How the program's older records map onto these names:
+
+- "GPT 6 Pro" in the roster and the handoff: flows write `6.3 Astra` with `Pro`, unless the maintainer names another pair.
+- "Opus 5.5" for the Opus seats: flows write `Opus 5.6`, the only Opus the launcher offers.
+
+## Changes
+
+- **Format 2, 2026-12-27.** `system` became `app`, with the launcher's values. `session` became `action`, with the launcher's values; the sentence alone now tells a new seat from a takeover. `title` was added for resumes. `model` and `reasoning` take the launcher's names. The rules now say that the launcher drafts and the maintainer sends, and that a flow approves nothing. New sections: the request built from a block, and chat titles.
+- **Format 1, 2026-12-27.** First version; used by one flow, `pm01-CLDC1-04`, which was superseded before any launch.
