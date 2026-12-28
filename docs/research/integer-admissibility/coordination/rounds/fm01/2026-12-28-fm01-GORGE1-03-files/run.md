@@ -17,3 +17,13 @@ Command `clang++ -std=c++17 -O3 -ftrapv pairs.cpp -o pairs && ./pairs fit && pyt
 ## C · Reformat B · before execution
 
 Command `python3 summarize.py fit`. B's saved 873 rows only. Check all grid and count labels in order and report central, median and extreme ratios. 1800 s, 8 GB, estimated <100 MB.
+
+**C outcome.** Exit 0. All grid keys agree. Even-row local medians for m=14,16,18,20,22,24,26 are 0.567, 0.678, 0.633, 0.507, 0.576, 0.577, 0.527 for T+ and 0.495, 0.616, 0.536, 0.455, 0.501, 0.535, 0.442 for T-. At m=24 the single central value for T- is 1.204. Its neighboring values make the median 0.535. The nine-modulus median is the primary statistic.
+
+## D · Frozen forecast for 28 · before any design or count at 28 or 30
+
+I predict **no weakening**. From the last four even training rows I expect the median normalized difference in [0.40,0.65] for T+ and [0.33,0.60] for T- at 28, lower than the respective median of the first three balanced rows (0.633177 and 0.536230 rounded), and below the local median for the sum at the same h. I expect the single central difference below 1 for both, with lower confidence. At 30 I predict the same inequalities and use the same ranges.
+
+Decision rule for these scalar panels. Call the depletion persistent if at least three of four new sign-row difference medians are at or below their sign's early reference and all four are below the corresponding sum medians. Call weakening if at least three are above their early references and the gap to 1 shrinks in those cells. Otherwise undecided. If only 28 fits, require both signs in place of three of four. Use unrounded comparisons. This tests a finite trend, without a power fit or a claim for determinant factors.
+
+Command `python3 design.py 28 28 hold && ./pairs hold && python3 summarize.py hold`. Both signs, balanced m=28 v=14, A's grid rule, B's executable and C's reporting. Bound 1800 s, 8 GB, expected under 1.3 GB.
