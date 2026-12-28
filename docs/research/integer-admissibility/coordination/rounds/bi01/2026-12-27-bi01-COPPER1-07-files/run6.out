@@ -1,0 +1,14 @@
+# run6: seeds 212, rows < 36; births 93133; digit comparisons 2233448; failures 0; rho divisible by 3: 0
+# j  period 2*3^(j-1)  changes in one period of 1/3^j  3^(j-1)+(-1)^(j-1)  longest run of equal digits in the period  floor(theta j)+1
+1 2 2 2 1 2
+2 6 2 2 3 4
+3 18 10 10 4 5
+4 54 26 26 6 7
+5 162 82 82 7 8
+6 486 242 242 9 10
+7 1458 730 730 11 12
+8 4374 2186 2186 12 13
+9 13122 6562 6562 14 15
+10 39366 19682 19682 15 16
+11 118098 59050 59050 17 18
+12 354294 177146 177146 19 20
