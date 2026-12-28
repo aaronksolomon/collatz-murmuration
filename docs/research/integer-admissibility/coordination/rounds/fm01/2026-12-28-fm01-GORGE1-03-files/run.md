@@ -43,3 +43,12 @@ Command `clang++ -std=c++17 -O3 -ftrapv control.cpp -o control && python3 contro
 ## G · Integer control and further C43 test · before execution
 
 Command `python3 controls.py integer && ./control integer && python3 controls.py integer report` with F's executable. Integer B=2, M=3, unit translation (negating it preserves both events). v=14..19, m nearest to v log2(3) by exact comparison of powers. Ordered distinct halves. Test G=2^m+3^v and the four offsets ±2, ±4, also the five odd h around the mean-five center using squared Euclidean size. Integer index h. Direct histogram check for v=14 at G. Forecast the C43 difference ratio in [0.8,1.25] at G, and test the proposed extension that the median over G and the four offsets is also in this interval. Test the same prediction as a control around the mean-five center without assuming it there. No primitive necklace counts. 1800 s, 8 GB, estimate below 1.5 GB. Run after F exits.
+
+**F outcome.** Exit 0 in 105 s. Peak RSS 3724279808 bytes, both direct checks passed, no exact zero sums or distinct zero differences. Median D below median S on all 18 sign rows, including the four forecast cells.
+
+**G outcome.** Exit 0 in 19.17 s. Peak RSS 2353496064 bytes, higher than estimated and within the allowance. Histogram check passed. All six D values at G and all six five-offset medians inside [0.8,1.25]. All six D medians around mean five below 0.8. [Grid and summary program](controls.py), [counter](control.cpp). Compiled once. The integer upper endpoint in the grid program was set to v=19 before G. F used only its ring branch.
+
+| Domain | Grid | Ordered counts | Summary |
+|---|---|---|---|
+|Nonreal|[grid](ring_grid.csv)|[pairs](ring_pairs.csv)|[ratios](ring_summary.csv)|
+|Integer|[grid](integer_grid.csv)|[pairs](integer_pairs.csv)|[ratios](integer_summary.csv)|
