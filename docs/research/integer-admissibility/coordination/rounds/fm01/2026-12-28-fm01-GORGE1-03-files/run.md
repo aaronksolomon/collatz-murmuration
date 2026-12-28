@@ -11,3 +11,9 @@ Command `python3 design.py 14 27 fit && python3 bins.py`. m=14..27, v=floor and 
 ## B · Training panel · before execution
 
 Command `clang++ -std=c++17 -O3 -ftrapv pairs.cpp -o pairs && ./pairs fit && python3 summarize.py fit`. A's grid on 14..27 only. T+ and T-, distinct ordered pairs at one equal-weight cut, including nonsquare repetitions. Count both events and zero residues, report raw counts and normalize with K²/h² for odd scalar h. Check streaming moments against A. Use direct pair tests for a small sample of complete m=14 cells, assert parity and diagonal removal. Nine local h around mean 5 for the difference diagnose modulus sensitivity, with the center and median reported separately, plus one central h for the sum. Mean matching may require extending past the ladder endpoints. The ladder itself uses one nearby odd scalar at each dyadic norm target. All comparisons of ratios use exact fractions. Checkpoint each modulus. 1800 s wall, 8 GB, estimated <1 GB. No held-out data.
+
+**B outcome.** The count completed in 32 s with reported peak RSS 737837056 bytes, four direct checks and 873 data rows. The combined command exited 1 after the count. The summarizer looked up D in the pair file instead of the grid. Swapped the two row bindings. The counts are unchanged.
+
+## C · Reformat B · before execution
+
+Command `python3 summarize.py fit`. B's saved 873 rows only. Check all grid and count labels in order and report central, median and extreme ratios. 1800 s, 8 GB, estimated <100 MB.
