@@ -89,3 +89,19 @@ for i in range(3):
     for a in miss[i]:
         print(len(a),[j for j in a if j<219],[j for j in a if j>=219])
 ```
+
+**Run 4 outcome.** Freeze [31619e84](https://github.com/aaronksolomon/Collatz_Project/commit/31619e8403633a86993ebca95e0abc4f13e03011), exit 0. Each header gives role (0 parent, 1 square, 2 tripled square), total, length mismatches. Its next two lines give the lower then upper failure count, indices before 219, indices from 219.
+
+```text
+0 99937 0
+3 [79, 99, 165] []
+7 [74, 81, 83, 114, 167, 176, 192] []
+1 99937 49733
+2 [136, 218] []
+2 [144, 174] []
+2 99937 61939
+2 [141, 201] []
+3 [149, 153, 171] []
+```
+
+No control failures from index 219 in any of the three roles. Only role 0 has matching lengths by construction. No samples added or observations dropped. Final consumption is four slots including the failed verifier and the diagnostic. No process left running.
