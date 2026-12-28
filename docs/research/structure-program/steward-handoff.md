@@ -227,7 +227,7 @@ All seats of CY01 wave 4, BI01 wave 2 (except CINDER1, paused mid-wave by the ma
 - **Done at once:** the ledger cells; a BI01 board addendum (the takeover's first file is 03; the linear-programming item is withdrawn as written); a PA01 board addendum (the two versions of the Subspace input; Liu's and Bugeaud's papers on the digits of $3^k$, unread; base-6 automata).
 - **Not done, waiting for GCR3 and GCR4:** the steward's answer to the three reviews, item by item, in `pm01`; the split of C29; the replacement for the linear-programming item; the decision on Lines A and B. **GCR2's point to keep in view: the steward runs on Fable and counts toward the limit of two.**
 
-## 22. 2026-12-27, 19:40: the three reviews answered; what is in force
+## 22. 2026-12-27, 19:00: the three reviews answered; what is in force
 
 - **All three reviews of flow CLDC1/05 returned and are answered** in [pm01 CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md); the flow is closed. §21's "not done" list is done except the two digests.
 - **In force (CLDC1/07 §4):** two lines with GCR2's restrictions. Line B starts inside FM01 wave 2 (GORGE1: whole-row counts, then the doubled-row table; GROVE1: prior art and the residue question); no new round before those tables; COBALT1 not resumed before then. Line A stays in BI01: the linear-programming item is withdrawn (a block count that never decreases under tripling is invariant) and replaced by a signed trade-off for the seat that takes over CINDER1; COPPER1's next wave waits for PA01 on Liu's preprint; GALENA1 has the tail tests and the density window. AS01 retired; XP01 closes after wave 2; LD01 closes after GALENA1's second reading; PA01 and VR01 stand.
