@@ -32,9 +32,12 @@ within topic/ID and never wraps. Types: work/rev/prop/int/flow. Use America/Los_
 dates; headers record remit, source, status, next discriminator and return.
 No agent folders, empty artifact directories, separate queue or redundant manifest.
 
-**Maintainer instruction, 2026-12-27.** `flow` is a launch workflow: a signed,
-dated launch order issued by a round's steward in the [flow format](flow-format.md).
-A flow starts and approves nothing; the maintainer starts every session.
+**Maintainer instruction, 2026-12-27.** A `flow` is a dated launch order. The [setup agent](flow-format.md) publishes
+it and hands the path and commit to the maintainer. A separate
+[execution agent](launch-execution.md) normally stages the approved drafts,
+then verifies and organizes the chats. Only the maintainer sends. A published
+flow grants no launch authority. Setup and execution agents make no research
+claim for the seats they prepare or launch.
 
 ## Atomic claim and publication
 

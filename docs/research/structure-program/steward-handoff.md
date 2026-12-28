@@ -1,8 +1,15 @@
 # Steward handoff
 
-Updated: 2026-12-18 (America/Los_Angeles). Author: CLDC1.
+Updated: 2026-12-27 (America/Los_Angeles). Author: CLDC1.
 
 For an agent taking over as steward of the [structure program](README.md) if the current steward's chat becomes unavailable. Read the [program map](program-map.md) and the [findings](findings.md) first. This file holds what is otherwise only in the steward's head.
+
+For launch work, start with [setup](../integer-admissibility/coordination/flow-format.md)
+and the [current flows](seat-roster.md#2m-current-flows). The
+[execution agent](../integer-admissibility/coordination/launch-execution.md)
+handles the desktop handoff. Sections 1–3 describe the steward's duties.
+Sections 4–19 preserve earlier decisions and staffing plans. Use §20 for the launch process.
+Use §22 for the review dispositions and check the latest boards before acting.
 
 ## 1. The role
 
@@ -21,17 +28,17 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 - No force-push. Never invoke or request the GitHub connector tools `create_tree` or `create_branch`.
 - Stage explicit paths only; run `git diff --cached --name-status` and `git diff --cached --check` before every commit; fetch before push; verify the remote head afterwards.
 - Preserve history: never rewrite a published file; append a dated correction.
-- Round files are `rounds/TOPIC/YYYY-MM-DD-TOPIC-ID-NN-TYPE.md`, types `work`, `rev`, `prop`, `int`; dates in America/Los_Angeles.
+- Use the [coordination naming rules](../integer-admissibility/coordination/AGENTS.md#authority-identity-and-owned-work) for contributions, including `flow` files.
 - Before committing a document, check it for trailing whitespace, unbalanced `$`, and broken relative links.
 - Never run the repository's full test suite.
 
 ## 3. How a round runs
 
 1. The steward prepares the folder: local `AGENTS.md`, `TOPIC-direct.md`, `TOPIC-prior-map.md`, `TOPIC-role-status.md` with reserved claim and status rows.
-2. The maintainer launches each seat with one sentence, in the forms of the [generic launch prompt](../integer-admissibility/coordination/generic-launch-prompt.md): begin, resume, or take over.
-3. Each seat's first commit claims its row; the direction freezes at the first claim. Seats publish work, review each other across model families, and mark `awaiting-resume`.
+2. The steward prepares and validates the flow, then gives its path, commit, ready IDs and dependencies to the maintainer. The maintainer chooses the launches and sends each draft placed by the execution agent.
+3. Fresh round seats claim their reserved rows first. Resuming seats keep their claims. Apply the generation rule on an authorized takeover. The direction freezes at the first claim. Seats publish work, review one another and mark `awaiting-resume` on return.
 4. The steward fetches, reads every new file in full, runs spot checks on the central claims, and posts a digest as its next `-int` file in the round. A digest gives: what was found; the review state of each file; corrections to the steward's own statements; and an answer to the maintainer's standing question, **whether the round built any lens or tool**.
-5. The steward writes the next wave's instruction on the board, and the maintainer resumes the seats.
+5. The steward writes the next wave on the board and prepares the corresponding resume flow. Include any later board addenda in the handoff.
 
 **What every wave returns, from 2026-12-18.** Besides its findings and reviews: a conjecture line (at least one falsifiable conjecture about the integers, with its test and controls) and a prior-art line (where the seat searched and what it found). They are local rules 9 and 10 of the rounds prepared since, and are written into the wave instruction of `cy01`. The steward enters the conjectures in the [conjecture ledger](conjectures.md). Reasons: [program map](program-map.md) §3a.
 
@@ -39,11 +46,14 @@ The authorities are the [root contract](../../../AGENTS.md) and the [coordinatio
 
 **The digest question.** Every digest answers: what could be predicted for the same integer after imposing a condition that was absent from the comparison population? If nothing, name the dependence that was lost.
 
-**Naming seats.** From 2026-12-17 the first letter of a new seat's ID says which system it runs on: C for Claude, G for GPT ([seat roster](seat-roster.md) §1). Reserve IDs accordingly, write the mismatch check into the round's local rules, and give the maintainer his launch sentences grouped by system.
+**Naming seats.** From 2026-12-17 the first letter of a new seat's ID says which system it runs on: C for Claude, G for GPT ([seat roster](seat-roster.md) §1). Reserve IDs accordingly, write the mismatch check into the round's local rules, and put each sentence in its launch section.
 
-**Staffing that has worked.** Two seats per round, one Claude (Fable 5.2, high reasoning) and one ChatGPT (GPT 6 Pro), so that every consequential claim has a reviewer from the other model family. A third seat for a third reading when a theorem of consequence appears. Waves have returned in between 20 minutes and about an hour and a half.
+**Staffing that has worked.** Two seats per round, one Claude (Fable 5.2, high reasoning) and one ChatGPT (`6.3 Astra` with `Pro`), so that every consequential claim has a reviewer from the other model family. A third seat for a third reading when a theorem of consequence appears. Waves have returned in between 20 minutes and about an hour and a half.
 
 **The maintainer's preferences.** He wants to spend little time at the computer: give him only what needs his action, copy-ready, and track the rest. Lead with the conclusion. He works from short one-sentence prompts.
+
+<details>
+<summary>Historical reports and earlier staffing decisions, §§4–19 (December 18–26)</summary>
 
 ## 4. State of the rounds on 2026-12-18, 04:30
 
@@ -65,13 +75,13 @@ Remote `main` was at `d5afc7d` before this folder was added.
 
 ### Seats
 
-The maintained list, with each seat's system and its resume sentence, is the [seat roster](seat-roster.md).
+The [seat roster](seat-roster.md) identifies each system and links to the earlier launch sheets.
 
 No seat is open for takeover unless the maintainer names it.
 
-## 5. Next actions, in order
+## 5. Actions planned on 2026-12-18
 
-1. **Launch sentences are on the [seat roster](seat-roster.md)**, six groups with a suggested order. The maintainer launches; check the boards for what he has started.
+1. The [seat roster](seat-roster.md) then listed six launch groups in a suggested order.
 2. **Digest each wave as it returns,** and after each: enter its conjectures in the ledger, and correct the [findings](findings.md) by any prior-art verdict.
 3. **Choose D1's specimen with carries** from CY01 wave 3 and FM01 question 5.
 4. **Review the method after the next full set of digests:** did the conjecture line produce conjectures worth testing, and did PA01 change what the program believes is new?
@@ -112,6 +122,7 @@ Recorded so that a successor weights the steward's unreviewed statements accordi
 - 2026-12-18. Method changed and two rounds added, with the maintainer's approval: `bi01`, `pa01`; `as01` narrowed; conjecture ledger and open-ideas note created.
 - 2026-12-18, 20:05. **Launched by the maintainer at 19:47: CY01 wave 3 (VEGA1, RIGEL1), BI01 wave 1 (COPPER1, CINDER1, GALENA1), PA01 wave 1 (GRANITE1, GEODE1, CITRINE1).** Frozen directions at first claim, as GCR1/01 §7 asked: `bi01-direct.md` blob `a033113d45db`, first claim `bd112878`; `pa01-direct.md` blob `2b72a0b356d7`, first claim `d19ab60b`. Both blobs are unchanged from steward commit `69343c45`, the last before any claim. For CY01 the board's wave-3 text governs, not the wave-1 direction.
 - 2026-12-19, 23:00. Three digests posted; nine conjectures entered; `as01` on hold; §11 added with the current state and the review of the method.
+- 2026-12-27. Consolidated launch setup, execution and the PM01 review handoff.
 
 ## 10. Which seat chats are finished
 
@@ -206,34 +217,46 @@ All seats of CY01 wave 4, BI01 wave 2 (except CINDER1, paused mid-wave by the ma
 - **The next stage is proposed, not set up:** [pm01 CLDC1/03](../integer-admissibility/coordination/rounds/pm01/2026-12-26-pm01-CLDC1-03-prop.md), for review by a GPT seat (GCR1 if its chat exists, otherwise a new seat GCR2). Two lines (digits of powers; the critical specimen on $\mathbb Z[\tau]$), two standing desks (prior art; verification), `as01` retired. **Do not open the new round before the review is answered.**
 - **Owed by the steward:** digests of `fm01` (after a GPT review of COBALT1/02) and of BI01 wave 4.
 
-## 20. 2026-12-27, 17:50: launch workflows
+</details>
 
-- **What changed.** The maintainer built a launcher with Codex and asked for a new file type, `-flow`, short for launch workflow: a signed, dated launch order that names every sentence, the order, and the system, model and reasoning of each session. The format is [flow-format.md](../integer-admissibility/coordination/flow-format.md), format 1, a first version to be revised after the launcher's first test. The first flow is [pm01 CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md): three fresh GPT sessions (GCR2, GCR3, GCR4), one review each, of the next-stage proposal, COBALT1/02 and COPPER1/06.
-- **Why it helps the steward.** On 2026-12-27 the maintainer believed the second waves had been launched; the repository showed no seat return after 2026-12-23 except COPPER1, COBALT1 and EXTLIT1, and no stranded branch or pull request. Each launch of a flow names a `returns` glob, so "has it returned" is answered from `main` without asking. Whether a launch was *started* is still known only to the launcher unless it appends a launch record.
-- **Not done.** The shared contract's list of file types (`work/rev/prop/int`) does not name `flow`. That one-line change to the maintainer's contract waits for his word after the test. The remaining items of the roster's §2l have not been issued as flows.
-- **How the flow was checked.** Read back by a short program that follows the format's "Rules for a launcher": one header block, three launch blocks each paired with a one-line sentence, known keys and labels only, IDs unused in the repository, each sentence carrying its seat, its launch id and the flow's path, and no `returns` glob matching yet.
-- **After the three returns:** answer each review in `pm01`; write the `fm01` and BI01 wave 4 digests; set the flow to `closed`; issue the next flow. The rule of §19 stands: no new round and no further Claude Fable seat before the proposal's review is answered.
-- **Later the same hour: format 2 and flow CLDC1/05.** The maintainer supplied the launcher's instructions. The launcher runs on his Mac, takes one request at a time (`app`, `action`, optional `title`, `model`, `reasoning`, `draft`), places a draft in the ChatGPT or Claude app and never sends; each request needs his approval in the operating agent's conversation, and a file can never give it. Format 2 uses the launcher's keys and names in the launch block. [CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md) was superseded, unrun, by [CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md), whose three chats are on `6.3 Astra` with `Pro` (the steward's reading of "GPT 6 Pro"; the maintainer may change it). The time stamped in CLDC1/04, 17:50, was an estimate a few minutes ahead of its commit.
-- **Found by search on 2026-12-27, and used only for the names above:** GPT-6.3 Astra was released on 2026-12-11 and Claude Opus 5.6 on 2026-12-21. The Opus seats of `vr01` and `xp01` were recorded as Opus 5.5; the launcher offers Opus 5.6 only, so their next waves will run on a different model from their first.
-- **Open with the maintainer:** chat titles. A resume through the launcher needs the exact visible title of the seat's chat, and none is recorded. Every pending wave except this flow is a resume.
-- **18:15: chat names settled, and a second flow.** The maintainer's rule: the name of a seat's chat is its agent ID, and every existing agent chat follows it. That answers the item above. His launcher gained a rename request, used after a new chat's first message; the format's "Chat names" section records the rule, the rename, and the renaming of a predecessor's chat before a takeover. [pm01 CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) resumes five GPT seats (GEODE1, GRANITE1, GORGE1, GROVE1, GALENA1) in their existing chats; the maintainer did not ask for it, and it is offered as the second test, of resumes. Not issued: the Opus resumes, the takeover of CINDER1, GABBRO1. The maintainer's "good" of 17:42 was about the feedback, by his own word; the shared contract's type list is still unchanged and still waits for him.
-- **18:20: three decisions by the maintainer.** (1) `flow` is added to the file types of the shared contract, with a three-line dated instruction; done at his word. (2) Resumes name a model and reasoning pair like any launch, and the steward may raise or lower reasoning by need. (3) GPT seats stay on `6.3 Astra` with `Pro` unless there is a reason to do otherwise. Flows CLDC1/05 and CLDC1/06 already conform. **Next for the maintainer: test CLDC1/05, then CLDC1/06.**
+## 20. Launch workflows adopted on 2026-12-27
 
-## 21. 2026-12-27, 18:55: the launcher works; GCR2 has returned
+The maintainer adopted `flow` as a coordination file type. A flow names
+the seats, prompts, order, settings and expected returns. The steward
+prepares it and hands it off. The maintainer selects and approves the work
+in the execution conversation and sends the messages.
 
-- **The first flow ran.** The maintainer launched GCR2, GCR3 and GCR4 from flow CLDC1/05. [GCR2/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR2-01-rev.md) was on `main` at 18:38, in the right folder under the right name. GCR3 and GCR4 had not returned at 18:46.
+- [CLDC1/04](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-04-flow.md)
+  was superseded before use. Format 2 aligned the launch blocks with the
+  maintainer's launcher. [CLDC1/05](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-05-flow.md)
+  ran the three independent GPT reviews. [CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md)
+  specifies five resumes in existing chats.
+- The steward checked the blocks, labels, seat reservations, prompt URLs
+  and return patterns. The [setup guide](../integer-admissibility/coordination/flow-format.md)
+  owns these checks and the model labels. Later board addenda govern round assignments.
+- The maintainer adopted [batch execution](../integer-admissibility/coordination/launch-execution.md)
+  after the first run. New ChatGPT seats are matched by conversation ID and
+  first prompt after sending, then named and grouped in **Collatz**. The
+  steward checks return files on remote `main` and consults the boards for
+  wave completion. Only the maintainer or the execution record can confirm
+  a send before a return appears.
+
+## 21. First review and checks on 2026-12-27
+
+[GCR2/01](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-GCR2-01-rev.md)
+arrived first. Section 22 records the disposition of all three reviews.
+
 - **GCR2's verdict on the next-stage proposal: restrict it, keep both lines.** Its five ranked changes: (1) the first return from Line B is a test on doubled rows, valid over the integers and over $\mathbb Z[\tau]$: with $A=B^m$, $Q=M^v$, $(D,c_{UV})=(A-Q,c_U+c_V)(A+Q,c_U-c_V)$, and the question is whether the two divisibilities occur together on one necklace; (2) Line A's first optimisation is redirected, because a block count that never decreases under tripling is exactly invariant; (3) C29 is split into separately falsifiable statements; (4) the December inputs are versioned, and the registers reconciled at each digest; (5) scheduling counts live Fable use, the steward included.
 - **Checked by the steward (short runs, 2026-12-27):** $E(752)=8.74541940250293$ with necklaces, as GCR2 states; the gcd identity on 10,800 random pairs of half-words over the integers, $4\le m\le39$, no failure; the invariance argument, read in full, and $L=2$ by enumeration; the three stale ledger cells and CINDER1's second run record, all as GCR2 says.
 - **Done at once:** the ledger cells; a BI01 board addendum (the takeover's first file is 03; the linear-programming item is withdrawn as written); a PA01 board addendum (the two versions of the Subspace input; Liu's and Bugeaud's papers on the digits of $3^k$, unread; base-6 automata).
-- **Not done, waiting for GCR3 and GCR4:** the steward's answer to the three reviews, item by item, in `pm01`; the split of C29; the replacement for the linear-programming item; the decision on Lines A and B. **GCR2's point to keep in view: the steward runs on Fable and counts toward the limit of two.**
 
 ## 22. 2026-12-27, 19:00: the three reviews answered; what is in force
 
-- **All three reviews of flow CLDC1/05 returned and are answered** in [pm01 CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md); the flow is closed. §21's "not done" list is done except the two digests.
+- **All three reviews of flow CLDC1/05 returned and are answered** in [pm01 CLDC1/07](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-07-int.md); the flow is closed.
 - **In force (CLDC1/07 §4):** two lines with GCR2's restrictions. Line B starts inside FM01 wave 2 (GORGE1: whole-row counts, then the doubled-row table; GROVE1: prior art and the residue question); no new round before those tables; COBALT1 not resumed before then. Line A stays in BI01: the linear-programming item is withdrawn (a block count that never decreases under tripling is invariant) and replaced by a signed trade-off for the seat that takes over CINDER1; COPPER1's next wave waits for PA01 on Liu's preprint; GALENA1 has the tail tests and the density window. AS01 retired; XP01 closes after wave 2; LD01 closes after GALENA1's second reading; PA01 and VR01 stand.
 - **Steward's errors found by the reviewers, to add to §§7 and 17.** The three-phase statement mixed a count of reachable cycles with a count of all cycles of a row, and stated balance as if the baseline predicted it. The linear-programming item asked for something impossible in its natural reading. The BI01 board called two different versions of the Subspace input the same. Three ledger cells were stale. In each case a reader from the other system found it within one pass.
 - **Method now in force:** search earlier rounds by statement; a freeze is a commit pushed alone before the run; registers reconciled in the same pass as the digest; one digest per reviewed wave, later returns as deltas.
-- **Owed by the steward:** the FM01 digest of wave 1 and the BI01 digest of wave 4, once each; a flow for the Opus seats; COBALT1's and COPPER1's next waves; at the next round setup, the freeze rule in local rules. **For the maintainer to decide:** whether the steward counts toward the limit of two Fable sessions.
-- **19:03: the Opus flow is issued.** [pm01 CLDC1/08](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-08-flow.md): six resumes (XP01 and VR01 wave 2) and, last, the takeover of CINDER1 with the key `rename_predecessor`, new in the format. Both boards carry addenda of 2026-12-27: XP01's seats count whole rows on the other tops and measure capture above the cut; VR01 reproduces GCR3's survival replay, audits the split of C29 and this answer, and writes out proofs of GCR2's proposition and identity (items 18, 19). Still owed: the two digests; COBALT1's and COPPER1's next waves.
+- **19:03: the Opus flow is issued.** [pm01 CLDC1/08](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-08-flow.md): six resumes (XP01 and VR01 wave 2) and, last, the takeover of CINDER1 with the key `rename_predecessor`, new in the format. Both boards carry addenda of 2026-12-27: XP01's seats count whole rows on the other tops and measure capture above the cut; VR01 reproduces GCR3's survival replay, audits the split of C29 and this answer, and writes out proofs of GCR2's proposition and identity (items 18, 19).
 - **19:06: both owed digests are written,** each once: [FM01 wave 1](../integer-admissibility/coordination/rounds/fm01/2026-12-27-fm01-CLDC1-01-int.md) and [BI01 wave 4, first part](../integer-admissibility/coordination/rounds/bi01/2026-12-27-bi01-CLDC1-03-int.md). Ledger C32 and C33 entered; findings §5e. The steward read COBALT1/01, COPPER1/05 and the three outside reviews in full, and the GPT seats' files by their statements only; this is said in each digest. **Four line checks from COBALT1/01 §4 are owed to VR01's next wave.**
-- **The maintainer's rule on Fable seats (19:04):** two Fable agents beside CLDC1, three with it. The question of §22 is closed; COPPER1 and COBALT1 may both run while the steward is active. Still owed: their next waves (COBALT1 after GORGE1's tables; COPPER1 after PA01 on Liu's preprint).
+- **The maintainer's rule on Fable seats (19:04):** two Fable agents beside CLDC1, three with it. COPPER1 and COBALT1 may both run while the steward is active. Still owed: their next waves (COBALT1 after GORGE1's tables; COPPER1 after PA01 on Liu's preprint).
+- At the next round setup, include the freeze rule in the local instructions.

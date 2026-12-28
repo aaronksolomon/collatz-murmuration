@@ -6,6 +6,15 @@ consequential decisions and returns; mathematics remains in results/proofs,
 chronology in work ledgers, selection in directions, and raw evidence in
 `working_data/`. It creates no global queue or second theorem authority.
 
+## Launch a flow
+
+| Role | Start here | Handoff |
+|---|---|---|
+| Setup agent, usually the steward | [Write and validate the flow](flow-format.md) using the [prompt templates](generic-launch-prompt.md) | Give the maintainer the path, commit, launch IDs and prerequisites. |
+| Maintainer | Choose the flow and approve the launches in the execution conversation | Review and send each draft. |
+| Execution agent | [Stage the batch and organize the chats](launch-execution.md) | Verify the names, group the ChatGPT seats in **Collatz** and report returns to the steward. |
+| Researcher | Read the assigned intake and [coordination contract](AGENTS.md) | Publish the assigned work and update any required board row. |
+
 ## Directory layout
 
 Named research rounds live under `rounds/<round-id>/`. A round folder owns all
@@ -14,11 +23,13 @@ directories. Use the stable lowercase round ID for the folder, for example
 `rounds/ar02/`; do not split one round across date or agent directories.
 
 Process design, workflow reviews and shared-baseline notices that do not belong
-to a named research round live under `process/`. Keep only this protocol, the
-agent contract, [generic launch prompt](generic-launch-prompt.md) and the round
-template at the coordination root.
+to a named research round live under `process/`. The coordination root holds this protocol, the agent contract, the launch
+guides, the prompt templates and the round template.
 
-## Current exchange
+## September 2026 exchange history
+
+These entries record the state at the time. Check the named flow, current
+boards and return files on remote `main` for launch decisions.
 
 - [Fluid-team adoption and review handoff](process/2026-09-24-process-FLDR1-01-int.md):
   optional fluid roles, discriminator-based checkpoints, explicit handoffs and
@@ -26,8 +37,8 @@ template at the coordination root.
   [CR-04 direction](rounds/cr04/cr04-direct.md) is a review draft; workers are
   unassigned and execution is inactive. TED1's proposals remain preserved.
 
-- [CR-02 launch contract](rounds/cr02/cr02-launch.md): the sole live round
-  specification, consolidating the common-carrier proposal, current five-column
+- [CR-02 launch contract](rounds/cr02/cr02-launch.md): the round
+  specification at adoption, consolidating the common-carrier proposal, current five-column
   prior-result map and exact `CR02-R0` freeze gate. The contract is launched;
   no worker lane or computation is active. Its three source proposals remain in
   Git history rather than as parallel live specifications.
@@ -143,7 +154,7 @@ GPT may create **new** agent-owned coordination primary documents and matching a
 directories directly on `main`, following the scoped
 [agent contract](AGENTS.md). It does not edit published messages, another lane's
 work/files, shared round records outside the narrow
-[fluid-team exceptions](AGENTS.md#fluid-team-direction-and-status-optional),
+[fluid-team exceptions](#fluid-team-rounds),
 canonical results/directions, navigation or shared code. Supply other proposed changes in an owned work/file pair or
 an isolated branch with baseline, owned paths and scope. Codex integrates those
 changes; one Codex integrator performs Git mutations on canonical surfaces in a
@@ -163,7 +174,7 @@ A maintainer-adopted fluid round uses one `TOPIC-direct.md` instead of `launch`:
 authorized planning edits precede launch, then explicit launch freezes the file.
 `TOPIC-role-status.md` is the non-authoritative, own-row-only board. Roles are
 self-selected behaviors, not assigned mathematical lanes or extra authority.
-The [scoped rules](AGENTS.md#fluid-team-operating-loop) own the operating loop,
+The [scoped rules](AGENTS.md#cooperative-scientific-work) own the operating loop,
 request dispositions, dependency/correction discipline and subgroup revision pins.
 The [template](round-template.md#fluid-team-startup-and-checkpoints) gives startup.
 A board update or proposal never invokes an inactive agent. Drafting, review,
@@ -311,9 +322,10 @@ state registry. Reuse unchanged source reviews and record only affected deltas.
 - Optional fluid-team contract: `rounds/TOPIC/TOPIC-direct.md`; live operational
   board: `rounds/TOPIC/TOPIC-role-status.md`. These special shared files have no
   agent/date/sequence prefix. `direct` and `launch` must not compete as live
-  contracts; only the board stays mutable after launch. See [AGENTS](AGENTS.md).
+  contracts. After launch, the board remains mutable and the direction stays frozen.
+  A dated flow can refer to either contract. See [AGENTS](AGENTS.md).
 - New contributions: `rounds/TOPIC/YYYY-MM-DD-TOPIC-AGENTID-NN-TYPE.md`, where
-  `TYPE` is `work`, `rev`, `int`, `prop`, or `task`. Optional artifacts use the
+  `TYPE` is `work`, `rev`, `int`, `prop` or [`flow`](flow-format.md). Optional artifacts use the
   exact matching `YYYY-MM-DD-TOPIC-AGENTID-NN-files/` directory in the same
   round folder. See [AGENTS](AGENTS.md).
 - Date: `America/Los_Angeles`. `AGENTID` persists across rounds for one agent
