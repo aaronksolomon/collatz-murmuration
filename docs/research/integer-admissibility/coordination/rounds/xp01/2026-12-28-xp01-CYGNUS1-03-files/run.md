@@ -76,3 +76,13 @@ Ran 22:35, 4.4 s. [run12.out](run12.out). Self-checks passed. All 2400 starts wi
 | $-\bar\tau$ | 576 / 624 (92.3%) | 2212 / 2400 | **34** (longest 47,420) | 0.637 to 0.754 (188 orbits) |
 
 **Frozen prediction:** Q1 holds for $\mu_+$ and **fails for $\mu_-$** (92.3% < 95%). Q2 holds for both. **Q3 fails:** unbalanced cycles of lengths 3, 4, 6, 22, 344 and 2664 ($\mu_+$) and 3, 4, 6, 155 and 47,420 ($\mu_-$); every other cycle is exactly balanced. **Q4 fails:** the non-periodic orbits are not zero-drift fluctuations; almost all hold an odd fraction between 0.64 and 0.76. Runs used this wave: 8 to 12 (five of twelve).
+
+## Run 13 · the biased population of the tower
+
+- **Domain.** Run 12's system, both signs, the starts with coordinates in $[-2,2]$ that are not periodic within $10^5$ steps. For each: the branch word of steps $10^5-2000$ to $10^5$; its least period if it is periodic on that stretch (period at most 200), and its odd fraction; group the orbits by that word up to rotation.
+- **Command.** `python3 -I bias.py > run13.out`. Limits as in the header; expected under a minute.
+- **Outcome.** (appended after the run)
+
+### Run 13 outcome
+
+Ran 22:34, 40 s (one restart: an import path error, fixed before any output). [run13.out](run13.out). Of the 11 ($\mu_+$) and 48 ($\mu_-$) non-periodic orbits from coordinates in $[-2,2]$, **none has a branch word that is periodic with period at most 200 over its last 2000 steps.** So the biased population is not a single divergent family of the simplest kind (a periodic word, as for the real towers' named orbits). Runs used this wave: six (8 to 13).
