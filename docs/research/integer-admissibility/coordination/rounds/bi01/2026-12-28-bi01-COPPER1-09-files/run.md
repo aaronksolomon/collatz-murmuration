@@ -15,6 +15,15 @@ Known before the run: $M(2)=2$ and $M(4)=3$ by hand; $M(2q)\ge\tfrac32M(q)$ (Pro
 - **Rule.** If $M(2q)/M(q)\le1.75$ at $q=8$ and at $q=16$, the growth is slower than linear at these sizes and Q6 is in doubt for large $j$; the lifted values then say whether a seed family with $M(q)/q\to0$ is in sight (a lifted value below $0.5q$ at $q=128$ or $256$ would be such a sign). If $M(32)\ge0.7\cdot32$ and the ratio is steady, the linear picture stands and the lifts are only a sanity check.
 - **Check.** The exhaustive values must satisfy $M(2)=2$, $M(4)=3$ and Proposition M.
 
+## Run 2 — three candidate statements behind $M(q)\ge q/2$ (`run2.c`)
+
+Recorded before execution. For a seed $G$ and its rows $P_t=(1+x)^tG\bmod x^q$, $W(t)$ is the weight and a *top row* is one with coefficient 1 at $x^{q-1}$ (in the Boolean form of the live file, 22:21: a translate through the constant monomial). Candidates: **H1**, some top row has $W\ge q/2$; **H2**, $\sum_{\text{top rows}}(2W-q)\ge0$; **H3**, $\max_t(W(t)+W(t+q/2))\ge q$. Exhaustive at $q=8,16,32$; at $q=64$ every seed with 3, 5 or 7 terms in the $y$-basis (one of them $y^0$) and $2\cdot10^7$ random seeds. Expected under ten minutes.
+
+- **Proved before the run:** H1 for seeds with 1 or 3 terms in the $y$-basis.
+- **Prediction 2a.** H1 has no failure at $q=8$ and $q=16$. At $q=32$ and in the classes at $q=64$ I expect none but hold it with low confidence.
+- **Prediction 2b.** H2 fails somewhere (a sum is easier to spoil than a maximum). H3 has no failure.
+- **Rule.** A candidate with a failure is dropped and its smallest failing seed listed. A candidate with no failure anywhere becomes the statement to prove. If all three fail, $M(q)\ge q/2$ has no support from them and GALENA1's mixing scheme (its 22:16) is the better bet.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
