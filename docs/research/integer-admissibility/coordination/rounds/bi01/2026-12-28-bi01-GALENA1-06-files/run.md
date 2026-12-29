@@ -538,3 +538,68 @@ Integers. For each depth $1\le B\le18$, enumerate every unit modulo $3^B$ once i
 Prediction: $16$ times the minimum is at least $4B$ for each B. The dependent and polynomial controls eventually fail this threshold. A single integer failure withdraws that constant and is recorded with witness. If controls have not yet failed at the cutoff, give the analytic reason beyond the sample. Do not discard any B. This tests only the horizontal direction, not C49 or the whole band criterion. No asymptotic extrapolation counted as proof.
 
 Command: `timeout 300 sh -c 'clang -O3 -std=c11 /tmp/galena1_bi01w7_peak.c -o /tmp/galena1_bi01w7_peak && /tmp/galena1_bi01w7_peak'`. macOS arm64, 300 seconds, 8 GB, fixed storage below 1 MiB. Source in a second commit before execution.
+
+### Run 7 source
+
+```c
+#include <stdint.h>
+#include <assert.h>
+#include <stdio.h>
+static int hit(uint32_t a,uint32_t q){return 4*a>q && 4*a<3*q;}
+static uint32_t step(uint32_t a,uint32_t q){return 2*a>=q?2*a-q:2*a;}
+static int digits(uint64_t a,uint64_t q,int length){
+    int changes=0,prev=-1;
+    for(int i=0;i<=length;i++){
+        a*=2;
+        int b=a/q;
+        a%=q;
+        if(prev!=-1 && b!=prev)changes++;
+        prev=b;
+    }
+    return changes;
+}
+static int poly(int B,int tri){
+    int a[73]={1},c=0;
+    for(int i=1;i<=4*B;i++){
+        if(i>=B)a[i]^=a[i-B];
+        if(tri && i>=2*B)a[i]^=a[i-2*B];
+        c+=a[i]!=a[i-1];
+    }
+    return c;
+}
+int main(void){
+    uint32_t q=1;
+    puts("B period minimum first multiplicity dependent binomial trinomial");
+    for(int B=1;B<=18;B++){
+        q*=3;
+        uint32_t P=2*(q/3),a=1,b=1,r=0,count=0;
+        int window=0,minimum=4*B+1,sum=0;
+        for(int i=0;i<4*B;i++) {window+=hit(b,q);b=step(b,q);}
+        uint32_t startb=b;
+        for(uint32_t t=0;t<P;t++){
+            assert(t==0 || a!=1);
+            if(window<minimum){minimum=window;r=a;count=0;}
+            if(window==minimum)count++;
+            sum+=hit(a,q);
+            window+=hit(b,q)-hit(a,q);
+            a=step(a,q);
+            b=step(b,q);
+        }
+        assert(a==1 && b==startb && sum==(int)(q/3)+(B%2?1:-1));
+        assert(digits(r,q,4*B)==minimum);
+        if(B<=7){
+            int m=4*B+1;
+            uint32_t cnt=0;
+            for(uint32_t i=1;i<q;i++)if(i%3){
+                int v=digits(i,q,4*B);
+                if(v<m){m=v;cnt=0;}
+                if(v==m)cnt++;
+            }
+            assert(cnt==count && m==minimum);
+        }
+        printf("%d %u %d %u %u %d ",B,P,minimum,r,count,digits(1,UINT64_C(1)<<(2*B),4*B));
+        if((B&(B-1))==0)printf("%d %d\n",poly(B,0),poly(B,1));else puts("- -");
+    }
+    return 0;
+}
+```
