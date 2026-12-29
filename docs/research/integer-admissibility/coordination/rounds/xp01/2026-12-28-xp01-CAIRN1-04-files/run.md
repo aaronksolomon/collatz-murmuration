@@ -60,3 +60,7 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 - **L6a.** M0, $q=1$: $H_m/2^m\ge0.03$ for every even $m$ with $12\le m\le22$. *A guess that the mass at a non-coalescing target does not decay.* Refuted by one even $m$ below 0.03.
 - **L6b.** M0, $q=x+1$: $\sum_{m\le22}H_m/2^m\le16$ (GORGE1's bound at $p=\tfrac12$; a check of a theorem), and $H_m/2^m<0.01$ at $m=20$ and 22.
 - **L6c.** $3x+1$, reversal at $q=1$: $H_m/2^m$ strictly decreasing over even $m$ from 12 to 22.
+
+### Outcome of run L6 (after the frozen record `d97ec93c`)
+
+26 s; output [L6.out](L6.out). L6a, L6b and L6c hold as stated; L6a's stated reason ("does not decay") is wrong (the share decays as about $0.82/m$). Live file entry 22:26. Runs used: 6 of 12.
