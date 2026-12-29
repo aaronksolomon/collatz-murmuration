@@ -1,0 +1,23 @@
+strip points of height <= 2^16: 39553; orbits through them: 3 cycles, 3000 not closed below 2^60
+band j | strip points | orbits visiting | mean visits | largest by one orbit
+   3 |      4 |      1 | 1.000 | 1
+   4 |     11 |      1 | 5.000 | 5
+   5 |     18 |      3 | 3.667 | 6
+   6 |     40 |      5 | 6.800 | 14
+   7 |     77 |      9 | 8.222 | 18
+   8 |    155 |     22 | 7.045 | 28
+   9 |    309 |     51 | 6.059 | 23
+  10 |    618 |     98 | 6.306 | 23
+  11 |   1237 |    189 | 6.545 | 36
+  12 |   2472 |    373 | 6.627 | 43
+  13 |   4942 |    748 | 6.607 | 57
+  14 |   9890 |   1506 | 6.567 | 52
+  15 |  19776 |   3000 | 6.592 | 50
+sum of 1/s over the odd points of an open orbit: largest five 0.3102, 0.1972, 0.1139, 0.1062, 0.0864; median 0.0002
+  sum 0.3102: least point (7, 5) at height 14.071, 128 points below 2^16, 350 odd points in all
+  sum 0.1972: least point (17, 12) at height 33.971, 120 points below 2^16, 304 odd points in all
+  sum 0.1139: least point (55, 39) at height 110.154, 147 points below 2^16, 346 odd points in all
+  sum 0.1062: least point (35, 25) at height 70.355, 177 points below 2^16, 309 odd points in all
+  sum 0.0864: least point (31, 22) at height 62.113, 82 points below 2^16, 290 odd points in all
+most points below 2^16 on one open orbit: 191 (least (249, 176)), 177 (least (35, 25)), 174 (least (235, 166)), 172 (least (147, 104)), 164 (least (65, 46))
+open orbits by the band of their least point: 3:1, 5:2, 6:2, 7:4, 8:13, 9:29, 10:47, 11:91, 12:184, 13:375, 14:758, 15:1494
