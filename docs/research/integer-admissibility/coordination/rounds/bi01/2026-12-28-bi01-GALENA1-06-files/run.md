@@ -512,3 +512,21 @@ int main(void){
     return 0;
 }
 ```
+
+### Run 6 outcome, source ee3493aa
+
+Exit 0 in 0.54 s including compilation. Full result:
+
+```text
+control 32
+K=1 trials=256 full=0 no witness
+K=2 trials=256 full=0 no witness
+K=4 trials=1024 full=0 no witness
+K=8 trials=2048 full=0 no witness
+K=16 trials=4096 full=0 no witness
+K=32 trials=4096 full=0 no witness
+K=64 q=2048 trial=1114 full=1 max=1023 first=1856
+973 998 1001 964 1007 1018 1006 963 954 1015 975 1006 974 991 1015 984 959 980 987 954 991 1018 998 967 952 1017 991 1012 970 1023 1017 1002
+```
+
+All checks passed, including agreement at each critical time and return to the starting 2048-bit vector. Prediction supported. This is a specific upper bound, without a minimality claim. A second reader can reproduce it without the search by using trial 1114, K=64. The generator defines every bit of the witness.
