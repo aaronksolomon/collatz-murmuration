@@ -235,6 +235,17 @@ Digests: [FM01 CLDC1/04](../integer-admissibility/coordination/rounds/fm01/2026-
 3. **One page on the common object,** by the steward, sent to an outside reviewer: which of K2, K3, C45, C49, the defect and the residue law at the determinant imply which.
 4. **No new work** on the critical systems or the polynomial bases until one of the two lines needs them.
 
+## 5i. The first live wave (2026-12-28, 22:04 to 22:40)
+
+Digest: [pm01 CLDC1/17](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md). Nine seats at once, three joint statements, about fifteen statements withdrawn or corrected inside the wave. **Nothing below has an independent reader.**
+
+- **Digits.** The array of $3^tN$ modulo $2^j$ and the array of $2^ir$ modulo $3^d$ are dual: the history of a birth in one is a window of the other. A uniform lower share in birth histories is equivalent in order to the total in every window (C63). So C45 is the window statement seen from the other array, and neither is proved. An effective bound: $j\le13T^{3-\theta}+1000T$. A new conjecture implying K3 (C52).
+- **The control.** The window statement in $\mathbb F_2[x]$ is the question whether the least peak $M(q)$ over seeds is linear. $M(q)\ge q^{0.585}$ is proved; $M(q)\ge q/2$ is false by an explicit seed of length 256; a linear bound is open (C53). Small tables suggested the half until length 256: a warning for the integer table of the same shape.
+- **Towers.** Fourth root: points with a full past are sparse, zero defect means periodic, and the 5-cycle is the only two-sided orbit below $10^{10}$ (C54). Square root: a rate gap between cycles and other orbits (H), a sharp count of slow starts (F), no infinite orbit yet (C55). Named infinite orbits are proved in cubic members of the family, by a place where both branches expand; in degree two no such place can exist. The square-root inverse is a tent map of Lagarias, Porta and Stolarsky outside the reach of their theorem.
+- **Exploration.** A critical complex tower over $\mathbb Z[\tau]$ with dozens of cycles, and a critical quartic system with almost none; the difference proposed is whether the divisor is large at every place (C60). Pairs of paths that can merge return finitely often, with a bound for $3x+1$ (C58). Digit counts in bases of degree 2 are rows of Pascal's triangle (C62).
+- **Integers, multiplier 5.** Two conjectures on reciprocal sums along orbits (C56, C57).
+- **The steward's proposal:** a reading wave on six statements, then a second live wave ([digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md) §6).
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -257,3 +268,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-27. §5d added after the three outside reviews: one proposition, one identity, seven corrections to §5c, four items found in print.
 - 2026-12-27, 19:06. §5e added: FM01 wave 1 and BI01 wave 4 (first part).
 - 2026-12-27, 22:02. Audit rows B5 and B8 applied; §5f added from the evening's five digests.
+- 2026-12-29, 12:36. §5i added: the first live wave.

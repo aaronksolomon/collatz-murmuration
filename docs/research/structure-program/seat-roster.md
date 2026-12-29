@@ -35,8 +35,8 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/15](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-15-flow.md) | **The first live wave, first turn:** the nine resumes of CLDC1/12 with the checks rewritten after the outside review. | **Ready** |
-| [CLDC1/16](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-16-flow.md) | A second turn for the same nine seats. Staged launch by launch, only for seats the maintainer names. | **Ready, optional** |
+| [CLDC1/15](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-15-flow.md) | **The first live wave, first turn:** the nine resumes of CLDC1/12 with the checks rewritten after the outside review. | Closed 2026-12-29. Ran 2026-12-28, 22:03 to 22:40: nine sends, nine returns, three joint statements; digest pm01 CLDC1/17 |
+| [CLDC1/16](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-16-flow.md) | A second turn for the same nine seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused: no seat stopped while a partner worked |
 | [CLDC1/13](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-13-flow.md) | One outside review (GCR5) of the live setup. | Closed 2026-12-28. Returned and answered in CLDC1/14 |
 | [CLDC1/12](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-12-flow.md) | **The first live wave:** nine resumes at once under [live collaboration](live-collaboration.md). Tower pair GROVE1 and COBALT1 (`fm01` wave 4); Erdős pair GALENA1 and COPPER1 (`bi01` wave 7); exploration GORGE1 (`fm01`) with CAIRN1, CYGNUS1, COMET1 (`xp01` wave 3, reopened); desk GRANITE1 (`pa01` wave 6). | Superseded before use by CLDC1/15, after the review GCR5/01 |
 | [CLDC1/11](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-11-flow.md) | Seven resumes in one wave, with the checks the execution agent runs. GPT: GEODE1 and GRANITE1 in `pa01` (wave 5), GROVE1 and GORGE1 in `fm01` (wave 3), GALENA1 in `bi01` (wave 6). Fable: COBALT1 in `fm01` (wave 3), COPPER1 in `bi01` (wave 6). | Closed 2026-12-28. All seven returned; the execution agent's record is in the flow |
@@ -65,6 +65,8 @@ resume GCR1 for it.
 **State at 18:53, 2026-12-28.** Flow CLDC1/12 is the only open flow. `xp01` is reopened as the standing exploration channel. Two pages govern the wave and every seat reads them: [live collaboration](live-collaboration.md) and [the state of the mathematics](state-of-the-mathematics.md).
 
 **State at 21:29, 2026-12-28.** Open flows: CLDC1/15 (to run) and CLDC1/16 (optional second turn). GCR5 reviewed the live setup; every point is accepted (CLDC1/14).
+
+**State at 12:36, 2026-12-29.** No flow is open. The first live wave is digested in pm01 CLDC1/17; all nine seats are `awaiting-resume`. Proposed next: a reading wave on six statements by seats that took no part, then a second live wave. Nothing is drafted until the maintainer answers.
 
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
@@ -146,3 +148,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-28, 18:53. Flow CLDC1/12 issued: nine resumes, live. `xp01` reopened.
 - 2026-12-28, 18:57. Flow CLDC1/13 issued: one outside review (GCR5, reserved here) of the live-collaboration setup, to run before CLDC1/12.
 - 2026-12-28, 21:29. GCR5/01 answered (CLDC1/14). Flow CLDC1/12 superseded by CLDC1/15; CLDC1/13 closed; CLDC1/16 issued (optional second turn).
+- 2026-12-29, 12:36. Flows CLDC1/15 and CLDC1/16 closed. Digest pm01 CLDC1/17.
