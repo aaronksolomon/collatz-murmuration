@@ -1,0 +1,22 @@
+(a) balance deficit and the share where it is attained
+  square-root tower        deficit 0.02308 at share 0.3930; chance count per step factor 0.9772
+  fourth-root tower        deficit 0.14363 at share 0.3135; chance count per step factor 0.8662
+  x^2-4x+2, B-1            deficit 0.02308 at share 0.6070; chance count per step factor 0.9772
+  x^3-4x^2+2, B-1          deficit 0.64305 at share 0.3765; chance count per step factor 0.5257
+  x^3+4x^2+2x-2, B+1       deficit 0.90874 at share 0.4030; chance count per step factor 0.4030
+  x^3-2x^2-2x+2, B-1       deficit 0.15712 at share 0.3195; chance count per step factor 0.8546
+  x^4-2x^3-2x+2, B-1       deficit 0.22742 at share 0.2395; chance count per step factor 0.7966
+  x^5-2x^4-2x+2, B-1       deficit 0.27387 at share 0.1985; chance count per step factor 0.7604
+  x^6-2x^5-2x+2, B-1       deficit 0.34325 at share 0.2080; chance count per step factor 0.7095
+  x^7-2x^6-2x+2, B-1       deficit 0.40426 at share 0.1365; chance count per step factor 0.6675
+  x^8-2x^7-2x+2, B-1       deficit 0.43774 at share 0.1000; chance count per step factor 0.6455
+  x^9-2x^8-2x+2, B-1       deficit 0.46060 at share 0.0885; chance count per step factor 0.6309
+  x^10-2x^9-2x+2, B-1      deficit 0.48873 at share 0.0795; chance count per step factor 0.6134
+  x^11-2x^10-2x+2, B-1     deficit 0.51018 at share 0.0720; chance count per step factor 0.6004
+  x^12-2x^11-2x+2, B-1     deficit 0.52679 at share 0.0655; chance count per step factor 0.5905
+(b) x^3-2x^2-2x+2, M = B-1, strip [0,1] at the root 2.4812
+  strip points with |c1|,|c2| <= 60: 14642; orbits through them: 4 cycles, 9516 leave (a coefficient above 10^30), 0 undecided at 20000 steps
+    length 1, odd steps 0, largest coefficient 0, a point (0, 0, 0)
+    length 1, odd steps 1, largest coefficient 1, a point (1, 0, 0)
+    length 5, odd steps 1, largest coefficient 38, a point (-9, 21, -7)
+    length 6, odd steps 2, largest coefficient 33, a point (8, 2, -2)

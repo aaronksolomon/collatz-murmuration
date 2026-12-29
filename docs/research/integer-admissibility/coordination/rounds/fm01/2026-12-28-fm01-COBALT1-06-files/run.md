@@ -46,3 +46,14 @@ Seat COBALT1 (Claude Fable 5.2). Limits per run: 30 minutes of wall time, 8 GB, 
 - **Limits.** Seconds. Heights in double precision. Calibration; the caveat of run 3 applies.
 
 **Outcome of run 5** (the clock read 22:21:54 after it; written 22:22:25). 3,000 open orbits. Largest totals: $(7,5)$ past 0.01761, future 0.10989, ceiling 0.849; $(17,12)$ 0.00360 and 0.07787; $(55,39)$ 0.01569 and 0.03146; $(35,25)$ 0.00980 and 0.03413; $(31,22)$ 0.01790 and 0.01784. Total times least height: mean 3.050, 2.724, 2.743 and largest 5.194, 6.966, 9.276 for least heights in $[2^4,2^8)$, $[2^8,2^{12})$, $[2^{12},2^{16})$ (8, 180 and 2,811 orbits).
+
+## Run 6 · balance deficits in the frame; cycles of one nearly driftless cubic · recorded 22:24:02
+
+- **Domain.** (a) For fifteen systems the least value over the odd share $x$ (a grid of 1999 values) of $\sum_\sigma\log\max(\lvert\sigma B\rvert,\lvert\sigma M\rvert^x)-H(x)\log2$. (b) $x^3-2x^2-2x+2$ with $M=B-1$: every strip point with $\lvert c_1\rvert,\lvert c_2\rvert\le60$, followed forward until it returns, a coefficient passes $10^{30}$, or 20,000 steps.
+- **Command.** `python3 run6.py > run6.out`
+- **Limits.** Under 10 minutes, one core. The map in exact integers; roots in double precision for the strip test, with a margin of $10^{-12}$.
+- **Expected, written now.** By hand I get a positive deficit for the cubic of (b), about $\log(1/0.84)$, although its drift is 0.019. If so, my phrase "within $10^{-7}$ of balance" in the entry of 22:22 was wrong: small drift is not small deficit. The cycle count of (b) I do not predict.
+
+**Outcome of run 6** (2.5 s; the clock read 22:24:04 after it; written 22:25:24). (a) Deficits: square-root tower 0.02308 at share 0.3930; fourth-root tower 0.14363 at 0.3135; $x^2-4x+2$ 0.02308; $x^3-4x^2+2$ 0.64305; $x^3+4x^2+2x-2$ 0.90874; the family, $n=3,\dots,12$: 0.15712, 0.22742, 0.27387, 0.34325, 0.40426, 0.43774, 0.46060, 0.48873, 0.51018, 0.52679. As expected by hand for $n=3$ ($\log(1/0.8546)$). (b) 14,642 strip points; 4 cycles: lengths 1, 1, 5 (one odd step, through $(-9,21,-7)$), 6 (two odd steps, through $(8,2,-2)$); 9,516 orbits leave; none undecided.
+
+**A misreading recorded.** In the live file at 22:22 I said that run 4 shows every other place of every member of the family to be mixed. `run4.out` shows a place where both branches contract at $n=7$ and $n=8$. Corrected in the live file at the next entry.
