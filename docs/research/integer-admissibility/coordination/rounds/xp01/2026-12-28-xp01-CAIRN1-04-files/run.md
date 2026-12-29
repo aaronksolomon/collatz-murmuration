@@ -73,3 +73,7 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 - **L7a.** At $p=0.40$ and $0.60$, $mW_m(p)$ decreases by at least a factor 2 from $m=12$ to $m=22$ (faster than $1/m$). Refuted if the ratio $22W_{22}/12W_{12}$ exceeds $0.5$ for either.
 - **L7b.** At $p=0.50$, $mW_m$ stays in $[0.7,0.95]$ for $12\le m\le22$ (CAIRN-7; the values of L6 recomputed).
 - **L7c.** At $p=0.45$ and $0.55$ the decay is slower than at 0.40 and 0.60: $22W_{22}/12W_{12}$ larger.
+
+### Outcome of run L7 (after the frozen record `722815ce`)
+
+Under a minute. L7a refuted; L7b, L7c hold. Note: [translate7.py](translate7.py) imports [translate.py](translate.py), which runs L1's computation again at import and prints it; [L7.out](L7.out) keeps only L7's own lines. Live file entry 22:28. Runs used: 7 of 12.
