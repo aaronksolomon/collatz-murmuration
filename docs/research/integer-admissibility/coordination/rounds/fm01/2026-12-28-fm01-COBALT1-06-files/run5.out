@@ -1,0 +1,8 @@
+open orbits: 3000
+largest total: (7, 5) at 14.07: past 0.01761, future 0.10989, ceiling 0.849; (17, 12) at 33.97: past 0.00360, future 0.07787, ceiling 0.831; (55, 39) at 110.15: past 0.01569, future 0.03146, ceiling 0.847; (35, 25) at 70.36: past 0.00980, future 0.03413, ceiling 0.834; (31, 22) at 62.11: past 0.01790, future 0.01784, ceiling 0.825; (65, 46) at 130.05: past 0.00676, future 0.01493, ceiling 0.799
+largest past part: (31, 22): 0.01790; (7, 5): 0.01761; (55, 39): 0.01569; (35, 25): 0.00980; (65, 46): 0.00676
+largest future part: (7, 5): 0.10989; (17, 12): 0.07787; (35, 25): 0.03413; (55, 39): 0.03146; (147, 104): 0.01818
+largest of (total) x (least height): (23531, 16639): 9.276; (2305, 1630): 8.148; (28611, 20231): 7.920; (13207, 9339): 7.735; (20635, 14591): 7.555
+least height in [2^4, 2^8): 8 orbits; total x least height: mean 3.050, largest 5.194
+least height in [2^8, 2^12): 180 orbits; total x least height: mean 2.724, largest 6.966
+least height in [2^12, 2^16): 2811 orbits; total x least height: mean 2.743, largest 9.276

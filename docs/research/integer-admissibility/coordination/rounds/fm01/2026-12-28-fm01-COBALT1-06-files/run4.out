@@ -1,0 +1,18 @@
+x^2-2, M=B+1 (square root)         irreducible True, |N(B)| 2, |N(M)| 1, b = 1.414213562, tiling sum 1.0, drift by places 0.09411320323, by formula 0.09411320323, other places eO
+x^4-2, M=B+1 (fourth root)         irreducible True, |N(B)| 2, |N(M)| 1, b = 1.189207115, tiling sum 1.0, drift by places 0.3125961233, by formula 0.3125961233, other places eO eO
+x^6-2, M=B+1                       irreducible True, |N(B)| 2, |N(M)| 1, b = 1.122462048, tiling sum 1.0, drift by places 0.4723544029, by formula 0.4723544029, other places eO eo eO
+x^8-2, M=B+1                       irreducible True, |N(B)| 2, |N(M)| 1, b = 1.090507733, tiling sum 1.0, drift by places 0.5946562111, by formula 0.5946562111, other places eO eO eo eO
+x^2-4x+2, M=B-1                    irreducible True, |N(B)| 2, |N(M)| 1, b = 3.414213562, tiling sum 1.0, drift by places 0.09411320323, by formula 0.09411320323, other places Eo
+x^3-4x^2+2, M=B-1                  irreducible True, |N(B)| 2, |N(M)| 1, b = 3.866198263, tiling sum 1.0, drift by places 0.1326312303, by formula 0.1326312303, other places EO Eo
+x^3+4x^2+2x-2, M=B+1 (root in (-2,-1)) irreducible True, |N(B)| 2, |N(M)| 1, b = 1.311107817, tiling sum 1.0, drift by places 0.1615331349, by formula 0.1615331349, other places eo EO
+x^2-2x-2, M=B-1 (not a unit)       irreducible True, |N(B)| 2, |N(M)| 3, b = 2.732050808, tiling sum 1.0, drift by places 0.5865584303, by formula 0.5865584303, other places EO
+x^3-2x^2-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.481194304, tiling sum 1.0, drift by places 0.01916847564, by formula 0.01916847564, other places eO Eo
+x^4-2x^3-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.222694105, tiling sum 1.0, drift by places 0.005044486938, by formula 0.005044486938, other places Eo eO
+x^5-2x^4-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.111800862, tiling sum 1.0, drift by places 0.001403342578, by formula 0.001403342578, other places eO Eo eO
+x^6-2x^5-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.057371231, tiling sum 1.0, drift by places 0.0003889573066, by formula 0.0003889573066, other places Eo eO eO
+x^7-2x^6-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.029467932, tiling sum 1.0, drift by places 0.0001054267261, by formula 0.0001054267261, other places eO Eo eo eO
+x^8-2x^7-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.015049337, tiling sum 1.0, drift by places 2.788980441e-5, by formula 2.788980441e-5, other places Eo eO eo eO
+x^9-2x^8-2x+2, M=B-1               irreducible True, |N(B)| 2, |N(M)| 1, b = 2.007635793, tiling sum 1.0, drift by places 7.23288519e-6, by formula 7.23288519e-6, other places eO Eo Eo eO eO
+x^10-2x^9-2x+2, M=B-1              irreducible True, |N(B)| 2, |N(M)| 1, b = 2.003853949, tiling sum 1.0, drift by places 1.849483953e-6, by formula 1.849483953e-6, other places Eo eO Eo eO eO
+x^11-2x^10-2x+2, M=B-1             irreducible True, |N(B)| 2, |N(M)| 1, b = 2.001938048, tiling sum 1.0, drift by places 4.685953735e-7, by formula 4.685953735e-7, other places eO Eo Eo eO eO eO
+x^12-2x^11-2x+2, M=B-1             irreducible True, |N(B)| 2, |N(M)| 1, b = 2.0009723, tiling sum 1.0, drift by places 1.180560715e-7, by formula 1.180560715e-7, other places Eo eO Eo eO eO eO

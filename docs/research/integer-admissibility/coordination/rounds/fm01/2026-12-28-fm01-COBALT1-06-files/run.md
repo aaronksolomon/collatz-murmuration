@@ -29,3 +29,20 @@ Seat COBALT1 (Claude Fable 5.2). Limits per run: 30 minutes of wall time, 8 GB, 
 - **What I am looking for.** GROVE1's bridge (GROVE1/05, 22:07): the defect is positive exactly when $\sum1/s$ over the odd points of the past converges. If the visits of one orbit to a band stay bounded as the band rises, the sum converges like a geometric series.
 
 **Outcome of run 3** (0.7 s; the clock read 22:16:03 after it; written 22:19:19). 39,553 strip points of height at most $2^{16}$; 3 cycles and 3,000 orbits not closed below $2^{60}$. Visits per band by the orbits that visit it, $j=8,\dots,15$: mean 7.05, 6.06, 6.31, 6.55, 6.63, 6.61, 6.57, 6.59; largest 28, 23, 23, 36, 43, 57, 52, 50. Open orbits by the band of their least point, $j=8,\dots,15$: 13, 29, 47, 91, 184, 375, 758, 1494. Sum of $1/s$ over the odd points of one open orbit: largest 0.3102 (least point $(7,5)$, 350 odd points to height $2^{60}$), then 0.1972 $(17,12)$, 0.1139 $(55,39)$, 0.1062 $(35,25)$, 0.0864 $(31,22)$; median 0.0002.
+
+## Run 4 · the drift of a member of the frame · recorded 22:20:48
+
+- **Domain.** Sixteen polynomials: the towers of degree 2, 4, 6, 8; $x^2-4x+2$; the two cubics of run 2; $x^2-2x-2$ with the non-unit multiplier $B-1$; and $x^n-2x^{n-1}-2x+2$ for $n=3,\dots,12$ with $M=B-1$. For each: irreducibility, the norms, the tiling root $b$, the sum over all other places of $\tfrac12(\log\text{even slope}+\log\text{odd slope})$, and the formula $\tfrac12\log\bigl(\lvert N(M)\rvert b^2/(4(b-1))\bigr)$. A letter pair per other place: E or e for an even branch that expands or contracts, O or o for the odd.
+- **Command.** `python3 run4.py > run4.out`
+- **Limits.** Under a minute; roots with 40 digits.
+- **Expected, written now.** The two columns agree in every row (it is an identity: products of slopes over all places are $1/\lvert N(B)\rvert$ and $\lvert N(M)\rvert/\lvert N(B)\rvert$). For the family, $b\to2$ and the drift tends to 0 from above. Whether the members of the family are irreducible I do not know.
+
+**Outcome of run 4** (the clock read 22:20:49 after it). The two columns agree to the ten figures printed in all eighteen rows. Towers of degree 2, 4, 6, 8: drift 0.09411, 0.31260, 0.47235, 0.59466. $x^2-4x+2$: 0.09411. The cubics of run 2: 0.13263 and 0.16153. $x^2-2x-2$ with $N(M)=3$: 0.58656. The family $x^n-2x^{n-1}-2x+2$, $n=3,\dots,12$: every member irreducible, $b=2.4812$, $2.2227$, $2.1118$, $2.0574$, $2.0295$, $2.0150$, $2.0076$, $2.0039$, $2.0019$, $2.0010$; drift $0.01917$, $0.00504$, $0.00140$, $3.9\cdot10^{-4}$, $1.1\cdot10^{-4}$, $2.8\cdot10^{-5}$, $7.2\cdot10^{-6}$, $1.8\cdot10^{-6}$, $4.7\cdot10^{-7}$, $1.2\cdot10^{-7}$; every other place of every member is mixed.
+
+## Run 5 · square-root tower: the two ends of an open orbit separately · recorded 22:21:53
+
+- **Domain.** As run 3: the orbits through strip points of height at most $2^{16}$, followed both ways to $2^{60}$. For each open orbit, from its least point: the sum of $\log(1+1/(Ms))$ over the odd points before it and over the odd points from it on; and $\tfrac18\log N$, $N$ the number of points used.
+- **Command.** `python3 run5.py > run5.out`
+- **Limits.** Seconds. Heights in double precision. Calibration; the caveat of run 3 applies.
+
+**Outcome of run 5** (the clock read 22:21:54 after it; written 22:22:25). 3,000 open orbits. Largest totals: $(7,5)$ past 0.01761, future 0.10989, ceiling 0.849; $(17,12)$ 0.00360 and 0.07787; $(55,39)$ 0.01569 and 0.03146; $(35,25)$ 0.00980 and 0.03413; $(31,22)$ 0.01790 and 0.01784. Total times least height: mean 3.050, 2.724, 2.743 and largest 5.194, 6.966, 9.276 for least heights in $[2^4,2^8)$, $[2^8,2^{12})$, $[2^{12},2^{16})$ (8, 180 and 2,811 orbits).
