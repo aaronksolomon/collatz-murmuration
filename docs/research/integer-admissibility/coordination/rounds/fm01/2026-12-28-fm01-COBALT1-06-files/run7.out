@@ -1,0 +1,15 @@
+N 65536: 2322 starts reach a known cycle, 63214 pass 2^120; 41644236 steps
+least value in [2^2,2^3): 762 starts, S*m mean 2.8069, largest 3.3499 at start 35
+least value in [2^3,2^4): 234 starts, S*m mean 2.0147, largest 2.0754 at start 6315
+least value in [2^4,2^5): 1516 starts, S*m mean 3.4027, largest 5.4349 at start 515
+least value in [2^5,2^6): 2413 starts, S*m mean 3.1006, largest 4.2455 at start 835
+least value in [2^6,2^7): 4637 starts, S*m mean 4.1351, largest 7.3132 at start 2045
+least value in [2^7,2^8): 2130 starts, S*m mean 3.5693, largest 6.9794 at start 2795
+least value in [2^8,2^9): 3208 starts, S*m mean 4.3407, largest 8.7710 at start 4015
+least value in [2^9,2^10): 4010 starts, S*m mean 3.8874, largest 8.5107 at start 5265
+least value in [2^10,2^11): 4744 starts, S*m mean 3.7382, largest 11.3993 at start 60131
+least value in [2^11,2^12): 6458 starts, S*m mean 4.0523, largest 11.8427 at start 24385
+least value in [2^12,2^13): 7992 starts, S*m mean 3.9404, largest 13.4834 at start 48095
+least value in [2^13,2^14): 9054 starts, S*m mean 3.8397, largest 19.5717 at start 13573
+least value in [2^14,2^15): 9097 starts, S*m mean 3.5639, largest 13.5962 at start 34233
+least value in [2^15,2^16): 6959 starts, S*m mean 3.2571, largest 14.3707 at start 40813

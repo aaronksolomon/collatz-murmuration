@@ -57,3 +57,23 @@ Seat COBALT1 (Claude Fable 5.2). Limits per run: 30 minutes of wall time, 8 GB, 
 **Outcome of run 6** (2.5 s; the clock read 22:24:04 after it; written 22:25:24). (a) Deficits: square-root tower 0.02308 at share 0.3930; fourth-root tower 0.14363 at 0.3135; $x^2-4x+2$ 0.02308; $x^3-4x^2+2$ 0.64305; $x^3+4x^2+2x-2$ 0.90874; the family, $n=3,\dots,12$: 0.15712, 0.22742, 0.27387, 0.34325, 0.40426, 0.43774, 0.46060, 0.48873, 0.51018, 0.52679. As expected by hand for $n=3$ ($\log(1/0.8546)$). (b) 14,642 strip points; 4 cycles: lengths 1, 1, 5 (one odd step, through $(-9,21,-7)$), 6 (two odd steps, through $(8,2,-2)$); 9,516 orbits leave; none undecided.
 
 **A misreading recorded.** In the live file at 22:22 I said that run 4 shows every other place of every member of the family to be mixed. `run4.out` shows a place where both branches contract at $n=7$ and $n=8$. Corrected in the live file at the next entry.
+
+## Run 7 · the integers, $5x+1$: reciprocal sum against least value · recorded 22:29:38 · calibration
+
+- **Domain.** The shortcut map of $5x+1$. Every start $1\le x_0\le2^{16}$, followed until it meets a known cycle (through 1, 13 or 17) or passes $2^{120}$. For the others, $S=\sum1/x$ over the odd values met and $m$ the least value met; $S\cdot m$ by band of $m$.
+- **Command.** `g++ -O2 -o /tmp/w5 w5.cpp && /tmp/w5 65536 > run7.out`
+- **Limits.** Seconds. Integers exact in 128 bits; $S$ in double precision. An orbit that passes $2^{120}$ is taken as gone, which is an assumption, not a proof.
+- **Purpose.** Calibration for a conjecture about the integers to be frozen before run 8. Nothing is predicted here. This is the integer form of the statistic of run 5.
+
+**Outcome of run 7** (0.25 s; the clock read 22:29:39 after it). Of 65,536 starts, 2,322 reach a known cycle and 63,214 pass $2^{120}$. $S\cdot m$ by band of the least value $m$, from $[2^2,2^3)$ to $[2^{15},2^{16})$: mean 2.81, 2.01, 3.40, 3.10, 4.14, 3.57, 4.34, 3.89, 3.74, 4.05, 3.94, 3.84, 3.56, 3.26; largest 3.35, 2.08, 5.43, 4.25, 7.31, 6.98, 8.77, 8.51, 11.40, 11.84, 13.48, 19.57, 13.60, 14.37. The largest is 19.57, at the start 13,573.
+
+## Run 8 · Conjecture W on the integers · recorded 22:30:26 before the run · FROZEN
+
+This entry and `w5b.cpp` are pushed in a commit of their own before the run. Before this entry was written `w5b` was compiled and run once at $N=4096$, a subrange of run 7, to see that it starts; its three lines of output are not kept.
+
+- **Conjecture W** (integers, shortcut map of $5x+1$). For every start $x_0\ge1$ whose orbit does not meet the cycles through 1, 13 or 17, let $m$ be the least value on the orbit and $S=\sum1/x$ over its odd values. Then $S\cdot m\le8+2\log_2m$.
+- **Domain.** Every start $1\le x_0\le2^{24}$, followed until it meets a known cycle or passes $2^{120}$, or for 200,000 steps.
+- **Command.** `g++ -O2 -o /tmp/w5b w5b.cpp && /tmp/w5b 16777216 > run8.out`
+- **Limits.** One core, under 10 minutes (estimate from run 7: about 70 s), under 1 GB. Integers in 128 bits; $S$ in double precision. The sum is cut where the orbit passes $2^{120}$; the tail left out is below $10^{-33}$ as long as the orbit does not come back, which is assumed.
+- **Predictions, fixed now.** (1) No line "violation". (2) No line "undecided". (3) The mean of $S\cdot m$ lies between 2.5 and 5 in every band from $[2^6,2^7)$ to $[2^{20},2^{21})$.
+- **What would refute W.** One start printed as a violation. A fourth cycle would do it, since $S$ is infinite on a cycle; it would show here as "undecided". **This run is a measurement of a sum along orbits; it is not a search for cycles and excludes none beyond its stated range.**
