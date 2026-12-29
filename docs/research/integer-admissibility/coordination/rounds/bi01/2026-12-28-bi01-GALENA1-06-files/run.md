@@ -603,3 +603,31 @@ int main(void){
     return 0;
 }
 ```
+
+### Run 7 output, source 63b176b9
+
+Exit 0, 1.10 s including compilation. All checks passed. The first minimizing unit is in powers-of-2 order. The polynomial columns use only dyadic B. No skipped starting units.
+
+```text
+B period minimum first multiplicity dependent binomial trinomial
+1 2 4 1 2 2 0 2
+2 6 2 1 2 2 8 6
+3 18 5 1 2 2 - -
+4 54 5 7 6 2 8 6
+5 162 7 23 14 2 - -
+6 486 6 173 10 2 - -
+7 1458 8 1160 10 2 - -
+8 4374 8 6388 36 2 8 6
+9 13122 10 18758 42 2 - -
+10 39366 7 55330 2 2 - -
+11 118098 8 33257 2 2 - -
+12 354294 9 282326 4 2 - -
+13 1062882 11 1198102 6 2 - -
+14 3188646 12 4705756 10 2 - -
+15 9565938 11 11656838 8 2 - -
+16 28697814 11 43025704 2 2 8 6
+17 86093442 11 8071075 6 2 - -
+18 258280326 13 11580755 18 2 - -
+```
+
+Prediction supported at these depths. Smallest observed fraction 11/68 at B=17. Dependent threshold first fails at B=9. The binomial has zero transitions at B=1. At dyadic B at least 2 the polynomial counts stay 8 and 6 since the coefficients are confined to multiples of B. They fail for all dyadic B at least 64 and 32 respectively. These are controls on the reduction only.
