@@ -49,3 +49,14 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 ### Outcome of run L5
 
 3 s; output [L5.out](L5.out). As predicted: $7x+1$ has no sum divisible by 7 and $T_2$ none divisible by $M$; the controls hit every class. Live file entry 22:22. Runs used: 5 of 12.
+
+## Run L6 — recorded 2026-12-28 22:22, before it started; this record is pushed in a commit of its own (freeze rule)
+
+**Question.** GORGE1/04 (entry headed 22:20) proves that the total mass $\sum_n2^{-n}H_n(a,b)$ of exact translated hits is finite when $b$ admits a coalescing equal-weight extension. In M0 the forced bit $\delta(1)$ is invariant at equal-weight times, so $b$ with $b(1)=1$ admits none.
+
+**Domain.** M0, $m\le22$, all $x$ of degree below $m$, $q\in\{1,\ x,\ x+1,\ x^2,\ x^2+1,\ x^2+x+1\}$, the event $\delta_m=q$ at equal weight (as L1). Integers $3x+1$, $m\le22$, reversal $\delta_m=-q$ for $q\in\{1,2,3\}$ (as L3). Report $H_m$ and $H_m/2^m$ for every $m$ and the partial sums. Program: [translate6.py](translate6.py). Limit 30 minutes.
+
+**Frozen predictions.**
+- **L6a.** M0, $q=1$: $H_m/2^m\ge0.03$ for every even $m$ with $12\le m\le22$. *A guess that the mass at a non-coalescing target does not decay.* Refuted by one even $m$ below 0.03.
+- **L6b.** M0, $q=x+1$: $\sum_{m\le22}H_m/2^m\le16$ (GORGE1's bound at $p=\tfrac12$; a check of a theorem), and $H_m/2^m<0.01$ at $m=20$ and 22.
+- **L6c.** $3x+1$, reversal at $q=1$: $H_m/2^m$ strictly decreasing over even $m$ from 12 to 22.
