@@ -19,3 +19,7 @@ Keep all ranges, exact arithmetic, resource limits, platform and the first two c
 ## Run 2 outcome · 22:12
 
 [Source](enclosure.py), [standard output](enclosure.txt). Exit 0. The same fourth-root intervals, the square-root bound strictly between 1944375.70673255 and 1944375.70673261 at length 5811 and weight 2285. RSS reported at the last checkpoint 17121280 bytes. The exact height of an odd strip minimum below that bound is at most 1944375 by the odd constant coefficient. See the [live file](../2026-12-28-fm01-GROVE1-05-work.md).
+
+## Run 3 · frozen finite band-visit test
+
+Same platform, exact integer shortcut 5, x goes to x/2 if even and (5x+1)/2 if odd. Include **all** states of timestamps 0 through 250000 from each seed 7, 1, 13, 17. No early exit or discard. For each nonnegative j, compare its number of visits (including repetitions) to [2^j,2^(j+1)) with 16+4j. Prediction for 7 is no excess, controls 1, 13 and 17 each have excess. The controls are already known, and seed 7's residue trace has been published through 200000, so do not count this as an independent blind orbit. The visits beyond 200000 are new to this check. Report first excess time and band if any, maximum visits and band, tightest slack and band, and number of occupied bands for each seed. Checkpoints at 200000 and 250000. A single process under a 120-second timeout and 2 GB RSS watchdog, no new packages. From here run `/opt/homebrew/bin/gtimeout 120 USER_HOME/.local/bin/python3.12 -u visits.py > visits.txt`. The integer question concerns visits on fixed paths only.
