@@ -12,3 +12,10 @@ This entry and `run6.py` are pushed in a commit of their own before the run.
 - **Predictions, fixed now.**
   1. For the starts 7, 9 and 11: no return; between 49 and 51 per cent of odd steps; $h_t$ is the same to 15 significant figures at $t=10^3$, $10^4$, $10^5$ and $2\cdot10^5$.
   2. For the starts 1, 13 and 17: a return after 5, 7 and 7 steps, and $h_t$ at $t=10^3$ exceeds $10^{20}$.
+
+**Outcome of run 6.** Frozen in commit `868f240`, pushed alone; the clock read 16:37:15 after the push and 16:37:17 after the run (this line written 16:38:02).
+
+| Prediction | Outcome |
+|---|---|
+| 1. Starts 7, 9, 11: no return; 49 to 51% odd; $h_t$ equal to 15 figures from $t=10^3$ | **Holds,** to all 30 figures printed: 7.51585044811488017759876646662, 9.39481306014360022199845808327, 12.0253607169838082841580263466; 99,856 odd steps of 200,000. **But the three starts are one orbit:** $11\to28\to14\to7\to18\to9$. The three values are in the ratios $8/5$ and $5/4$ that this forces. So this is one test, not three |
+| 2. Starts 1, 13, 17: return after 5, 7, 7 steps; $h_t>10^{20}$ at $t=10^3$ | **First part holds, second fails for 13 and 17.** $h_{1000}=2.77\cdot10^{21}$, $386.2$ and $505.1$. On those two cycles the multiplier is $125/128$, so $h$ grows by $128/125$ every 7 steps; I had not computed that. It still tends to infinity: $1.8\cdot10^{148}$ and $2.4\cdot10^{148}$ at $t=10^5$ |
