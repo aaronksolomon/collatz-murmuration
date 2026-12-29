@@ -303,3 +303,113 @@ Control passed. The prediction holds. The strict allowance fails at times 4 and 
 Purpose: remove the exceptional-time analysis from the function-field proof at 22:21, and give a small reproducible certificate. $m=16$, low seed 135f, $y=1+x$, all 65536 high lifts symmetrized by adding the low seed. Control seed 1 must violate the critical test. For each time u from 0 to 15 compute the symmetrized vector of high signs as in run 4. For equal-weight multisets of lifts seek a strict positive minimum slack on BOTH families $16-2l_u+\sum b_{u,n}$ and $16-l_{u+1}-\sum\max(|b_{u,n}|,|b_{u+1,n}|)$ over all 16 times (wrap by symmetrization). These are rational values scaled by the number of representatives. Use an exact integer greedy or local replacement search, deterministic pseudorandom tie-breaking allowed. Up to 3000 construction steps with Walsh scoring, bounded local improvements, no enumeration claim. Recheck any witness by direct paired-row integer weights over all 32 times. Retain smallest successful multiset seen, plus the strongest slack reached. If none, report the best minimum and keep the earlier argument.
 
 Prediction: a strict law exists with at most 128 representatives. Threshold strictly positive throughout. No discards after the test. No claim of a finite orbit witness. Run 5 is a new sufficient condition search. Same Python/NumPy process, peak guard 1 GiB, static arrays under 256 MiB, hard 8 GB, timeout 300 seconds. Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts5.py`. Source follows before execution.
+
+### Run 5 source
+
+```python
+import resource
+import numpy as np
+def guard():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < 1<<30
+N=65536
+g=0x135f
+def table(seed):
+    x = (np.arange(N,dtype=np.int64)<<16)+seed
+    low = []
+    Z = np.zeros((N,16,16),dtype=np.int8)
+    for t in range(16):
+        l=int(x[0])&65535
+        low.append(bin(l).count('1'))
+        for n in range(16):
+            if not (l>>n)&1:
+                Z[:,t,n]=1-2*((x>>(16+n))&1)
+        x=(x^(x<<1))&0xffffffff
+    return Z,np.array(low)
+def test(S,k,l):
+    roll=np.roll(S,-1,axis=-2)
+    return np.concatenate(((16-2*l)*k+S.sum(-1),(16-np.roll(l,-1))*k-np.maximum(abs(S),abs(roll)).sum(-1)),axis=-1)
+control,lc=table(1)
+assert lc[15]==16 and np.all(control[:,15,:]==0)
+del control
+Z,L=table(g)
+glyph=Z[0].astype(np.int64)
+idx=sum(((Z[1<<i]!=glyph).astype(np.int64)<<i) for i in range(16))
+def walsh(C):
+    a=np.zeros(N,dtype=np.int64)
+    np.add.at(a,idx,C*glyph)
+    for i in range(16):
+        r=a.reshape((-1,2,1<<i))
+        t=r[:,0,:].copy()
+        r[:,0,:]+=r[:,1,:]
+        r[:,1,:]=t-r[:,1,:]
+    return a
+def direct(pool):
+    X=np.zeros((32,16),dtype=np.int64)
+    for z in pool:
+        for R in (z,z^g):
+            x=g+(int(R)<<16)
+            for t in range(32):
+                assert bin(x&65535).count('1')==L[t%16]
+                for i in range(16):
+                    X[t,i]+=1-2*((x>>(16+i))&1)
+                x=(x^(x<<1))&0xffffffff
+    assert (X[:16]==X[16:]).all()
+    assert np.all(X[:16]==2*Z[pool].sum(axis=0))
+    return test(X[:16]//2,len(pool),L)
+rng=np.random.default_rng(912)
+best=-100
+den=1
+small=None
+def save(pool):
+    global best,den,small
+    k=len(pool)
+    slack=test(Z[pool].sum(axis=0),k,L)
+    v=int(slack.min())
+    if v*den>best*k:
+        best,den=v,k
+        globals()['strong']=list(pool)
+    if v>0 and (small is None or k<len(small)):
+        assert np.all(direct(pool)==slack)
+        small=list(pool)
+        print('success',k,v,flush=True)
+def score(F,k):
+    z=np.maximum(0,k-16*F)
+    return (z*z).sum(axis=-1)
+def candidates(S,k):
+    f=np.maximum(0,k-16*test(S,k,L))
+    T=np.roll(S,-1,axis=0)
+    m=(abs(S)>abs(T))*2+(abs(S)==abs(T))
+    A=np.broadcast_to(2*f[:16,None],(16,16)).copy()
+    A-=(m*f[16:,None]+np.roll((2-m)*f[16:,None],1,axis=0))*np.sign(S)
+    a=walsh(A)
+    pick=np.argpartition(a,-256)[-256:]
+    return np.concatenate((pick,rng.integers(N,size=256)))
+def step(pool,i=None):
+    k=len(pool)+int(i is None)
+    S=Z[pool].sum(axis=0) if pool else np.zeros((16,16),dtype=np.int64)
+    if i is not None: S-=Z[pool[i]]
+    pick=candidates(S,k)
+    penalty=score(test(S+Z[pick],k,L),k)
+    p=int(pick[rng.choice(np.flatnonzero(penalty==penalty.min()))])
+    if i is None: pool.append(p)
+    elif penalty.min()<=score(test(S+Z[pool[i]],k,L),k):pool[i]=p
+    save(pool)
+    guard()
+pool=[]
+count=0
+for k in range(1,129):
+    step(pool)
+    count+=1
+    if k>=4:
+        for j in range(18):
+            step(pool,int(rng.integers(k)))
+            count+=1
+    if small is not None and k>=max(len(small)+10,32):break
+assert count<=3000
+print("calls",count,"best",best,den)
+for name,a in [('first',small),('strong',strong)]:
+    if a is not None:
+        print(name, ' '.join('%04x'%p for p in a))
+        print("slacks",direct(a).tolist())
+print('peak',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
