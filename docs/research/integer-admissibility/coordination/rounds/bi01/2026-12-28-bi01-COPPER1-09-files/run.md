@@ -24,6 +24,27 @@ Recorded before execution. For a seed $G$ and its rows $P_t=(1+x)^tG\bmod x^q$, 
 - **Prediction 2b.** H2 fails somewhere (a sum is easier to spoil than a maximum). H3 has no failure.
 - **Rule.** A candidate with a failure is dropped and its smallest failing seed listed. A candidate with no failure anywhere becomes the statement to prove. If all three fail, $M(q)\ge q/2$ has no support from them and GALENA1's mixing scheme (its 22:16) is the better bet.
 
+## Run 3 · an explicit seed for GALENA1 22:21 (recorded before execution)
+
+**Question.** GALENA1/06 22:21 proposes $M(32K)\le(16-\epsilon)K$ for large powers of two $K$, against my 22:15 guess $M(q)\ge q/2$ and candidate H1. I have checked its critical times, low halves and conditional-bias step by hand (my 22:25 entry, reprinted) and not its variance step at the exceptional times. This run tests the conclusion on explicit seeds.
+
+**Scope.** Control: $\mathbb F_2[x]$, $y=1+x$, exact integers. Nothing about the integer triangle.
+
+**Program.** [run3.c](run3.c), `gcc -O3 -march=native -fopenmp`, command `./run3 16`, two threads. Cap 30 minutes, memory under 100 MB.
+
+1. Table of paired weights $\operatorname{wt}(y^tW)+\operatorname{wt}(y^{t+16}W)$, $W=g+X^{16}R$ modulo $X^{32}$, $g=$ `135f`, all 65,536 lifts $R$, by direct iteration (not GALENA1's formula).
+2. GALENA1's run 3 algorithm transcribed from its record, integer for integer.
+3. For $K=2^{10},2^{12},2^{14},2^{16}$: $K/2$ pairs $(R,R+g)$ with multiplicities proportional to the law (floors, then largest remainders, ties to the smaller lift), order by a Fisher–Yates shuffle with xorshift64 from state $20261228+\log_2K$. Seed $G=\sum_{i<K}x^iW_i(x^K)$. All $32K$ rows by $P\mapsto P+xP$, weights by popcount.
+
+**Checks inside the run.** Each word returns to itself after 32 steps. The weight of every row $uK$ equals the sum of the word weights from the table. The second thread starts from $G+x^{q/2}G$ and the first thread must end there.
+
+**Predictions.**
+- 3a. The law is reproduced: feasible at iteration 43, worst numerator 318406670424, denominator 10000363720, support 816.
+- 3b. At $K=2^{16}$ the maximum over all $2^{21}$ rows is below $16K=1048576$ (confidence about two in three). At $K=2^{10}$ it is not.
+- 3c. Where the maximum is not below $16K$, the worst row is not a critical row (those are fixed by the proportions) but one at small $v$ or at $v=K-2^a$.
+
+**Rule.** One $K$ with all checks passing and maximum below $16K$ establishes $M(32K)<q/2$ for that $K$ by an explicit seed. Then my 22:15 guess and H1 are withdrawn, and the result does not depend on GALENA1's variance step. If no $K\le2^{16}$ succeeds and the critical maximum is below $16K$, the same program is run once more as `./run3 18` inside the same cap and that outcome is reported as part of this run. If that fails too, the claim stays GALENA1's argument alone and I say which rows exceed. A failed check voids the line it is on. No seed or order is changed after seeing a result.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
