@@ -1,0 +1,6 @@
+q= 2 | M3(q)= 2 | seeds at the minimum 2, smallest 1 | q/2= 1 | binomial M(q)= 2 | seed 1 peaks at 2 | period closed
+q= 4 | M3(q)= 3 | seeds at the minimum 4, smallest 1 | q/2= 2 | binomial M(q)= 3 | seed 1 peaks at 3 | period closed
+q= 8 | M3(q)= 5 | seeds at the minimum 16, smallest 17 | q/2= 4 | binomial M(q)= 6 | seed 1 peaks at 6 | period closed
+q=16 | M3(q)= 9 | seeds at the minimum 128, smallest 17 | q/2= 8 | binomial M(q)=10 | seed 1 peaks at 11 | period closed
+q=32 | M3(q)=17 | seeds at the minimum 5632, smallest 79a3b | q/2=16 | binomial M(q)=18 | seed 1 peaks at 22 | period closed
+substitution x -> x+x^2 carries (1+x)G to (1+x+x^2)G(x+x^2): 120000 tests, 0 failures

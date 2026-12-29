@@ -83,6 +83,16 @@ The frozen command for run 4 failed at the link step (`undefined reference to ex
 
 **Rule.** These are small cases and decide nothing about large $q$. They are reported as the computed case of the open margin. A failure of 7c means Proposition M is special to the binomial and is said so.
 
+## Run 8 · second implementation for the seed of length 256 (recorded before execution)
+
+**Question.** Run 5 reports a seed of length 256 with every row below 128. Is that reproduced by a second program in another language? Scope: control, $y=1+x$, exact integers. Last run of the wave (eight used).
+
+**Program.** [run8.py](run8.py), Python 3.13 big integers, `python3 run8.py`, seconds. Builds the seed from the eight lifts `8 1357 24e 1111 99e1 8abe aab9 b9e6` printed by run 5, prints it in hexadecimal, computes all 256 rows by repeated $P\mapsto P+xP$, and recomputes five rows by the binomial-coefficient formula instead.
+
+**Predictions.** 8a. Maximum 126, attained at $t=0$, period closed, unit. 8b. The five rows agree by the second route.
+
+**Rule.** Agreement makes $M(256)\le126$ a statement checked by two programs of mine; it still needs a reader who is not me. Disagreement withdraws the seed.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
@@ -125,5 +135,21 @@ Law: feasible at iteration 43, worst numerator 318406670424, denominator 1000036
 **Run 4.** Link failure (`undefined reference to exp`), no case computed. See run 5.
 
 **Run 6** (under 1 s, after commit `8dda14f7`; output [run6.out](run6.out); program unchanged). $l_u=(9,8,8,8,9,10,8,7,9,8,9,8,9,9,9,9)$. Both lists agree with GALENA1/06 22:23 entry for entry; $b_{u,0}=0$ for all $u$. Seed of 22:25: unit, period closed, maximum 1023 first at $t=1856$, critical rows 952 to 1023, largest row with $v\ne0$ 878, largest $W(t)+W(t+q/2)$ 2036, largest weight on a row with top coefficient 1 is 1017. **6a, 6b, 6c hold.**
+
+**Run 5** (about 4 min, after commit `8dda14f7`; output [run4.out](run4.out); source run4.c unchanged, `-lm` added).
+
+| Low seed | $K=2$, all pairs: least critical maximum (need $<32$) | $K=4$, symmetric pairs (need $<64$) | $K=8$ (need $\le127$) | $K=16$ (need $\le255$) | $K=32$ (need $\le511$) |
+|---|---|---|---|---|---|
+| `235` | 35 | 68 | 136 | 270 | 540 |
+| `435` | 35 | 68 | 134 | 268 | 538 |
+| `465` | 35 | 68 | 134 | 270 | 536 |
+| `735` | 34 | 68 | 134 | 268 | 536 |
+| `135f` | 34 | 66 | **126** | **254** | **510** |
+| `193f` | 34 | 68 | 136 | 272 | 544 |
+| `1abb` | 35 | 68 | 136 | 272 | 544 |
+
+Columns $K=2$ and $K=4$ are exhaustive in their families; the others are the least value annealing reached. For `135f` the exact maximum over **all** $32K$ rows, best of 200 orders, is **126 at $K=8$** (first at $t=0$; words in order `8 1357 24e 1111 99e1 8abe aab9 b9e6`), **254 at $K=16$** and **510 at $K=32$**; period checks pass. **4a holds. 4b holds. 4c holds in substance and was too cautious:** the least $K$ is 8, not 16 or 32, and only `135f` yields a witness. So $M(256)\le126<128$.
+
+**Run 7** (under a minute, after commit `03bba674`; output [run7.out](run7.out); program unchanged). $M_3(q)=2,3,5,9,17$ at $q=2,4,8,16,32$ (binomial: $2,3,6,10,18$); seeds at the minimum 2, 4, 16, 128, 5632; smallest `1`, `1`, `17`, `17`, `79a3b`; seed 1 peaks at 2, 3, 6, 11, 22; periods closed. Substitution identity: 120,000 tests, 0 failures. **7a, 7b, 7c hold.** Unforeseen: $M_3(q)=q/2+1$ at $q=4,\dots,32$.
 
 (appended after each run)
