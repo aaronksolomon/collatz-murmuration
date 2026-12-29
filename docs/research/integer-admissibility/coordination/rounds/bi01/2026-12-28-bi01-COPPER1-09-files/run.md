@@ -36,4 +36,18 @@ Recorded before execution. For a seed $G$ and its rows $P_t=(1+x)^tG\bmod x^q$, 
 
 The first five columns are exact; the last three are upper bounds from the lifting search. **1a holds** (the ratio does not increase; $M(32)=18\le22$). **1b holds** ($M(8)=6$). **The check holds** ($M(2)=2$, $M(4)=3$; the ratios $M(2q)/M(q)$ are 1.5, 2, 1.667, 1.8, all at least 1.5). **The rule decides nothing:** the ratio is 1.667 at $q=8$ and 1.8 at $q=16$, so the first branch (both at most 1.75) does not apply, and $M(32)=18<22.4$, so the second does not either. What the record did not foresee: $M(q)=q/2+2$ at $q=8,16,32$, and the lifted values stay just above $q/2$ (34, 67, 134).
 
+**Run 2** (1 min 20 s, after commit `4bae768e`; output [run2.out](run2.out); program unchanged).
+
+| Class | Seeds | H1 fails | H2 fails | H3 fails | Least top-row maximum |
+|---|---|---|---|---|---|
+| all, $q=8$ | 128 | 0 | 8 | 0 | 5 |
+| all, $q=16$ | 32,768 | 0 | 2,048 | 0 | 9 |
+| all, $q=32$ | 2,147,483,648 | 0 | 212,288,288 | 0 | 16 |
+| 3 terms, $q=64$ | 1,953 | 0 | 0 | 0 | 48 |
+| 5 terms, $q=64$ | 595,665 | 0 | 185 | 0 | 40 |
+| 7 terms, $q=64$ | 67,945,521 | 0 | 20,853 | 0 | 33 |
+| random, $q=64$ | 20,000,000 | 0 | 2,438,116 | 0 | 34 |
+
+**2a holds:** H1 has no failure in any class; at $q=32$ it is tight (some seed has top-row maximum exactly 16). **2b holds:** H2 fails (smallest failing seed `7f` at $q=8,16,32$) and H3 has no failure. By the rule H2 is dropped; H1 and H3 are the statements to prove. The overall maximum lies on a top row for 120 of 128, 26,944 of 32,768 and 77 per cent of the seeds at $q=8,16,32$.
+
 (appended after each run)

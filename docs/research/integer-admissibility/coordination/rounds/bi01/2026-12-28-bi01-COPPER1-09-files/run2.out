@@ -1,0 +1,7 @@
+all seeds                          q= 8 seeds          128 | H1 fails          0 (0) | H2 fails          8 (7f) | H3 fails          0 (0) | least top-row maximum  5 | maximum on a top row: 120
+all seeds                          q=16 seeds        32768 | H1 fails          0 (0) | H2 fails       2048 (7f) | H3 fails          0 (0) | least top-row maximum  9 | maximum on a top row: 26944
+all seeds                          q=32 seeds   2147483648 | H1 fails          0 (0) | H2 fails  212288288 (7f) | H3 fails          0 (0) | least top-row maximum 16 | maximum on a top row: 1651877184
+3 terms in the y-basis             q=64 seeds         1953 | H1 fails          0 (0) | H2 fails          0 (0) | H3 fails          0 (0) | least top-row maximum 48 | maximum on a top row: 1953
+5 terms in the y-basis             q=64 seeds       595665 | H1 fails          0 (0) | H2 fails        185 (1000003) | H3 fails          0 (0) | least top-row maximum 40 | maximum on a top row: 595245
+7 terms in the y-basis             q=64 seeds     67945521 | H1 fails          0 (0) | H2 fails      20853 (7f) | H3 fails          0 (0) | least top-row maximum 33 | maximum on a top row: 67848739
+random seeds                       q=64 seeds     20000000 | H1 fails          0 (0) | H2 fails    2438116 (2a5885367a77) | H3 fails          0 (0) | least top-row maximum 34 | maximum on a top row: 14344565
