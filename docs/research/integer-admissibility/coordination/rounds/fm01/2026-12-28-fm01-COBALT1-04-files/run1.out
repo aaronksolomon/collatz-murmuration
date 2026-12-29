@@ -1,0 +1,66 @@
+A. square-root tower
+  cycle length 3, odd steps 1, least point (1, 1), norms [-4, -1, 2]
+  cycle length 8, odd steps 3, least point (3, 2), norms [-32, -17, -8, -7, -2, 1, 4, 16]
+  cycle length 18, odd steps 7, least point (11, 8), norms [-196, -144, -113, -63, -56, -49, -36, -31, -28, -14, -9, -7, 7, 14, 18, 28, 72, 98]
+  unit (1+pi)^1 = (1, 1): on a cycle of length 3
+  unit (1+pi)^2 = (3, 2): on a cycle of length 8
+  unit (1+pi)^3 = (7, 5): no return within 20000 steps
+  unit (1+pi)^4 = (17, 12): no return within 20000 steps
+  unit (1+pi)^5 = (41, 29): no return within 20000 steps
+  unit (1+pi)^6 = (99, 70): no return within 20000 steps
+  unit (1+pi)^7 = (239, 169): no return within 20000 steps
+  unit (1+pi)^8 = (577, 408): no return within 20000 steps
+B. fourth-root tower: inverse checked on 2000 random strip points
+  lambda4 = log(1+p)/log p = 4.52163380190798; ratio r = 0.70974279381
+  c1 = 1/(1+p-sqrt(1+p^2)) = 1.57372969007; c0 (with ceilings, 399 terms, tail below 1e-50) = 1.41144410549
+  continued fraction of lambda4: [4, 1, 1, 11, 17, 1, 6, 6, 3, 3, 27, 16, 42, 1, 9, 5, 5, 1, 3, 1, 1, 1]
+  lambda2 = 2.54310660632722; continued fraction: [2, 1, 1, 5, 3, 2, 1, 22, 1, 5, 38, 1, 1, 1, 8, 1, 3, 7, 1, 5, 2, 5]
+  native strip points with s <= 100: 29315
+  brute force: periodic points among them: 5, in 1 cycle(s)
+  cycle of length 5, odd steps 1:
+    (1, 1, 1, 1)  s=5.2852135 w=-0.456786 |v|=0.643594  |v|*S0/S=0.643594  odd
+    (2, 2, 2, 2)  s=10.570427 w=-0.913573 |v|=1.28719  |v|*S0/S=0.699218  even
+    (2, 2, 2, 1)  s=8.8886342 w=0.76822 |v|=1.08239  |v|*S0/S=0.687968  even
+    (2, 2, 1, 1)  s=7.4744206 w=-0.645993 |v|=0.91018  |v|*S0/S=0.675052  even
+    (2, 1, 1, 1)  s=6.2852135 w=0.543214 |v|=0.765367  |v|*S0/S=0.660309  even
+  tube method, X = 100: {'cand': 14, 'notmin': 2, 'cone': 0, 'env': 11, 'cyc': 1, 'steps': 191, 'maxk': 29}
+    cycle of length 5 with least point (1, 1, 1, 1)
+  tube method, X = 3000: {'cand': 387, 'notmin': 57, 'cone': 0, 'env': 329, 'cyc': 1, 'steps': 6330, 'maxk': 79}
+    cycle of length 5 with least point (1, 1, 1, 1)
+C. least point of a cycle of length n is at most B_n = 1/((1+p)(exp(delta/u)-1)), u the largest admissible weight
+  square root tower, record values of B_n up to n = 20000: [(3, 1, '2.4142136'), (8, 3, '9.4671386'), (13, 5, '20.800718'), (18, 7, '41.992553'), (23, 9, '95.798551'), (28, 11, '508.82132'), (117, 46, '3215.5957'), (206, 81, '11573.001'), (501, 197, '29436.12'), (796, 313, '49014.039'), (1091, 429, '70566.132'), (1386, 545, '94406.855'), (1681, 661, '120921.2'), (1976, 777, '150585.62'), (2271, 893, '183996.97'), (2566, 1009, '221912.99'), (2861, 1125, '265310.57'), (3156, 1241, '315471.03'), (3451, 1357, '374108.8'), (3746, 1473, '443571.29'), (4041, 1589, '527160.71'), (4336, 1705, '629674.51'), (4631, 1821, '758359.66'), (4926, 1937, '924704.81'), (5221, 2053, '1148075.6'), (5516, 2169, '1463862.0'), (5811, 2285, '1944375.7'), (6106, 2401, '2763990.0'), (6401, 2517, '4477380.1'), (6696, 2633, '10299379.0'), (13687, 5382, '26281816.0')]
+    max over n <= 100: 508.82132
+    max over n <= 300: 11573.001
+    max over n <= 1000: 49014.039
+    max over n <= 3000: 265310.57
+    max over n <= 10000: 10299379.0
+    max over n <= 20000: 26281816.0
+  fourth root tower, record values of B_n up to n = 20000: [(5, 1, '5.2852135'), (14, 3, '17.947849'), (23, 5, '33.409251'), (32, 7, '52.709499'), (41, 9, '77.480484'), (50, 11, '110.4322'), (59, 13, '156.41868'), (68, 15, '225.08103'), (77, 17, '338.67966'), (86, 19, '562.78334'), (95, 21, '1211.3299'), (104, 23, '25026.361'), (1352, 299, '25026.361'), (1881, 416, '3240429.4'), (14944, 3305, '30601355.0')]
+    max over n <= 100: 1211.3299
+    max over n <= 300: 25026.361
+    max over n <= 1000: 25026.361
+    max over n <= 3000: 3240429.4
+    max over n <= 10000: 3240429.4
+    max over n <= 20000: 30601355.0
+D. the frame
+  B a root of x^3 - x^2 + x - 2: N(B-1) = 1, N(B+1) = 5 (up to sign); moduli of the roots [np.float64(1.3532), np.float64(1.2157), np.float64(1.2157)]
+    root 1.353210, M=B-1: 1/|B|+|M|/|B| = 1.000000
+    root 1.353210, M=B+1: 1/|B|+|M|/|B| = 2.477967
+  B a root of x^2 - 4x + 2: N(B-1) = 1, N(B+1) = 7 (up to sign); moduli of the roots [np.float64(3.4142), np.float64(0.5858)]
+    root 3.414214, M=B-1: 1/|B|+|M|/|B| = 1.000000
+    root 3.414214, M=B+1: 1/|B|+|M|/|B| = 1.585786
+    root 0.585786, M=B-1: 1/|B|+|M|/|B| = 2.414214
+    root 0.585786, M=B+1: 1/|B|+|M|/|B| = 4.414214
+  B a root of x^4 - 2: N(B-1) = 1, N(B+1) = 1 (up to sign); moduli of the roots [np.float64(1.1892), np.float64(1.1892), np.float64(1.1892), np.float64(1.1892)]
+    root -1.189207, M=B-1: 1/|B|+|M|/|B| = 2.681793
+    root -1.189207, M=B+1: 1/|B|+|M|/|B| = 1.000000
+    root 1.189207, M=B-1: 1/|B|+|M|/|B| = 1.000000
+    root 1.189207, M=B+1: 1/|B|+|M|/|B| = 2.681793
+  B a root of x^2 - 2: N(B-1) = 1, N(B+1) = 1 (up to sign); moduli of the roots [np.float64(1.4142), np.float64(1.4142)]
+    root -1.414214, M=B-1: 1/|B|+|M|/|B| = 2.414214
+    root -1.414214, M=B+1: 1/|B|+|M|/|B| = 1.000000
+    root 1.414214, M=B-1: 1/|B|+|M|/|B| = 1.000000
+    root 1.414214, M=B+1: 1/|B|+|M|/|B| = 2.414214
+  B a root of x^3 - 2: N(B-1) = 1, N(B+1) = 3 (up to sign); moduli of the roots [np.float64(1.2599), np.float64(1.2599), np.float64(1.2599)]
+    root 1.259921, M=B-1: 1/|B|+|M|/|B| = 1.000000
+    root 1.259921, M=B+1: 1/|B|+|M|/|B| = 2.587401
