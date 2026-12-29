@@ -1,0 +1,7 @@
+# run1: checks (count, failures)
+identity      43956      0
+step         171442      0
+S            945054      0
+W            945054      0
+least slack of Theorem S_j: 1.0000; least margin of Corollary W_j: 0.5651
+cells that are the bottom of a block in both M and 3M, M < 2^16: 0 of 1223328 cells tested

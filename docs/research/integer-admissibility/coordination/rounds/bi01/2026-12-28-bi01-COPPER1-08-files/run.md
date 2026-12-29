@@ -26,4 +26,12 @@ $\mathbb F_2[x]$, multiplier $1+x$, cut off at $x^j$: over all seeds $G$ with $G
 
 ## Outcomes
 
-(appended after each run)
+All three runs were made on 2026-12-28 (Pacific; 23:56 to 00:28 UTC), after commit `ebe441ff`, which holds this record down to the line above and the three programs. No program was changed after that commit. Outputs: [run1.out](run1.out), [run2.out](run2.out), [run3.out](run3.out).
+
+| Run | Time | Outcome |
+|---|---|---|
+| 1 | 6 s | **Proof check 1 holds.** 111 seeds. Identity 43,956; block steps 171,442; Theorem S$_j$ 945,054 pairs, least slack 1.0000; Corollary W$_j$ 945,054 windows, least margin 0.5651; no failure. No place is the bottom of a block in both $M$ and $3M$ for $M<2^{16}$ (1,223,328 places tested) |
+| 2 | 29 min 37 s, **stopped at the cap**: $j=6,\dots,39$ completed, $j=40$ not | Least values of the largest $\kappa_j$: 4, 5, 5, 5, 6, 7, 7, 8, 8, 8, 9, 9, 10, 11, 11, 12, 12, 12, 13, 13, 14, 14, 15, 15, 16, 17, 17, 17, 18, 18, 19, 19, 20, 20 for $j=6,\dots,39$. **2a holds** (bounds 2.11 to 8.83). **2b fails as written:** against the steward's list for $6\le j\le30$ the values are equal (at $j=9$ and $27$) or one **more**, where I predicted equal or one less. $\kappa_j$ counts the comparison of digit 0 with the zero below it, always a change for an odd number; the steward's count evidently does not, and I had the sign of the difference wrong. **2c holds:** for $31\le j\le39$ the values are 17, 17, 17, 18, 18, 19, 19, 20, 20, all above $j/2$. For 14 of the 34 values of $j$ the first poorest window listed starts at exponent 0 |
+| 3 | 1 min 25 s | Least values: 4 ($6\le j\le10$), 7, 7 ($j=11,12$), 8 ($13\le j\le23$), 13, 13, 14, 14, 15, 15, 15 ($24\le j\le30$), 16 ($31\le j\le36$). **Prediction 3 holds:** at least $j/4$ for $12\le j\le36$ (least ratio 0.348 at $j=23$); in fact at least $D/2$ for every $j$, with $(D+1)/2$ reached at $D=7$ and $D=15$. The seed 1 is a poorest seed for 22 of the 31 values of $j$ |
+
+One prediction failed (2b, a difference of one in the definition of the count). No rule was triggered. Three runs of the eight allowed.
