@@ -41,3 +41,29 @@ This entry, with the programs and the script, is pushed in a commit of its own b
   4. `sq2len.py` prints exactly the same three cycles.
   5. No unit returns; each has between 49 and 51 per cent of odd steps.
 - **What would refute.** A fourth cycle in the square-root tower or a second in the fourth-root tower refutes the conjectures of 04 §§1 and 2 as I mean to state them (exactly one cycle; exactly three). A line "undecided" would leave the search incomplete at that point, to be settled by exact arithmetic.
+
+**Outcome of run 3.** Frozen in commit `acb999d`, pushed alone; the clock read 16:06:34 after the push. The script's own stamps: start 16:06:39, `sq2peak` 16:13:30, `sq2len.py` 16:16:42, `units.py` 16:20:23, end 16:21:40. Fifteen minutes.
+
+| Prediction | Outcome |
+|---|---|
+| 1. `tube4`: one cycle, of length 5 at $(1,1,1,1)$; no line "undecided" | **First part holds, second fails.** One cycle, as predicted. **1,587 candidates are printed as undecided.** None is an undecided comparison: each walk was stopped by the guard on 64-bit coefficients ($2^{60}$) after 121 to 237 backward steps. They go to exact arithmetic in run 4 |
+| 2. Candidates $0.127295\cdot10^{10}$ within 0.05%; "not least" $0.1389\pm0.001$; no stop by the cone | **Holds.** 1,272,950,678 candidates; 176,729,256 not least (0.13883); 1,096,219,834 by the envelope; none by the cone; 21,997,633,836 steps; 33,468,445 comparisons repeated in long double and 1,447,237 in quadruple precision |
+| 3. `sq2peak`: exactly the cycles of lengths 3, 8, 18; candidates $0.301777\cdot10^{10}$ within 0.01%; "not least" $0.2108\pm0.001$ | **Holds.** 3,017,766,949 candidates; 636,317,960 not least (0.21086); 2,381,448,986 over the peak; 11,989,858,522 steps; longest walk 443 steps |
+| 4. `sq2len.py`: the same three cycles | **Holds.** 586,765 candidates of height at most $B=1{,}944{,}375.7$; 287,243 not least; 299,519 abandoned as too high to return in time; none reached its length limit undecided; 1,376,842,541 steps |
+| 5. No unit returns; 49 to 51 per cent of odd steps | **Holds.** $(1+\pi)^j$, $j=3,\dots,8$: no return within $10^6$ steps; odd steps 499,011 to 501,039 |
+
+*A fault in the script, without effect on the result.* I split the range of $a_3$ for `tube4` at half of $X/p^3$. A point of the tube has $s\approx4a_3p^3$, so every candidate lies in the first half and the second process found none. The search is complete all the same: the candidate count agrees with the volume to five figures.
+
+## Run 4 · the undecided candidates, bounds, chance counts, backward walks · recorded 16:22:13 before the run · FROZEN
+
+This entry and the two programs are pushed in a commit of their own before the run.
+
+- **Domain.** `resolve.py run3.out`: the 1,587 undecided candidates of run 3, walked backward with integers of any size and exact sign tests. `run4.py`: (A) the shortest possible further cycle of the fourth-root tower if its least point is above $10^8$ or $10^{10}$; (B) the chance count, necklaces over the norm of the determinant, for lengths up to 1200 (square root) and 400 (fourth root); (C) the backward walks of the units $(1+\pi)^j$, $j\le8$, for $3\cdot10^5$ steps ($j=3$) and $10^5$ steps (others), with the quantity $s(z_{-k})(1+p)^{u_k}/p^k$; (D) the backward walk of $4+4\pi$ in the ring strip of the fourth-root tower, $10^5$ steps; (E) real quadratic bases with the tiling identity and a unit multiplier; (F) mean rates.
+- **Commands.** `python3 resolve.py run3.out > run4a.out` and `python3 run4.py > run4b.out`.
+- **Limits.** One core each, under 15 minutes, under 1 GB.
+- **Predictions, fixed now.**
+  1. Every one of the 1,587 candidates stops as "not the least point" or by the envelope. None returns, none leaves the cone.
+  2. (C) The backward walk of $(1+\pi)^3$ takes the short branch with frequency between 0.2879 and 0.2979 (the Lebesgue value is $1-1/\sqrt2=0.29289$); for $j=4,\dots,8$ between 0.285 and 0.301. For $j=1,2$ the walk returns after 3 and 8 steps.
+  3. (C) For each $j\ge3$ the quantity $s(z_{-k})(1+p)^{u_k}/p^k$ is the same to twelve significant figures at $k=10^3$, $10^4$, $10^5$ (and $3\cdot10^5$ for $j=3$), and positive.
+  4. (D) The odd branch is taken with frequency between 0.154 and 0.164 (the Lebesgue value is $1-2^{-1/4}=0.15910$); a negative coefficient appears at the first step.
+- **Not predictions:** (A), (B), (E), (F) are computations whose values I do not know.
