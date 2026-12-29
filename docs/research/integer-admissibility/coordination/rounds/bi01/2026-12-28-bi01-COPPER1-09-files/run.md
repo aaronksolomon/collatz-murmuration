@@ -17,4 +17,14 @@ Known before the run: $M(2)=2$ and $M(4)=3$ by hand; $M(2q)\ge\tfrac32M(q)$ (Pro
 
 ## Outcomes
 
+**Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
+
+| $q$ | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 |
+|---|---|---|---|---|---|---|---|---|
+| $M(q)$ | 2 | 3 | 6 | 10 | 18 | $\le34$ | $\le67$ | $\le134$ |
+| $M(q)/q$ | 1 | 0.75 | 0.75 | 0.625 | 0.5625 | $\le0.531$ | $\le0.523$ | $\le0.523$ |
+| seeds at the minimum | 2 | 4 | 64 | 112 | 1152 | | | |
+
+The first five columns are exact; the last three are upper bounds from the lifting search. **1a holds** (the ratio does not increase; $M(32)=18\le22$). **1b holds** ($M(8)=6$). **The check holds** ($M(2)=2$, $M(4)=3$; the ratios $M(2q)/M(q)$ are 1.5, 2, 1.667, 1.8, all at least 1.5). **The rule decides nothing:** the ratio is 1.667 at $q=8$ and 1.8 at $q=16$, so the first branch (both at most 1.75) does not apply, and $M(32)=18<22.4$, so the second does not either. What the record did not foresee: $M(q)=q/2+2$ at $q=8,16,32$, and the lifted values stay just above $q/2$ (34, 67, 134).
+
 (appended after each run)
