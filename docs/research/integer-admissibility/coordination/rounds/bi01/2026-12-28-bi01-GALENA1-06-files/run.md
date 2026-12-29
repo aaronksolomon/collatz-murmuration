@@ -297,3 +297,9 @@ peak bytes 44285952
 ```
 
 Control passed. The prediction holds. The strict allowance fails at times 4 and 10 only. The relaxed slack is always positive. Importantly at both exceptions **all high single-bit biases are nonnegative**. This suggests a second moment estimate just for the logarithmically many exceptional shifts. The proof belongs in the live file.
+
+## Run 5 · small simultaneous certificate, 22:21 Pacific
+
+Purpose: remove the exceptional-time analysis from the function-field proof at 22:21, and give a small reproducible certificate. $m=16$, low seed 135f, $y=1+x$, all 65536 high lifts symmetrized by adding the low seed. Control seed 1 must violate the critical test. For each time u from 0 to 15 compute the symmetrized vector of high signs as in run 4. For equal-weight multisets of lifts seek a strict positive minimum slack on BOTH families $16-2l_u+\sum b_{u,n}$ and $16-l_{u+1}-\sum\max(|b_{u,n}|,|b_{u+1,n}|)$ over all 16 times (wrap by symmetrization). These are rational values scaled by the number of representatives. Use an exact integer greedy or local replacement search, deterministic pseudorandom tie-breaking allowed. Up to 3000 construction steps with Walsh scoring, bounded local improvements, no enumeration claim. Recheck any witness by direct paired-row integer weights over all 32 times. Retain smallest successful multiset seen, plus the strongest slack reached. If none, report the best minimum and keep the earlier argument.
+
+Prediction: a strict law exists with at most 128 representatives. Threshold strictly positive throughout. No discards after the test. No claim of a finite orbit witness. Run 5 is a new sufficient condition search. Same Python/NumPy process, peak guard 1 GiB, static arrays under 256 MiB, hard 8 GB, timeout 300 seconds. Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts5.py`. Source follows before execution.
