@@ -1,0 +1,7 @@
+law: feasible at iteration 43, worst numerator 318406670424, denominator 10000363720, support 816
+law: multiplicities 0 0 2 4 1 10 0 2 1 5 3 3 0 4 3 5
+law: worst mean weight at a critical time 15.919754 (of 16)
+K=2^10 q=32768 distinct pairs 42 | 16K=16384 | max 16288 (-96) at t=13312 (u=13, v=0) | critical max 16288 (-96; table 16288) | v=K-2^a max 13654 (-2730) | other max 10943 (-5441) | checks pass | 0.0 s
+K=2^12 q=131072 distinct pairs 62 | 16K=65536 | max 65192 (-344) at t=53248 (u=13, v=0) | critical max 65192 (-344; table 65192) | v=K-2^a max 53766 (-11770) | other max 43594 (-21942) | checks pass | 0.0 s
+K=2^14 q=524288 distinct pairs 92 | 16K=262144 | max 260824 (-1320) at t=212992 (u=13, v=0) | critical max 260824 (-1320; table 260824) | v=K-2^a max 214431 (-47713) | other max 174101 (-88043) | checks pass | 0.6 s
+K=2^16 q=2097152 distinct pairs 128 | 16K=1048576 | max 1043318 (-5258) at t=851968 (u=13, v=0) | critical max 1043318 (-5258; table 1043318) | v=K-2^a max 856100 (-192476) | other max 693538 (-355038) | checks pass | 9.4 s

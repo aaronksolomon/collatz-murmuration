@@ -71,4 +71,17 @@ The first five columns are exact; the last three are upper bounds from the lifti
 
 **2a holds:** H1 has no failure in any class; at $q=32$ it is tight (some seed has top-row maximum exactly 16). **2b holds:** H2 fails (smallest failing seed `7f` at $q=8,16,32$) and H3 has no failure. By the rule H2 is dropped; H1 and H3 are the statements to prove. The overall maximum lies on a top row for 120 of 128, 26,944 of 32,768 and 77 per cent of the seeds at $q=8,16,32$.
 
+**Run 3** (10.1 s, after commit `6f6ad468`; output [run3.out](run3.out); program unchanged; all three internal checks pass on every line).
+
+Law: feasible at iteration 43, worst numerator 318406670424, denominator 10000363720, support 816, multiplicities 0 0 2 4 1 10 0 2 1 5 3 3 0 4 3 5. **3a holds:** GALENA1's integers are reproduced from an independent table.
+
+| $K$ | $q=32K$ | $16K$ | Maximum over all rows | Where | Largest at $v=K-2^a$ | Largest elsewhere, $v\ne0$ |
+|---|---|---|---|---|---|---|
+| $2^{10}$ | 32,768 | 16,384 | 16,288 | $u=13$, $v=0$ | 13,654 | 10,943 |
+| $2^{12}$ | 131,072 | 65,536 | 65,192 | $u=13$, $v=0$ | 53,766 | 43,594 |
+| $2^{14}$ | 524,288 | 262,144 | 260,824 | $u=13$, $v=0$ | 214,431 | 174,101 |
+| $2^{16}$ | 2,097,152 | 1,048,576 | 1,043,318 | $u=13$, $v=0$ | 856,100 | 693,538 |
+
+**3b holds at $2^{16}$ and fails at $2^{10}$ in the direction against me:** every $K$ tried gives a maximum below $16K$, already $K=2^{10}$. **3c is void** (no failure to locate) and its picture was wrong: the worst row is always a critical row, and the rows between them are far lower (at most $0.42q$ at $v=K-2^a$, at most $0.34q$ elsewhere). By the rule, $M(2^{15})\le16288<2^{14}$ and likewise at $2^{17},2^{19},2^{21}$, each by an explicit seed. My 22:15 guess $M(q)\ge q/2$ and candidate H1 are false.
+
 (appended after each run)
