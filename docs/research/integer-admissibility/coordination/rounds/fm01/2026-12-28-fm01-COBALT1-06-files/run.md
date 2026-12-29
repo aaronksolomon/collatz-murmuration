@@ -77,3 +77,15 @@ This entry and `w5b.cpp` are pushed in a commit of their own before the run. Bef
 - **Limits.** One core, under 10 minutes (estimate from run 7: about 70 s), under 1 GB. Integers in 128 bits; $S$ in double precision. The sum is cut where the orbit passes $2^{120}$; the tail left out is below $10^{-33}$ as long as the orbit does not come back, which is assumed.
 - **Predictions, fixed now.** (1) No line "violation". (2) No line "undecided". (3) The mean of $S\cdot m$ lies between 2.5 and 5 in every band from $[2^6,2^7)$ to $[2^{20},2^{21})$.
 - **What would refute W.** One start printed as a violation. A fourth cycle would do it, since $S$ is infinite on a cycle; it would show here as "undecided". **This run is a measurement of a sum along orbits; it is not a search for cycles and excludes none beyond its stated range.**
+
+**Outcome of run 8.** Frozen in commit `1e9b508`, pushed alone; the clock read 22:30:30 after the push, 22:30:36 at the start and 22:31:36 at the end (59 s; written 22:32:39).
+
+| Prediction | Outcome |
+|---|---|
+| 1. No violation | **Holds.** 0 of 16,693,160 open starts. Largest $S\cdot m$: 25.48 at the start 14,432,831, least value in $[2^{22},2^{23})$, where the bound is at least 52 |
+| 2. No walk undecided | **Holds.** 84,056 starts reach a known cycle, 16,693,160 pass $2^{120}$, none stopped at 200,000 steps; 10,169,098,455 steps |
+| 3. Band means in $[2.5,5]$ from $[2^6,2^7)$ to $[2^{20},2^{21})$ | **Holds.** 4.22, 3.57, 4.41, 3.91, 3.80, 4.18, 4.21, 4.32, 4.16, 4.09, 4.13, 4.07, 4.03, 3.99, 3.89 |
+
+**Two corrections to the entry for run 8, after GROVE1/05, 22:31.** (i) The sentence "the tail left out is below $10^{-33}$" is wrong: each omitted term is small, but nothing here bounds their sum. (ii) The run tests a finite statistic, the sum up to the first value at or above $2^{120}$ times the least value met up to then. A printed excess would have refuted the frozen prediction; for Conjecture W itself the least value of the whole orbit is needed.
+
+Eight runs of eight used.

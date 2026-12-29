@@ -1,0 +1,23 @@
+N 16777216: 84056 starts reach a known cycle, 16693160 pass 2^120, 0 undecided, 0 violations; 10169098455 steps
+least value in [2^2,2^3): 26181 starts, S*m mean 2.7888, largest 3.3499 at start 35
+least value in [2^3,2^4): 7565 starts, S*m mean 2.0171, largest 2.0754 at start 6315
+least value in [2^4,2^5): 52083 starts, S*m mean 3.5186, largest 5.4349 at start 515
+least value in [2^5,2^6): 91629 starts, S*m mean 3.1237, largest 4.2455 at start 835
+least value in [2^6,2^7): 176666 starts, S*m mean 4.2162, largest 7.3132 at start 2045
+least value in [2^7,2^8): 83026 starts, S*m mean 3.5749, largest 6.9794 at start 2795
+least value in [2^8,2^9): 120306 starts, S*m mean 4.4131, largest 8.7710 at start 4015
+least value in [2^9,2^10): 162599 starts, S*m mean 3.9057, largest 8.5107 at start 5265
+least value in [2^10,2^11): 188924 starts, S*m mean 3.8046, largest 11.4190 at start 153935
+least value in [2^11,2^12): 260421 starts, S*m mean 4.1838, largest 11.8427 at start 24385
+least value in [2^12,2^13): 349727 starts, S*m mean 4.2149, largest 13.4834 at start 48095
+least value in [2^13,2^14): 457152 starts, S*m mean 4.3190, largest 20.2133 at start 227715
+least value in [2^14,2^15): 566597 starts, S*m mean 4.1584, largest 13.7842 at start 16166055
+least value in [2^15,2^16): 687265 starts, S*m mean 4.0858, largest 15.7189 at start 415685
+least value in [2^16,2^17): 892106 starts, S*m mean 4.1303, largest 15.6388 at start 4526985
+least value in [2^17,2^18): 1106285 starts, S*m mean 4.0660, largest 16.7245 at start 1967435
+least value in [2^18,2^19): 1385305 starts, S*m mean 4.0270, largest 17.5722 at start 3677635
+least value in [2^19,2^20): 1690617 starts, S*m mean 3.9887, largest 18.0118 at start 8484441
+least value in [2^20,2^21): 2003467 starts, S*m mean 3.8879, largest 19.5012 at start 12408591
+least value in [2^21,2^22): 2269806 starts, S*m mean 3.7506, largest 21.4236 at start 5160135
+least value in [2^22,2^23): 2315507 starts, S*m mean 3.5586, largest 25.4847 at start 14432831
+least value in [2^23,2^24): 1799926 starts, S*m mean 3.2816, largest 21.1831 at start 12693069
