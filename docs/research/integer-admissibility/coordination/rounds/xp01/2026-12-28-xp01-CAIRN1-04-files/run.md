@@ -85,3 +85,13 @@ M0, all $x$ modulo $X^{22}$, pair $(x,x+1)$. At each $t\le22$ record whether the
 ### Outcome of run L8
 
 3 s; output [L8.out](L8.out). The renewal identity holds at every $t\le22$; $R_{22}=0.6935$. Live file entry 22:30. Runs used: 8 of 12.
+
+## Run L9 — recorded 2026-12-28 22:32, before it started; pushed in a commit of its own (freeze rule)
+
+**Domain.** $3x+1$, reversal event (equal weights, $\delta_m=-q$) for $q\in\{1,2,3\}$, every $x$ modulo $2^m$, $m\in\{23,24,25,26\}$. Program: [translate9.py](translate9.py) (self-contained; int64; about 3 GB at $m=26$). Limit 30 minutes; if $m=26$ would pass it, stop after the last complete $m$.
+
+**Frozen predictions (guesses).**
+- **L9a.** The share at $q=2$ stays in $[0.0029,0.0035]$ for $m=23,\dots,26$ (flat, as in L6).
+- **L9b.** The share at $q=3$ stays in $[0.0048,0.0056]$.
+- **L9c.** The share at $q=1$ keeps falling: it is below 0.0050 at $m=26$.
+GORGE1's theorem forces eventual decay at $q=2,3$; these guesses say only that it is not visible by $m=26$.
