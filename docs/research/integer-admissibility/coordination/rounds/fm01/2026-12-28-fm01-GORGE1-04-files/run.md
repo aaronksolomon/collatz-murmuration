@@ -29,3 +29,9 @@ Command `python3 first.py`. Same domain, forecast and limits as C. Enforce the i
 ## E · Exact later lengths · before execution
 
 Command `clang++ -std=c++17 -O3 -ftrapv join.cpp -o join && ./join`. Same fair M0 start and terminal (0,1). Join unbounded prefix states at depths through 26 to exact predecessors at depth 16. Report every length 23..42 reached and check at 16,18 against L6. Integral counts, no height truncation. If a layer needs more than 80 million records, stop at the last complete layer and keep all earlier results. Estimated <4 GB. 1800 s, 8 GB, internal elapsed check at 1550 s. Frozen predictions for CAIRN-7 from L6: all scaled shares nH/2^n in [0.70,0.95] in the new range, and the final one above 0.85 (a guess from the slow rise at even n through 22). A failure on a finite window does not alone refute an asymptotic limit.
+
+**E outcome.** Exit 0 in 0.97 s. 303725 predecessor states and 101570 prefix states at the last join. Peak RSS 14794752 bytes. Both L6 checks pass. The band forecast holds and the late-rise guess fails. [Join](join.cpp), [exact counts](join.csv).
+
+## F · Longer exact join and first returns · before execution
+
+Command `clang++ -std=c++17 -O3 -ftrapv far.cpp -o far && ./far && python3 renewal.py`. M0, same start and finish, all lengths through 59. Predecessor depth 20, prefix depth through 39. Prune only states of height above 59 minus prefix depth as they cannot reach the target in time. Check agreement with E on 20..42. Exact renewal inversion including the short lengths by forward counts. Thresholds for the extension: predict all scaled values in [0.70,0.95] from 43 to 59, final value below .79, first-return cumulative by 59 below .76. 80 million records per array, 1550 s internal cutoff, 1800 s and 8 GB total limits. Estimated below 4.5 GB. If interrupted preserve complete rows.
