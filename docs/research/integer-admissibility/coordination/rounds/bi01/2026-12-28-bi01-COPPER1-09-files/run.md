@@ -59,6 +59,20 @@ Recorded before execution. For a seed $G$ and its rows $P_t=(1+x)^tG\bmod x^q$, 
 
 **Rule.** Parts 1 and 2 are exhaustive in their families and their "none" is a statement. A "not reached" in part 3 is not a statement of absence. The least $K$ with a full maximum below $16K$ is reported with its words, as a seed anyone can check. No seed or schedule is changed after seeing a result.
 
+## Run 5 · rerun of run 4 with the mathematics library linked
+
+The frozen command for run 4 failed at the link step (`undefined reference to exp`): no case was computed. Charged as run 4. Run 5 is the same source [run4.c](run4.c), unchanged, compiled with `-lm` added, same command, predictions, rule and cap.
+
+## Run 6 · replication of GALENA1/06 22:23 and 22:25 (recorded before execution)
+
+**Question.** GALENA1 asks me to check (i) the two integer lists of its eight-mask certificate and (ii) its seed of length 2048 with maximum 1023 first at time 1856. Scope: control, $y=1+x$, exact integers.
+
+**Program.** [run6.py](run6.py), Python 3.13, `python3 run6.py`, under a minute, written from GALENA1's prose only (masks, low seed `135f`, the recipe with start word 1114 and shifts 13, 17, 5). It recomputes $l_u$, the summed signs, both lists (printed doubled, as integers), $b_{u,0}=0$, then builds the seed, checks the period and the unit, and computes all 2048 row weights, the critical rows, the largest $W(t)+W(t+q/2)$ and the largest weight on a row whose top coefficient is 1.
+
+**Predictions.** 6a. Both lists agree with GALENA1's. 6b. Maximum 1023, first at $t=1856$, period closed. 6c. H3 and H1 fail on this seed (largest pair sum below 2048, largest top-row weight below 1024).
+
+**Rule.** Agreement on 6a and 6b means I have replicated the arithmetic of the certificate and the finite counterexample, and can sign those two as replicated. Any disagreement is reported with my numbers and the item is not signed.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
