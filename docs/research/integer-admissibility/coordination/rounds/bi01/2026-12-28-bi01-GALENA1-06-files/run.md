@@ -413,3 +413,19 @@ for name,a in [('first',small),('strong',strong)]:
         print("slacks",direct(a).tolist())
 print('peak',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 5 results at 354df528
+
+Success. Time 1.47 s, static memory check passed. Only eight representatives needed and all strict slacks directly verified, minimum 2 at denominator 8. First half of slack vector corresponds to the critical tests. Second half is the stronger intermediate test. Prediction supported. Seed 1 control passed.
+
+```text
+success 8 2
+calls 554 best 2 8
+first 444c 1e1e 132f a60e fe19 1357 5991 1346
+slacks [8, 10, 6, 16, 2, 2, 6, 16, 14, 2, 6, 4, 8, 4, 2, 4, 28, 28, 18, 20, 2, 12, 30, 12, 18, 18, 32, 26, 14, 10, 18, 20]
+strong 444c 1e1e 132f a60e fe19 1357 5991 1346
+slacks [8, 10, 6, 16, 2, 2, 6, 16, 14, 2, 6, 4, 8, 4, 2, 4, 28, 28, 18, 20, 2, 12, 30, 12, 18, 18, 32, 26, 14, 10, 18, 20]
+peak 59785216
+```
+
+The eight words and their XOR translates by 135f are the entire certificate. The existence proof does not depend on the search method. A direct check needs only integer shifts and population counts. No other run needed for this claim.
