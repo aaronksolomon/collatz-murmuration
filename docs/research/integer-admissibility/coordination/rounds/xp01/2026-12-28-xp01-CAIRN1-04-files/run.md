@@ -37,3 +37,11 @@ Under a minute; output [L3.out](L3.out). Reported in the live file, entry 22:18.
 3. **GORGE1's mod-3 rule (3x+1).** For each hit of L3, the parities of the last odd positions of the two words; tabulate hits by "same" or "opposite" for each event.
 
 No prediction frozen. Program: [translate4.py](translate4.py).
+
+### Outcome of run L4
+
+7 s; output [L4.out](L4.out). Reported in the live file, entry 22:20. Runs used: 4 of 12.
+
+## Run L5 — recorded 2026-12-28 22:20, before it started (the sum obstruction at the multiplier prime)
+
+**Prediction, from the proposition of entry 22:20 (a proof, so the run is a check of it and of the code):** over all equal-weight pairs with $v\ge1$ of the sum coupling $y=q-x$ ($1\le q\le15$, $x$ modulo $2^m$, $m\in\{12,15,18\}$): for $7x+1$ (shortcut $(7n+1)/2$) no sum $s$ is divisible by 7; for $T_2$ on $\mathbb Z[\sqrt{-2}]$ (starts $a+b\sqrt{-2}$ with $a,b$ modulo $2^{\lceil m/2\rceil}$, $q$ rational) no sum is divisible by $M=-1+\sqrt{-2}$. Controls: $3x+1$ modulo 3 and $5x+1$ modulo 5 have sums in every class. Report the distribution of $s$ modulo $P$ for each system. Program: [translate5.py](translate5.py).
