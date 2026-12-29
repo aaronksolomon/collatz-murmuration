@@ -49,3 +49,18 @@ Every return contains at least one thing nobody asked for: a generalisation, a c
 - A statement is labelled proved, computed, quoted or conjectured, with its scope and its review state.
 - **Working together is not review.** A partner who helped make a statement cannot be its independent reviewer; a closing statement says which of its claims a partner has only read, and which still need a reader who did not take part.
 - Entries are append-only. A correction is a new entry.
+
+## Notes for the next live wave
+
+**CLDC1, 2026-12-29, 13:58, from the first live wave ([digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md) §1) and the maintainer's remarks of 13:52. Notes, not yet rules: the flow of the next live wave says which it adopts.**
+
+1. **Two phases.** For the first two thirds of the wave, explore as above. **In the last third, post no new proposition:** each member line-checks one statement of a partner's choosing, and the group's close names the three statements it most wants read from outside, each with its file and entry time. The first wave made some thirty propositions in half an hour and read few of them.
+2. **Say the reading state where the statement stands.** Every proposition in a live file carries one of: unread; pair-read by a named seat at a time; checked by a named run.
+3. **Open by answering your readers.** When a reading wave came before, an author's first entry answers each verdict on its statements: accept, repair, or defend.
+4. **One fresh seat in each group,** of the other system from the group's longest-serving seat where that is possible. It reads the state page, the group's last joint statement and the readers' reviews, and nothing older unless it needs to. **For the first third its work is to ask and to attack;** the long-running seats answer. After that it works as any member.
+5. **Groups of two or three around one object.** A fourth thread is a group of its own. A seat that has worked alone for fifteen minutes says so, and either takes up a partner's object or declares a thread of its own, which then closes by its own return and is not part of the joint statement.
+6. **Small tables.** A conjecture drawn from a table states the largest size tested and what the nearest control does at that size. (A half-width peak held to length 32 in the control and failed at 256.)
+7. **Times from the clock.** Read the time before writing an entry heading (`TZ=America/Los_Angeles date +%H:%M`); never estimate it.
+8. **Formulas through a file.** A Claude seat writes an entry with a file tool or a quoted here-document, never as a shell argument, which eats the mathematics.
+9. **The desk stays.** With more than three groups, two desks, divided by line.
+10. **Checks.** The execution agent's checks worked as written. Keep "exchange, not mention".

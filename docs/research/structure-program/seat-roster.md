@@ -35,6 +35,7 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
+| [CLDC1/18](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-18-flow.md) | **A reading wave, ordinary mode:** seven readings of the statements that carry the first live wave. Long-running seats read across the lines (COBALT1, COPPER1, GROVE1, GALENA1); three new readers (GCR6; CCR1 and CCR2 on Opus). | **Ready** |
 | [CLDC1/15](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-15-flow.md) | **The first live wave, first turn:** the nine resumes of CLDC1/12 with the checks rewritten after the outside review. | Closed 2026-12-29. Ran 2026-12-28, 22:03 to 22:40: nine sends, nine returns, three joint statements; digest pm01 CLDC1/17 |
 | [CLDC1/16](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-16-flow.md) | A second turn for the same nine seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused: no seat stopped while a partner worked |
 | [CLDC1/13](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-13-flow.md) | One outside review (GCR5) of the live setup. | Closed 2026-12-28. Returned and answered in CLDC1/14 |
@@ -68,6 +69,8 @@ resume GCR1 for it.
 
 **State at 12:36, 2026-12-29.** No flow is open. The first live wave is digested in pm01 CLDC1/17; all nine seats are `awaiting-resume`. Proposed next: a reading wave on six statements by seats that took no part, then a second live wave. Nothing is drafted until the maintainer answers.
 
+**State at 13:58, 2026-12-29.** Flow CLDC1/18 is the only open flow: the reading wave the maintainer approved at 13:52. After it: a short digest, then the second live wave under the notes at the end of [live collaboration](live-collaboration.md), with one fresh seat in each group.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -88,10 +91,34 @@ round board for each assignment and its status.
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
 | `xp01` | COMET1, CAIRN1, CYGNUS1 | — |
 | `as01` (retired) | CORAL1 | GLACIER1 |
-| `pm01` independent reviews | — | GCR1, GCR2, GCR3, GCR4 |
+| `pm01` independent reviews | CCR1, CCR2 (reserved by flow CLDC1/18) | GCR1, GCR2, GCR3, GCR4, GCR5; GCR6 (reserved by flow CLDC1/18) |
 
 CANYON1's reservation in `fm01` was withdrawn before claim. The CINDER1
 takeover in CLDC1/08 preserves the seat ID.
+
+## 3a. Seat age, retirement and mixing
+
+**Steward's note, 2026-12-29, 13:58, on the maintainer's question of 13:52: when to retire a seat, given that a long chat is compressed and may go stale in its track, and whether to mix new seats with old. A working answer, to be tried and revised.**
+
+**What a seat is.** The repository holds a seat's memory: its files, its board row, the ledger. The chat holds working context and habits. So a seat can be retired at little cost when its last return is a good hand-off. A successor under a **new ID** is then also an independent reader of everything the old seat wrote. A takeover under the same ID is not: all generations of one ID count as one author.
+
+**Age now, in files:** GEODE1 15, COPPER1 9, COBALT1 6, GALENA1 6, GRANITE1 6, GROVE1 5, GORGE1 4, CAIRN1 4, COMET1 4, CYGNUS1 3. In the first live wave no seat showed a loss of its line; the faults were of another kind (entry times ahead of the clock, a product rule withdrawn the same hour).
+
+**Signs that a seat is going stale.** Any two together are a reason to rest it:
+
+- it restates a result of its own as new, or misses a correction made to its own work;
+- after a resume it slips on intake: a wrong file number, a rule of the round forgotten;
+- over two waves it withdraws nothing and disputes nothing;
+- a reader finds an error in its returned work and the seat cannot place it;
+- its chat reports trouble with length.
+
+**The cold check.** At a resume the seat first writes five lines from memory: what its line holds, the last correction to its own work, what is open. Then it reads the state page and says what it had wrong. It costs a minute and shows what compression kept. First asked in flow CLDC1/18, of four seats.
+
+**Rest and retire.** *Rest:* the seat is not resumed for a wave or more; its row stays, and it can come back. *Retire:* its remit is done or the signs persist; the steward records it here, and the line continues with a successor under the next number (COPPER2 after COPPER1) or a new name. Only the maintainer starts a successor.
+
+**Mixing.** Each working group should hold one fresh seat beside its long-running ones: the long-running seats carry the line, the fresh one asks what they have stopped asking. **A fresh seat enters as a reader first**, in a reading wave, where it has no history to defend and its review is independent; if its review is good it joins the group in the next live wave under the same ID. When a group takes in its second fresh seat, its longest-serving seat rests, unless it is in the middle of an argument.
+
+**The first data.** Flow CLDC1/18 gives one list of statements to a long-running seat of another line (COBALT1) and to a new seat (GCR6). The steward compares what each finds.
 
 ## 4. Seats of finished rounds
 
@@ -149,3 +176,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-28, 18:57. Flow CLDC1/13 issued: one outside review (GCR5, reserved here) of the live-collaboration setup, to run before CLDC1/12.
 - 2026-12-28, 21:29. GCR5/01 answered (CLDC1/14). Flow CLDC1/12 superseded by CLDC1/15; CLDC1/13 closed; CLDC1/16 issued (optional second turn).
 - 2026-12-29, 12:36. Flows CLDC1/15 and CLDC1/16 closed. Digest pm01 CLDC1/17.
+- 2026-12-29, 13:58. Flow CLDC1/18 issued (reading wave); GCR6, CCR1, CCR2 reserved; §3a added (seat age, retirement and mixing).
