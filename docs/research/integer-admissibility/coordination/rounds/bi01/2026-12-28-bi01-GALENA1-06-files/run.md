@@ -89,3 +89,73 @@ if len(sys.argv)==1:
         time.sleep(0.1)
     sys.exit(p.returncode)
 ```
+
+### Run 2 outcome
+
+At bd63e4f1 the monitor was unable to launch /bin/ps (PermissionError). Parent exited. No reliable worker output captured, no mathematical conclusion. All operations were bounded by the static domain. Charged as slot 2.
+
+## Run 3 · check peak memory within the process
+
+Same hypotheses, exact data, seed 1 control, limits (300 s and 8 GB), predictions, stops and thresholds, no discards as run 1. Monitor the process's own peak via getrusage at initialization, each iteration and exit with a 1 GiB threshold, in addition to the direct static bound already given. No external monitor. Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts3.py`.
+
+```python
+import resource
+def guard():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < (1<<30)
+guard()
+import numpy as np
+N = 1<<16
+mask = N-1
+def orbit(g):
+    for t in range(16):
+        yield g
+        g = (g ^ (g<<1)) & mask
+pc = np.array([bin(i).count("1") for i in range(N)], dtype=np.int64)
+seeds = [1]
+for g in range(1,N,2):
+    a = list(orbit(g))
+    if g == min(a) and max(pc[a]) <= 10:
+        seeds.append(g)
+print("original representatives",len(seeds)-1)
+def test(g):
+    x = np.arange(N,dtype=np.int64) * N + g
+    A = []
+    for t in range(16):
+        l = int(x[0]) & mask
+        assert np.all((x&mask)==l)
+        u = x>>16
+        s = 2*pc[l]+pc[u]+pc[u^l]
+        assert np.all(s==3*pc[l]+2*pc[u&(mask^l)])
+        y = int(x[0])
+        for i in range(16):
+            y = (y^(y<<1)) & (N*N-1)
+        assert s[0]==bin(int(x[0])).count("1")+bin(y).count("1")
+        A.append(s)
+        x = (x^(x<<1)) & (N*N-1)
+    A = np.array(A)
+    v = np.full(N,1<<30,dtype=np.int64)
+    acc = np.zeros(N,dtype=np.int64)
+    mult = np.zeros(16,dtype=np.int64)
+    for j in range(128):
+        guard()
+        counts = A @ v
+        t = int(counts.argmax())
+        if counts[t]<32*v.sum():
+            print(hex(g),"feasible",j,"worst numerator",counts[t],"denominator",v.sum(),"support",np.count_nonzero(v),"counts",mult.tolist())
+            return True
+        mult[t]+=1
+        acc+=A[t]
+        if acc.min()>=32*(j+1):
+            print(hex(g),"separated",acc.min(),32*(j+1),mult.tolist())
+            return False
+        v >>= np.minimum(25,(A[t]-A[t].min())//2)
+        if v.max()==0: break
+        v = (v<<30)//v.max()
+    print(hex(g),"inconclusive",mult.tolist())
+    return None
+for seed in seeds:
+    value = test(seed)
+    if seed == 1: assert value is False
+guard()
+print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
