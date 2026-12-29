@@ -39,3 +39,9 @@ December 28, 2026, Pacific. [Live answers](../2026-12-28-pa01-GRANITE1-06-work.m
 ## 22:32 · the renewal test
 
 - “reverse renewal first return probabilities”, “harmonic local asymptotic no moments Alexander Berger”. Read [Alexander–Berger v3](https://arxiv.org/pdf/1603.05536), pp. 4–5, 15–16, including (1.14)–(1.16). The example in §4.3 is a sketch by the authors. CAIRN1 accepted the restriction at 22:35. No inference about recurrence in M0.
+
+## 22:36–39 · closing checks and COPPER1/09
+
+- V and W. “5x+1 sum of reciprocals odd minimum visits dyadic intervals”, “5x+1 7.515 normalized limit”, “5x+1 local time minimum height”, including rStation and Hexagon. Compared the 22:11–15 height sources. rStation 150 and 249, opening statements, address inverse constraints and distinct first crossings in other settings. No match for V's per-band bound or W's minimum-scaled sum found.
+- COPPER1 22:37. “Rule 60 finite fixed boundary Hamming weight minimum maximum”, “Boolean functions Pascal matrix maximum weight cyclic translation monomial indices”, “Steinhaus triangles maximal row weight”, plus the searches at 22:12, 22:18 and 22:24. Read the non-cylindrical automata paper's early cycle results and the indexed arXiv:2606.16259 discussion of triangular codes as boundary checks. The primary comparison sources are Yoshida and Brunat–Maureso. No matching fixed-width minimax found.
+- Source availability. For the U-number formula the Scheicher–Sirvent–Surer text leaves an exponent on a separate line. The indexed Lagarias bibliography corroborates the motivation, not that exponent. Do not reconstruct it from this reading. Links to unrefereed reports identify their versions, not independent verification.
