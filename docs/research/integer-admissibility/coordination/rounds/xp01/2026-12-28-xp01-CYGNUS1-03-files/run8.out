@@ -1,0 +1,49 @@
+generators of P1 with coordinates in [-3,3]: 8
+beta=(-1, -1, 0, 1) N=2 beta^2/tau=(2, -1, -1, -1) |unit|A,B=3.992149,0.250492
+  |beta|A,B=2.376079,0.595188
+  zeta=1: mu=(3, 0, -1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(-3, 0, 1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, 3, 2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, -3, -2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(-1, -1, 1, 0) N=2 beta^2/tau=(-2, -1, 1, -1) |unit|A,B=0.250492,3.992149
+  |beta|A,B=0.595188,2.376079
+  zeta=1: mu=(-3, 0, 1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(3, 0, -1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, -3, 2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, 3, -2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(-1, 1, 0, -1) N=2 beta^2/tau=(2, 1, -1, 1) |unit|A,B=0.250492,3.992149
+  |beta|A,B=0.595188,2.376079
+  zeta=1: mu=(3, 0, -1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(-3, 0, 1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, 3, -2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, -3, 2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(-1, 1, 1, 0) N=2 beta^2/tau=(-2, 1, 1, 1) |unit|A,B=3.992149,0.250492
+  |beta|A,B=2.376079,0.595188
+  zeta=1: mu=(-3, 0, 1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(3, 0, -1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, -3, -2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, 3, 2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(1, -1, -1, 0) N=2 beta^2/tau=(-2, 1, 1, 1) |unit|A,B=3.992149,0.250492
+  |beta|A,B=2.376079,0.595188
+  zeta=1: mu=(-3, 0, 1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(3, 0, -1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, -3, -2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, 3, 2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(1, -1, 0, 1) N=2 beta^2/tau=(2, 1, -1, 1) |unit|A,B=0.250492,3.992149
+  |beta|A,B=0.595188,2.376079
+  zeta=1: mu=(3, 0, -1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(-3, 0, 1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, 3, -2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, -3, 2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(1, 1, -1, 0) N=2 beta^2/tau=(-2, -1, 1, -1) |unit|A,B=0.250492,3.992149
+  |beta|A,B=0.595188,2.376079
+  zeta=1: mu=(-3, 0, 1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(3, 0, -1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, -3, 2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, 3, -2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+beta=(1, 1, 0, -1) N=2 beta^2/tau=(2, -1, -1, -1) |unit|A,B=3.992149,0.250492
+  |beta|A,B=2.376079,0.595188
+  zeta=1: mu=(3, 0, -1, -2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-1: mu=(-3, 0, 1, 2) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=i: mu=(0, 3, 2, -1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
+  zeta=-i: mu=(0, -3, -2, 1) N(mu)=4 mu=1 mod beta:True critical A,B:[True, True]
