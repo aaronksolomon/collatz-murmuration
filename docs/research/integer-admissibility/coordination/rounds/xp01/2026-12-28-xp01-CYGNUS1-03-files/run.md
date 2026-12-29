@@ -32,3 +32,36 @@ Ran 2026-12-28 23:00, 100 s. [run9.out](run9.out). Fates are printed per shell (
 - **Question, not a frozen prediction.** Is the odd fraction of escaping orbits near $\tfrac12$ (a fluctuation of a zero-drift walk) or bounded away from it (a branch law that is not uniform)?
 - **Command.** `python3 -I diag.py > run10.out`
 - **Outcome.** (appended after the run)
+
+### Run 10 outcome
+
+Ran 2026-12-28 (pushed before 22:27), 130 s. [run10.out](run10.out). $\mu_+$: 0 of 80 periodic; $\mu_-$: 28 of 80 periodic (all within 20 steps), 52 not. **The odd fraction of every non-periodic orbit at $10^5$ steps lies in $[0.494,0.503]$:** the branch law is uniform and the drift is zero. Yet $\log|z|$ at $10^5$ steps is 140 to 570 at **both** places. $\mathbb Z[\tau]$'s $T_+$ control: all 80 starts periodic. Entries $-\infty$ in the output are floating cancellation (the value at one place is below $2^{-60}$ of the coordinates), not zeros.
+
+## Run 11 · a ring where a generator of a prime of norm 2 may exceed 1 at every place
+
+- **Domain.** $K'=\mathbb Q(\sqrt2,\sqrt{-7})$, $O_{K'}=\mathbb Z[\sqrt2]\otimes\mathbb Z[\tau]$ (discriminants 8 and $-7$ coprime), basis $1,s,\tau,s\tau$, $s^2=2$. Every $\beta$ with coordinates in $[-4,4]$, norm $\pm2$, dividing $\tau$. For each: $|\beta|$ at the two complex places $A'$ ($s\mapsto\sqrt2$) and $B'$ ($s\mapsto-\sqrt2$), whether $|\beta|>1$ at both, and the checks for $\mu=\zeta\bar\beta^2$, $\zeta=\pm1$. No dynamics.
+- **Command.** `python3 -I ok2.py > run11.out`
+- **Outcome.** (appended after the run)
+
+### Run 11 outcome (part a)
+
+Ran 22:29, 0.7 s. [run11.out](run11.out). In $K'=\mathbb Q(\sqrt2,\sqrt{-7})$ there is **no element of norm $\pm2$** with coordinates in $[-12,12]$ (fast norm checked against the determinant on four elements). So the primes of norm 2 of $K'$ are, as far as this search shows, not principal, and $K'$ carries no system of this form.
+
+## Run 11b · a scan of quartic fields $\mathbb Q(\sqrt D,\sqrt{-7})$ (recorded before it runs)
+
+- **Domain.** $D\in\{-1,\pm2,3,\pm5,\pm6,\pm10,\pm11,\pm13,\pm15,\pm17,\pm19,\pm21\text{ excluded (}7\mid21),\pm22,\pm23\}$ with $D\equiv2,3\pmod4$ or $D=-1$ only (so $\mathbb Z[\sqrt D]\otimes\mathbb Z[\tau]$ is the maximal order; $7\nmid D$). Every element with coordinates in $[-6,6]$ of norm $\pm2$ dividing $\tau$. For each field: the number found, and the generator minimising $\lvert\log(|\beta|_A/|\beta|_B)\rvert$, with $|\beta|$ at both places and whether both exceed 1.
+- **Command.** `python3 -I scan.py > run11b.out`
+- **Outcome.** (appended after the run)
+
+### Run 11b outcome
+
+Ran 22:31, 0.4 s. [run11b.out](run11b.out). Of 27 fields, only $D=-1$ (16 generators) and $D=-2$ (4 generators) have an element of norm $\pm2$ dividing $\tau$ in range. In both the most balanced generator is opposed: $(2.376,0.595)$ and $(2.782,0.508)$. **No balanced generator in any biquadratic field of the scan.**
+
+## Run 12 · the complex tower $\alpha^2=\tau$: a balanced critical system (prediction frozen in its own commit before this run)
+
+- **System.** $R=\mathbb Z[\alpha]$, $\alpha^4=\alpha^2-2$ (so $\alpha^2=\tau$), basis $1,\alpha,\alpha^2,\alpha^3$. $R/\alpha R=\mathbb F_2$ ($z$ is even iff its constant coordinate is even). $T(z)=z/\alpha$ if even, $(\mu z+1)/\alpha$ if odd, with $\mu_\pm=\pm(1-\alpha^2)=\pm\bar\tau$, $\mu\equiv1\pmod\alpha$. Places: A ($\alpha\mapsto\sqrt\tau$) and B ($\alpha\mapsto-\sqrt\tau$); $|\alpha|=2^{1/4}$ and $|\mu|=\sqrt2$ at both. So under the uniform law the drift is 0 at both places and $|\beta|>1$ at both: CYG-4's first kind. Control in the same code: $\mu=\pm\bar\tau^{\,2}$... not used; the control is run 9's opposed system.
+- **Starts.** Every nonzero $z$ with coordinates in $[-R,R]$, $R=1,2,3$ (shells as in run 9). At most $10^5$ steps; escape above $10^{60}$; else undecided. Record fates per shell, distinct cycles with lengths, odd counts and least norm, cycles reached by $R$, and the odd fraction of non-periodic orbits at the last step.
+- **Stop rule.** 25 minutes; report what is done.
+- **Command.** `python3 -I tower.py > run12.out`
+- **Prediction (frozen before the run).** Q1: for each of $\mu_\pm$, at least 95% of the starts with $R\le2$ are periodic within $10^5$ steps. Q2: at least 3 distinct cycles are reached for each. Q3: every cycle of length more than 3 has exactly half of its steps odd. Q4: escapes, if any, have odd fraction within 0.02 of $\tfrac12$. A failure of Q1 refutes CYG-4's first half on this ring. Discard rule: none.
+- **Outcome.** (appended after the run)
