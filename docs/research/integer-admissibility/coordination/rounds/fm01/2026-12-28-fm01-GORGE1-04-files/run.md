@@ -17,3 +17,9 @@ Run `./couple 28 28 hold && python3 report.py hold` on both signs and the same 2
 ## C · Fair M0 first return · before execution
 
 Command `python3 first.py`. Polynomial variable X, B=X and M=1+X+X², start state (0,1). Integer propagation of two branches with swaps as in the live file. For each D=3..8 run 512 letters, stopping a branch on first positive return or when max(h,deg P−h)>D. Output first-hit and first-exit counts, surviving counts, cumulative lower bounds and exit mass at fixed checkpoints, and renewal lower counts for all visits. Check against direct cylinder counts at small lengths. Expect the mass returning before exit by 512 to exceed 0.65 at D=8. No claim on the infinite sum from a cutoff. Checkpoint each D, stop cleanly at 1550 seconds. 1800 s wall, 8 GB, expected under 1 GB.
+
+**C outcome.** Exit 1 in the graph check before propagation. I imposed $P(1)=1$ at *all* states. The forced bit has this form only at an equal-weight cut. The two extra bits in the update give $P(1)+h=1$ in the field. Corrected the assertion.
+
+## D · Corrected C · before execution
+
+Command `python3 first.py`. Same domain, forecast and limits as C. Enforce the invariant $P(1)+h=1$ on every retained state.
