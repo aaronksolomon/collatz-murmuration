@@ -1,0 +1,65 @@
+A. shortest possible further cycle of the fourth-root tower, if its least point is above X
+  X = 1e8: first weight u = 9083, length n = 41070, delta = 3.07185e-5, bound 1.3506483e+8
+  X = 1e10: first weight u = 73889, length n = 334099, delta = 1.87513e-6, bound 1.7999563e+10
+B. chance counts: primitive necklaces of a row over the norm of its determinant, rows with p^n > (1+p)^u
+  square root tower: sum over lengths 2..1200 = 3.02869
+    lengths 2..10: 1.73347
+    lengths 11..30: 1.04418
+    lengths 31..100: 0.228093
+    lengths 101..300: 0.022896
+    lengths 301..1200: 4.61165e-5
+    largest rows (n, u, expected): (3,1) 1.0, (28,11) 0.3206, (8,3) 0.2258, (4,1) 0.1429, (13,5) 0.1287, (6,2) 0.1176, (23,9) 0.1112, (18,7) 0.1016, (5,1) 0.05882, (11,4) 0.05871
+  fourth root tower: sum over lengths 2..400 = 1.15819
+    lengths 2..10: 1.0894
+    lengths 11..30: 0.0678716
+    lengths 31..100: 0.000918087
+    lengths 101..300: 7.85257e-8
+    lengths 301..400: 1.15817e-23
+    largest rows (n, u, expected): (5,1) 1.0, (14,3) 0.04069, (6,1) 0.03226, (10,2) 0.02484, (8,1) 0.01266, (7,1) 0.01235, (9,1) 0.006211, (11,2) 0.0046, (23,5) 0.003728, (15,3) 0.003063
+C. square-root tower: backward walks of the units, and the defect
+  (1+pi)^1 = (1, 1): backward walk returns after 3 steps, 1 by the short branch
+  (1+pi)^2 = (3, 2): backward walk returns after 8 steps, 3 by the short branch
+  (1+pi)^3 = (7, 5): no return in 300000 backward steps; short branch 87608 times, frequency 0.29203 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 13.82549401676540057337661
+    k = 1000: s(z_-k) (1+p)^u / p^k = 13.8254731179068618487141
+    k = 10000: s(z_-k) (1+p)^u / p^k = 13.8254731179068618487141
+    k = 100000: s(z_-k) (1+p)^u / p^k = 13.8254731179068618487141
+    k = 300000: s(z_-k) (1+p)^u / p^k = 13.8254731179068618487141
+  (1+pi)^4 = (17, 12): no return in 100000 backward steps; short branch 29167 times, frequency 0.29167 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 33.84845262703400159409739
+    k = 1000: s(z_-k) (1+p)^u / p^k = 33.84841124478246420803825
+    k = 10000: s(z_-k) (1+p)^u / p^k = 33.84841124478246420803825
+    k = 100000: s(z_-k) (1+p)^u / p^k = 33.84841124478246420803825
+  (1+pi)^5 = (41, 29): no return in 100000 backward steps; short branch 29456 times, frequency 0.29456 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 81.62401172820225880855105
+    k = 1000: s(z_-k) (1+p)^u / p^k = 81.62227515164324265709501
+    k = 10000: s(z_-k) (1+p)^u / p^k = 81.62227515164324265709501
+    k = 100000: s(z_-k) (1+p)^u / p^k = 81.62227515164324265709501
+  (1+pi)^6 = (99, 70): no return in 100000 backward steps; short branch 29154 times, frequency 0.29154 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 197.9842772839218483227341
+    k = 1000: s(z_-k) (1+p)^u / p^k = 197.9842772836684241727807
+    k = 10000: s(z_-k) (1+p)^u / p^k = 197.9842772836684241727807
+    k = 100000: s(z_-k) (1+p)^u / p^k = 197.9842772836684241727807
+  (1+pi)^7 = (239, 169): no return in 100000 backward steps; short branch 29478 times, frequency 0.29478 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 477.9439487074704970837047
+    k = 1000: s(z_-k) (1+p)^u / p^k = 477.9435742704374008371016
+    k = 10000: s(z_-k) (1+p)^u / p^k = 477.9435742704374008371016
+    k = 100000: s(z_-k) (1+p)^u / p^k = 477.9435742704374008371016
+  (1+pi)^8 = (577, 408): no return in 100000 backward steps; short branch 29405 times, frequency 0.29405 (Lebesgue value 0.29289)
+    k = 100: s(z_-k) (1+p)^u / p^k = 1153.99291869910666719079
+    k = 1000: s(z_-k) (1+p)^u / p^k = 1153.99291837137439054413
+    k = 10000: s(z_-k) (1+p)^u / p^k = 1153.99291837137439054413
+    k = 100000: s(z_-k) (1+p)^u / p^k = 1153.99291837137439054413
+D. fourth-root tower: backward walk of 4 + 4 pi in the ring strip
+  k = 1000: odd branch 176 times, frequency 0.17600 (Lebesgue value 0.15910); bits of the largest coefficient 140
+  k = 10000: odd branch 1524 times, frequency 0.15240 (Lebesgue value 0.15910); bits of the largest coefficient 1533
+  k = 100000: odd branch 15622 times, frequency 0.15622 (Lebesgue value 0.15910); bits of the largest coefficient 15070
+  first step with a negative coefficient: 1
+E. real quadratic bases of norm +-2 with a unit multiplier B-1 or B+1 and the tiling identity
+  x^2 +4 x +2: B = -3.414214, M = B+1 = -2.414214 (unit), 1/|B| + |M|/|B| = 1; the other root -0.585786
+  x^2 +0 x -2: B = 1.414214, M = B-1 = 0.414214 (unit), 1/|B| + |M|/|B| = 1; the other root -1.414214
+  x^2 +0 x -2: B = -1.414214, M = B+1 = -0.414214 (unit), 1/|B| + |M|/|B| = 1; the other root 1.414214
+  x^2 -4 x +2: B = 3.414214, M = B-1 = 2.414214 (unit), 1/|B| + |M|/|B| = 1; the other root 0.585786
+F. mean logarithmic rates per step: forward with fair parities, backward with the Lebesgue weights 1/p and 1-1/p
+  square root: odd share on a cycle below 1/lambda = 0.39322; forward s 0.094113, w -0.78726; backward (odd share 0.29289) s 0.088425, w 0.60472
+  fourth root: odd share on a cycle below 1/lambda = 0.221159; forward s 0.21848, w -1.0057; backward (odd share 0.1591) s 0.048623, w 0.43818; |v| forward 0.047057, backward 0.10317

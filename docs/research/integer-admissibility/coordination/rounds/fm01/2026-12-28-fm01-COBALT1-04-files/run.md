@@ -67,3 +67,25 @@ This entry and the two programs are pushed in a commit of their own before the r
   3. (C) For each $j\ge3$ the quantity $s(z_{-k})(1+p)^{u_k}/p^k$ is the same to twelve significant figures at $k=10^3$, $10^4$, $10^5$ (and $3\cdot10^5$ for $j=3$), and positive.
   4. (D) The odd branch is taken with frequency between 0.154 and 0.164 (the Lebesgue value is $1-2^{-1/4}=0.15910$); a negative coefficient appears at the first step.
 - **Not predictions:** (A), (B), (E), (F) are computations whose values I do not know.
+
+**Outcome of run 4.** Frozen in commit `5c03702`, pushed alone; the clock read 16:22:17 after the push, 16:22:30 at the start and 16:25:42 at the end.
+
+| Prediction | Outcome |
+|---|---|
+| 1. All 1,587 stop as "not least" or by the envelope | **Holds.** All 1,587 by the envelope; none returns, none leaves the cone; longest walk 270 steps, largest coefficient 76 bits |
+| 2. Short-branch frequency of the backward walk of $(1+\pi)^3$ in $[0.2879,0.2979]$; of $j=4..8$ in $[0.285,0.301]$; $j=1,2$ return after 3 and 8 steps | **Holds.** 0.29203 over $3\cdot10^5$ steps; 0.29167, 0.29456, 0.29154, 0.29478, 0.29405; returns after 3 and 8 steps |
+| 3. The quantity $s(z_{-k})(1+p)^{u_k}/p^k$ agrees to twelve figures from $k=10^3$ on, and is positive | **Holds,** to all 25 figures printed: 13.82547311790686…, 33.84841124478246…, 81.62227515164324…, 197.9842772836684…, 477.9435742704374…, 1153.992918371374… for $j=3,\dots,8$ |
+| 4. Odd-branch frequency of $4+4\pi$ in $[0.154,0.164]$; a negative coefficient at the first step | **Holds.** 0.15622 over $10^5$ steps (0.17600 at $10^3$, 0.15240 at $10^4$); negative at step 1 |
+
+Not predictions: (A) a further cycle with least point above $10^{10}$ needs at least 73,889 odd steps and 334,099 steps (above $10^8$: 9,083 and 41,070). (B) Chance counts: square root 3.029 over lengths 2 to 1200, of which 0.0229 for lengths 101 to 300 and $4.6\cdot10^{-5}$ beyond 300; fourth root 1.158 over lengths 2 to 400, of which $9.2\cdot10^{-4}$ for lengths 31 to 100 and $7.9\cdot10^{-8}$ beyond 100. (E) and (F) as in `run4b.out`.
+
+**Correction to the outcome of run 3 above.** I wrote that each undecided walk "was stopped by the guard on 64-bit coefficients after 121 to 237 backward steps". I had not checked either part: the range was read off a screen of output and 237 is the longest of all walks, not of these. Run 5 checks both.
+
+## Run 5 · why the 1,587 walks stopped · recorded 16:26:13 before the run
+
+- **Domain.** The 1,587 lines "undecided" of `run3.out`: each start is walked backward exactly for the number of steps its line gives.
+- **Command.** `python3 guard.py run3.out > run5.out`
+- **Limits.** One core, under 2 minutes.
+- **Expected** (recorded by the author, not independently dated): all 1,587 have a coefficient above $2^{60}$ at the stop.
+
+**Outcome of run 5** (the clock read 16:26:13 after it; this line written 16:27:05). As expected: all 1,587 walks stopped with a coefficient above $2^{60}$; the steps at the stop range from 116 to 226. So the outcome of run 3 should read "after 116 to 226 backward steps", and none of the 1,587 was an undecided comparison.
