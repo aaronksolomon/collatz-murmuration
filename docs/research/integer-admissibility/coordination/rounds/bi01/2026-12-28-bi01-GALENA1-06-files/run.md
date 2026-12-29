@@ -530,3 +530,11 @@ K=64 q=2048 trial=1114 full=1 max=1023 first=1856
 ```
 
 All checks passed, including agreement at each critical time and return to the starting 2048-bit vector. Prediction supported. This is a specific upper bound, without a minimality claim. A second reader can reproduce it without the search by using trial 1114, K=64. The generator defines every bit of the witness.
+
+## Run 7 · peak segments for K3, 22:27 Pacific
+
+Integers. For each depth $1\le B\le18$, enumerate every unit modulo $3^B$ once in the orbit of 2. Count the middle-half changes $3^B<4(2^i r\bmod3^B)<3^{B+1}$ in the first $4B$ positions for every starting $r$, with cyclic continuation. Record minima, the first minimizing unit in orbit order and number of starts attaining each minimum. Verify the period, total hit count per period from 05 §5.3, first witness by integer division, and for B through 7 verify minimum and multiplicity by looping over units directly. Independent controls: replace denominator by $4^B$, numerator 1 (terminating binary expansion), count transitions in the first $4B+1$ fractional digits, and at dyadic B compare adjacent coefficients in degrees 0 to $4B$ of the reciprocal series of $(1+x)^B$ and $(1+x+x^2)^B$ via the Frobenius recurrence.
+
+Prediction: $16$ times the minimum is at least $4B$ for each B. The dependent and polynomial controls eventually fail this threshold. A single integer failure withdraws that constant and is recorded with witness. If controls have not yet failed at the cutoff, give the analytic reason beyond the sample. Do not discard any B. This tests only the horizontal direction, not C49 or the whole band criterion. No asymptotic extrapolation counted as proof.
+
+Command: `timeout 300 sh -c 'clang -O3 -std=c11 /tmp/galena1_bi01w7_peak.c -o /tmp/galena1_bi01w7_peak && /tmp/galena1_bi01w7_peak'`. macOS arm64, 300 seconds, 8 GB, fixed storage below 1 MiB. Source in a second commit before execution.
