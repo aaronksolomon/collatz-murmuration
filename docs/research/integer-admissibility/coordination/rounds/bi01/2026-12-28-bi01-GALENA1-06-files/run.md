@@ -68,3 +68,24 @@ for seed in seeds:
     value = test(seed)
     if seed == 1: assert value is False
 ```
+
+### Run 1 outcome
+
+Source 9101a615. Failed at initialization before importing NumPy or generating a seed. macOS rejected the requested data limit with ValueError (current limit exceeds maximum limit). Zero cases. Charged as slot 1.
+
+## Run 2 · repeat with a macOS RSS monitor
+
+Same exact mathematical source from import NumPy onward, domain, hypotheses, control, predictions, stop, thresholds and discard rules as run 1, frozen at 5e66423c. Same 300 s, 8 GB outer limit. Replace the rejected data-segment limit by a child RSS monitor at 1 GiB, plus the static bound (matrix 16 by 65536 signed 64-bit entries, with a second copy during assembly and a bounded set of vectors). Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts2.py`. The following prefix replaces the first two source lines. No other change.
+
+```python
+import sys, subprocess, time
+if len(sys.argv)==1:
+    p=subprocess.Popen([sys.executable,__file__,"child"])
+    while p.poll() is None:
+        rss=subprocess.run(["/bin/ps","-o","rss=","-p",str(p.pid)],stdout=subprocess.PIPE,text=True).stdout.strip()
+        if rss and int(rss)>1048576:
+            p.kill()
+            raise SystemExit("memory cap")
+        time.sleep(0.1)
+    sys.exit(p.returncode)
+```
