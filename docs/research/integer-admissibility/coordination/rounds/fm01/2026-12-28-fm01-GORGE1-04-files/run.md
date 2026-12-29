@@ -11,3 +11,5 @@ Command `clang++ -std=c++17 -O3 -ftrapv couple.cpp -o couple && ./couple 10 24 f
 ## B · Forecast and registration before the held-out rows
 
 Run `./couple 28 28 hold && python3 report.py hold` on both signs and the same 22 signed offsets as A. Use A's unchanged executable and summaries. At the two offsets of norm 2 alone I predict for **each** multiplier (1) more than 65% of weight-matched distinct D pairs have coalesced, (2) at both F and G, the D target rate after removing these is still below the S target rate among survivors. For the pooled 22, predict D/S below 1 for the factor of larger norm in each sign. Compare all counts, no discards. 1800 s, 8 GB, estimated below 1.6 GB. Stop after m=28 for this run.
+
+**B outcome.** Exit 0 in 52 s, peak 1395916800 bytes. [Counts](hold.csv), [summary](hold_summary.csv). Both coalesced shares exceed 65%, four conditional D/S ratios below 1, both pooled ratios for G below 1. [Source](couple.cpp), [summary code](report.py).
