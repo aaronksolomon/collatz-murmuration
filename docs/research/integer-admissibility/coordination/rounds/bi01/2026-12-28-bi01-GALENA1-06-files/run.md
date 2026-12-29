@@ -178,3 +178,9 @@ peak bytes 43073536
 ```
 
 This is only the critical-time condition. No inference yet for the other times or the full maximum.
+
+## Run 4 · column bias test, 22:19 Pacific
+
+Exact integer reproduction of run 3 restricted to the successful orbit 0x135f. Use the same training algorithm and verify worst score and mass. Symmetrize by XOR of the low seed. For all 32 times compute the 16 marginal sign numerators of high positions. Report the sum of maxima of absolute consecutive-time biases for each transition, normalized by the total mass. Compare that sum with 16 minus the low weight at the next time. In addition compare with 16 minus half this weight, and with 16 for the critical-time sum of signed weights. Control: symmetrization must give zero bias on high positions where the low bit is 1. Check: the terminal transition wraps modulo 32. No row discarded.
+
+Prediction: the crude conditional-bias bound fails at least once at the strict 16 minus full next weight cutoff. If it passes everywhere it certifies a counterexample in the limit by simultaneous martingale concentration. If the relaxed cutoff passes, the powers of two and other sparse shifts will be addressed separately. Use peak accounting as run 3. Static allocation below 256 MiB, threshold 1 GiB, time cap 300 seconds, 8 GB hard round limit. Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts4.py`. Full source to follow before execution.
