@@ -637,3 +637,49 @@ Prediction supported at these depths. Smallest observed fraction 11/68 at B=17. 
 Final slot. This is a different family from COPPER1's search. No fitting of a law. Use exactly the sixteen words from the proved bias lists at 22:23 once each, so $K=16$, $q=512$. List them first as eight masks then their eight translates by XOR with 135f, then in adjacent pairs, then all index permutations $i\mapsto(ai+b)\bmod16$ of the first ordering with odd $1\le a<16$, $0\le b<16$ (including repetitions). Test 130 orders. Check **all** 512 times per order. Verify each weight word in two ways, by direct time iteration and by independent Lucas expansion of the multiplier over the submasks of t. Check unit, closure, the seed 1 peak of 512, and equality of the 32 critical weights across all orders. No dropping of failures. Record first and best including their explicit words, attained maxima and count of strict successes. Minimize by maximum then order number. Predict at least one maximum below 256, at least one attaining the lower bound from the common critical times. No assertion of least period for a possible counterexample. Stop on any verification failure.
 
 Mac Python 3.9.6, exact arithmetic, static sizes below 1 MiB apart from interpreter, per-process 1 GiB peak check, 8 GB and 300 s cap. Command: `timeout 300 python3 /tmp/galena1_bi01w7_short.py`. No other numerical run follows.
+
+### Run 8 source
+
+```python
+import resource
+g = 0x135f
+A = [0x444c,0x1e1e,0x132f,0xa60e,0xfe19,0x1357,0x5991,0x1346]
+L = A + [r^g for r in A]
+orders = [L, [s for r in A for s in (r,r^g)]]
+orders += [[L[(a*i+b)%16] for i in range(16)] for a in range(1,16,2) for b in range(16)]
+mask=(1<<512)-1
+def orbit(G):
+    assert G&1
+    P=G
+    weights=[]
+    for t in range(512):
+        Q=0
+        s=t
+        while True:
+            Q^=G<<s
+            if s==0: break
+            s=(s-1)&t
+        assert P==(Q&mask)
+        weights.append(bin(P).count("1"))
+        P=(P^(P<<1))&mask
+    assert P==G
+    return weights
+assert max(orbit(1))==512
+result=[]
+for i,o in enumerate(orders):
+    assert sorted(o)==sorted(L)
+    G=sum((((g+(r<<16))>>j)&1)<<(j*16+k) for k,r in enumerate(o) for j in range(32))
+    W=orbit(G)
+    if i==0: critical=W[::16]
+    assert critical==W[::16]
+    M=max(W)
+    result.append((M,i,W.index(M),max(w for t,w in enumerate(W) if t%16),G))
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < (1<<30)
+print("control 512, orders",len(result),"successes",sum(r[0]<256 for r in result),"critical peak matches",sum(r[0]==max(critical) for r in result))
+print("critical",critical)
+for name,r in (("first",result[0]),("best",min(result))):
+    M,i,t,z,G=r
+    print(name,i,M,t,z,"hex",format(G,"0128x"))
+    print("order",*(format(a,"04x") for a in orders[i]))
+print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
