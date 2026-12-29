@@ -73,6 +73,16 @@ The frozen command for run 4 failed at the link step (`undefined reference to ex
 
 **Rule.** Agreement on 6a and 6b means I have replicated the arithmetic of the certificate and the finite counterexample, and can sign those two as replicated. Any disagreement is reported with my numbers and the item is not signed.
 
+## Run 7 · the trinomial control at small length (recorded before execution)
+
+**Question.** Task (2): what does the binomial control say about $1+x+x^2$? Scope: $\mathbb F_2[x]$, multiplier $1+x+x^2$, exact integers.
+
+**Program.** [run7.c](run7.c), `gcc -O3 -march=native -fopenmp`, `./run7`, two threads (shared with run 5 while that runs), cap 30 minutes. (i) $M_3(q)=\min_G\max_t\operatorname{wt}((1+x+x^2)^tG\bmod x^q)$ over all units of length $q=2,4,8,16,32$, exhaustive, with the period check on every seed that is not cut. (ii) 120,000 random tests of $\phi((1+x)G)=(1+x+x^2)\phi(G)$ for $\phi:x\mapsto x+x^2$, $q\le64$.
+
+**Predictions.** 7a. The identity has no failure. 7b. $M_3(q)\ge q/2$ at every $q\le32$ (as for the binomial there). 7c. $M_3(2q)\ge\tfrac32M_3(q)$ at each step (the proof of Proposition M does not transfer; the statement might). Low confidence in 7c.
+
+**Rule.** These are small cases and decide nothing about large $q$. They are reported as the computed case of the open margin. A failure of 7c means Proposition M is special to the binomial and is said so.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
@@ -111,5 +121,9 @@ Law: feasible at iteration 43, worst numerator 318406670424, denominator 1000036
 | $2^{16}$ | 2,097,152 | 1,048,576 | 1,043,318 | $u=13$, $v=0$ | 856,100 | 693,538 |
 
 **3b holds at $2^{16}$ and fails at $2^{10}$ in the direction against me:** every $K$ tried gives a maximum below $16K$, already $K=2^{10}$. **3c is void** (no failure to locate) and its picture was wrong: the worst row is always a critical row, and the rows between them are far lower (at most $0.42q$ at $v=K-2^a$, at most $0.34q$ elsewhere). By the rule, $M(2^{15})\le16288<2^{14}$ and likewise at $2^{17},2^{19},2^{21}$, each by an explicit seed. My 22:15 guess $M(q)\ge q/2$ and candidate H1 are false.
+
+**Run 4.** Link failure (`undefined reference to exp`), no case computed. See run 5.
+
+**Run 6** (under 1 s, after commit `8dda14f7`; output [run6.out](run6.out); program unchanged). $l_u=(9,8,8,8,9,10,8,7,9,8,9,8,9,9,9,9)$. Both lists agree with GALENA1/06 22:23 entry for entry; $b_{u,0}=0$ for all $u$. Seed of 22:25: unit, period closed, maximum 1023 first at $t=1856$, critical rows 952 to 1023, largest row with $v\ne0$ 878, largest $W(t)+W(t+q/2)$ 2036, largest weight on a row with top coefficient 1 is 1017. **6a, 6b, 6c hold.**
 
 (appended after each run)

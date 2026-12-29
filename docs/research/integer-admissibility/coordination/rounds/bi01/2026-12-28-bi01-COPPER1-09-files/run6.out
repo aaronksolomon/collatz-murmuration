@@ -1,0 +1,13 @@
+low weights l_u: [9, 8, 8, 8, 9, 10, 8, 7, 9, 8, 9, 8, 9, 9, 9, 9]
+first list  x2 : [16, 20, 12, 32, 4, 4, 12, 32, 28, 4, 12, 8, 16, 8, 4, 8]
+second list x2 : [56, 56, 36, 40, 4, 24, 60, 24, 36, 36, 64, 52, 28, 20, 36, 40]
+first list agrees : True
+second list agrees: True
+b_{u,0} = 0 for all u: True
+period closed: True | unit: 1
+q = 2048 | maximum 1023 first at t = 1856 | q/2 = 1024
+critical rows (t = 64u): [973, 998, 1001, 964, 1007, 1018, 1006, 963, 954, 1015, 975, 1006, 974, 991, 1015, 984, 959, 980, 987, 954, 991, 1018, 998, 967, 952, 1017, 991, 1012, 970, 1023, 1017, 1002]
+largest row with v != 0: 878
+largest W(t)+W(t+q/2): 2036 | q = 2048
+largest weight on a row with top coefficient 1 (H1): 1017
+lifts used: 19 1e1e b551 70 444c 132f a60e a60e 8 a60e d41 b551 1e1e 1346 d41 5713 70 1357 444c 1346 1e1e 132f 8 ed46 a60e b551 19 19 1346 1346 1e1e 132f 19 444c 1346 ed46 132f 444c 8 4ace b551 1357 444c 1346 5713 4ace 132f d41 5991 19 4ace 5991 19 19 8 5713 1357 5713 5713 a60e b551 1357 a60e b551
