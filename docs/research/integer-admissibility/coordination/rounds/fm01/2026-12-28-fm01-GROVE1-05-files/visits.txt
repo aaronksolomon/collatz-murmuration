@@ -1,0 +1,9 @@
+seed 7 through 200000 first excess (t,j) None maximum (visits,j) (64, 30557) min occupied (slack,j) (23, 2) bands 30781
+seed 7 through 250000 first excess (t,j) None maximum (visits,j) (64, 30557) min occupied (slack,j) (23, 2) bands 38548
+seed 1 through 200000 first excess (t,j) (51, 1) maximum (visits,j) (80000, 1) min occupied (slack,j) (-79980, 1) bands 4
+seed 1 through 250000 first excess (t,j) (51, 1) maximum (visits,j) (100000, 1) min occupied (slack,j) (-99980, 1) bands 4
+seed 13 through 200000 first excess (t,j) (127, 5) maximum (visits,j) (57143, 6) min occupied (slack,j) (-57107, 5) bands 5
+seed 13 through 250000 first excess (t,j) (127, 5) maximum (visits,j) (71429, 6) min occupied (slack,j) (-71393, 5) bands 5
+seed 17 through 200000 first excess (t,j) (85, 5) maximum (visits,j) (85715, 5) min occupied (slack,j) (-85679, 5) bands 3
+seed 17 through 250000 first excess (t,j) (85, 5) maximum (visits,j) (107143, 5) min occupied (slack,j) (-107107, 5) bands 3
+rss bytes 20185088
