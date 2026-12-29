@@ -9,3 +9,62 @@ Purpose: can the critical rows in the 22:16 mixing proposal have simultaneous me
 Prediction: a strict lift mixture exists for at least one representative. The control must fail. Threshold: strict at all times, exact integers. A separating inequality for every representative rules this particular critical scheme out at m=16. No numerical conclusion about other sizes or a failure to find a witness. No discarding of seeds within this test. A positive outcome would still require a noncritical-row proof.
 
 Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts.py`. No persisted data files. If the resource cap fails to initialize do not run.
+
+### Run 1 exact source
+
+```python
+import resource
+resource.setrlimit(resource.RLIMIT_DATA, (1<<30,1<<30))
+import numpy as np
+N = 1<<16
+mask = N-1
+def orbit(g):
+    for t in range(16):
+        yield g
+        g = (g ^ (g<<1)) & mask
+pc = np.array([bin(i).count("1") for i in range(N)], dtype=np.int64)
+seeds = [1]
+for g in range(1,N,2):
+    a = list(orbit(g))
+    if g == min(a) and max(pc[a]) <= 10:
+        seeds.append(g)
+print("original representatives",len(seeds)-1)
+def test(g):
+    x = np.arange(N,dtype=np.int64) * N + g
+    A = []
+    for t in range(16):
+        l = int(x[0]) & mask
+        assert np.all((x&mask)==l)
+        u = x>>16
+        s = 2*pc[l]+pc[u]+pc[u^l]
+        assert np.all(s==3*pc[l]+2*pc[u&(mask^l)])
+        y = int(x[0])
+        for i in range(16):
+            y = (y^(y<<1)) & (N*N-1)
+        assert s[0]==bin(int(x[0])).count("1")+bin(y).count("1")
+        A.append(s)
+        x = (x^(x<<1)) & (N*N-1)
+    A = np.array(A)
+    v = np.full(N,1<<30,dtype=np.int64)
+    acc = np.zeros(N,dtype=np.int64)
+    mult = np.zeros(16,dtype=np.int64)
+    for j in range(128):
+        counts = A @ v
+        t = int(counts.argmax())
+        if counts[t]<32*v.sum():
+            print(hex(g),"feasible",j,"worst numerator",counts[t],"denominator",v.sum(),"support",np.count_nonzero(v),"counts",mult.tolist())
+            return True
+        mult[t]+=1
+        acc+=A[t]
+        if acc.min()>=32*(j+1):
+            print(hex(g),"separated",acc.min(),32*(j+1),mult.tolist())
+            return False
+        v >>= np.minimum(25,(A[t]-A[t].min())//2)
+        if v.max()==0: break
+        v = (v<<30)//v.max()
+    print(hex(g),"inconclusive",mult.tolist())
+    return None
+for seed in seeds:
+    value = test(seed)
+    if seed == 1: assert value is False
+```
