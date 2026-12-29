@@ -23,3 +23,5 @@ Command `python3 first.py`. Polynomial variable X, B=X and M=1+X+X², start stat
 ## D · Corrected C · before execution
 
 Command `python3 first.py`. Same domain, forecast and limits as C. Enforce the invariant $P(1)+h=1$ on every retained state.
+
+**D outcome.** Exit 0 in 8.4 s, peak RSS 36421632 bytes. [Propagation](first.py), [checkpoints](first.csv). At D=8 there are 42772 reachable retained states. First-return mass by step 512 before exit .763389338, above .65. Exit first .236610363. Live .000000300. Rounded separately in parts per billion. The small direct checks through step 8 pass. New counts in the CSV are at the particular step. Cumulative and renewal values use every intervening step. First-return masses by 512 for D=3,4,5,6,7,8 are .696819, .722872, .737651, .749011, .757295, .763389.
