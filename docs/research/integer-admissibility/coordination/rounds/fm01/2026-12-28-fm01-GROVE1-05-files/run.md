@@ -7,3 +7,11 @@
 What is in doubt is the rounding in the series, near-integer ceilings and logarithmic cutoffs. No cycle recount. Enclose $p$, $Q$, $\log p$, $\log(1+p)$ by scaled integers, using positive series with geometric remainder. Enclose the fourth-root $c_0$ using the first 120 terms and a tail bound, check the ceilings to term 299, and bound $c_1$. Check the least possible $n$ at each fourth-root weight $1\le u\le73889$ against the necessary height condition at $10^{10}$. At square-root lengths 1 through 6000 check the largest possible weight and enclose the maximum height bound from above. All lengths and weights included. Fail on unresolved roundings or bounds. Criteria to check from the previous return are $c_0<1.4115$, $c_1<1.5738$, first possible pair $(73889,334099)$, square-root bound below $1944375.7$. These are published claims, no blind prediction.
 
 From this folder run `/opt/homebrew/bin/gtimeout 120 USER_HOME/.local/bin/python3.12 -u gaps.py > gaps.txt`. Limit 120 seconds and RSS watchdog at 2,000,000,000 bytes, checkpoints at the end of each of the three parts. No installations.
+
+## Run 1 outcome · 22:11
+
+[Source](gaps.py) and [partial standard output](gaps.txt). Exit 1. First two checks succeeded, last check raised AssertionError at line 98, `assert minimum > 0 and 10*best[0] < D*19443757`. The code did not print the last values before asserting. No inference about the search yet.
+
+## Run 2 · resolving the failed inequality
+
+Keep all ranges, exact arithmetic, resource limits, platform and the first two checks of run 1. In the square-root part compute both sides of the maximum by bounding exp(x)-1 below by x+x²/2 and above by x+x²/(2(1-x)) for 0<x<1. Print the rationally enclosed maximum and the minimum rounding gap, record both comparisons to 1944375.7, require the bounds to be ordered with the same maximizing pair. No exclusion of any admissible weight maximum, no proposed new threshold. Command from here `/opt/homebrew/bin/gtimeout 120 USER_HOME/.local/bin/python3.12 -u enclosure.py > enclosure.txt`. Stop on undecided floors or violated interval assumptions, 120 seconds, 2 GB RSS watchdog.
