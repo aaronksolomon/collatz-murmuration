@@ -119,3 +119,12 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 **Outcome of run 10** (2026-12-27, 39 s). Output: [run10.out](run10.out). 192 pairs, all decided: 14 clock with $(x,h)$ clock; 175 power with $(x,h)$ power; **3 power with $(x,h)$ a clock**: $g=x^3+x^2$, $x^3+x^2+x$, $x^3+x^2+1$ in base $x^5+1$. **XP-C3 as stated is refuted** by these three: $x$ is a clock for $x^5+1$ and these $g$ are not, so they cannot share its class. No pair in which neither $x$ nor $g$ is a clock differs from $(x,h)$ (175 of 175). Wave 1's domain had no such case: one pair per translation orbit was kept, and each clock base of $x$ in degrees 3, 4 other than $x^D$ was represented by its translate.
 
 **Outcome of run 9** (third start, 2026-12-27, 320 s). Output: [run9.out](run9.out). All 97 power bases of degrees 3–6 completed. Every base has a certificate in the ladder (closure rechecked exactly). 64 bases are Frobenius-extremal (best word rate equal to $\rho_0$ to $2\cdot10^{-4}$); **63 of them are certified within 5% of $\rho_0$, so the prerecorded guess (at least three quarters) holds.** Largest $\log_2$ gap among those: 0.074. Over all 97 bases the gap between the certified rate and the smaller of $\rho_0$ and the best word rate has median 0.022 and maximum 0.119 in $\log_2$. Summary in COMET1/03 §3.
+
+## Wave 3 (live, opened 2026-12-28)
+
+## Run 11 — prerecorded 2026-12-28, pushed alone before execution
+
+- **Purpose.** COMET1/04 thread: GORGE1/04's translated-pair event at a clock. $\mathbb F_2[x]$, $B=x$, multipliers $M\in\{1+x,\ 1+x^2,\ 1+x+x^2,\ 1+x+x^3\}$. For every $8\le m\le16$ and $2\le v\le m-2$, count $N(t)=\#\{U\ne V:c_U+c_V=t\}$ over words of length $m$ and weight $v$, at $t=(x^m+M^v)q$ for $q=1,x,1+x,1+x+x^2$, and at two controls (a) 16 seeded random $q'$ of degree 4–5, (b) 16 seeded uniform $t$ of the degree of $t_1$. Script [run11.py](run11.py).
+- **Prediction (fixed in advance; a guess).** Pool: rows with control (a) mean at least 0.5. For $M=1+x$ and $M=1+x^2$, $N(1)\ge2\times$ control (a) in **at least two thirds** of the pool. For $M=1+x+x^2$, in **fewer than one third**. No prediction for $1+x+x^3$.
+- **Discard rule.** None; every row is printed.
+- **Command.** `python3 run11.py > run11.out`. **Limits.** 30 minutes, 8 GB. Run 11 (wave 3's first; eleventh in the seat).
