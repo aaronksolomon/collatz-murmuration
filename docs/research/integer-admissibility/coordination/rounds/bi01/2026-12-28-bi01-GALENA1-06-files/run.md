@@ -184,3 +184,87 @@ This is only the critical-time condition. No inference yet for the other times o
 Exact integer reproduction of run 3 restricted to the successful orbit 0x135f. Use the same training algorithm and verify worst score and mass. Symmetrize by XOR of the low seed. For all 32 times compute the 16 marginal sign numerators of high positions. Report the sum of maxima of absolute consecutive-time biases for each transition, normalized by the total mass. Compare that sum with 16 minus the low weight at the next time. In addition compare with 16 minus half this weight, and with 16 for the critical-time sum of signed weights. Control: symmetrization must give zero bias on high positions where the low bit is 1. Check: the terminal transition wraps modulo 32. No row discarded.
 
 Prediction: the crude conditional-bias bound fails at least once at the strict 16 minus full next weight cutoff. If it passes everywhere it certifies a counterexample in the limit by simultaneous martingale concentration. If the relaxed cutoff passes, the powers of two and other sparse shifts will be addressed separately. Use peak accounting as run 3. Static allocation below 256 MiB, threshold 1 GiB, time cap 300 seconds, 8 GB hard round limit. Command: `timeout 300 python3 /tmp/galena1_bi01w7_lifts4.py`. Full source to follow before execution.
+
+### Run 4 script
+
+```python
+import resource
+def guard():
+    assert resource.getrusage(resource.RUSAGE_SELF).ru_maxrss < (1<<30)
+guard()
+import numpy as np
+N = 1<<16
+mask = N-1
+def orbit(g):
+    for t in range(16):
+        yield g
+        g = (g ^ (g<<1)) & mask
+pc = np.array([bin(i).count("1") for i in range(N)], dtype=np.int64)
+seeds = [1]
+for g in range(1,N,2):
+    a = list(orbit(g))
+    if g == min(a) and max(pc[a]) <= 10:
+        seeds.append(g)
+print("original representatives",len(seeds)-1)
+def test(g):
+    x = np.arange(N,dtype=np.int64) * N + g
+    A = []
+    for t in range(16):
+        l = int(x[0]) & mask
+        assert np.all((x&mask)==l)
+        u = x>>16
+        s = 2*pc[l]+pc[u]+pc[u^l]
+        assert np.all(s==3*pc[l]+2*pc[u&(mask^l)])
+        y = int(x[0])
+        for i in range(16):
+            y = (y^(y<<1)) & (N*N-1)
+        assert s[0]==bin(int(x[0])).count("1")+bin(y).count("1")
+        A.append(s)
+        x = (x^(x<<1)) & (N*N-1)
+    A = np.array(A)
+    v = np.full(N,1<<30,dtype=np.int64)
+    acc = np.zeros(N,dtype=np.int64)
+    mult = np.zeros(16,dtype=np.int64)
+    for j in range(128):
+        guard()
+        counts = A @ v
+        t = int(counts.argmax())
+        if counts[t]<32*v.sum():
+            print(hex(g),"feasible",j,"worst numerator",counts[t],"denominator",v.sum(),"support",np.count_nonzero(v),"counts",mult.tolist())
+            return v
+        mult[t]+=1
+        acc+=A[t]
+        if acc.min()>=32*(j+1):
+            print(hex(g),"separated",acc.min(),32*(j+1),mult.tolist())
+            return False
+        v >>= np.minimum(25,(A[t]-A[t].min())//2)
+        if v.max()==0: break
+        v = (v<<30)//v.max()
+    print(hex(g),"inconclusive",mult.tolist())
+    return None
+g=0x135f
+v=test(g)
+assert v.sum()==10000363720
+v=v+v[np.arange(N)^g]
+M=int(v.sum())
+x=np.arange(N,dtype=np.int64)*N+g
+B=[]
+L=[]
+for i in range(32):
+    b=np.array([int(v@(1-2*((x>>(16+j))&1))) for j in range(16)],dtype=np.int64)
+    assert all(b[j]==0 for j in range(16) if (x[0]>>j)&1)
+    B.append(b)
+    L.append(int(pc[x[0]&mask]))
+    x=(x^(x<<1))&(N*N-1)
+assert x[0]==g and np.array_equal(B[:16],B[16:])
+print("mass",M)
+for i in range(32):
+    j=(i+1)%32
+    m=np.maximum(abs(B[i]),abs(B[j])).sum()
+    score=(2*L[i]+16)*M-B[i].sum()
+    assert score<32*M
+    if i<16:print(i,L[i],m,(16-L[j])*M-m,(32-L[j])*M-2*m,32*M-score,min(B[i]),max(B[i]))
+assert max((2*L[i]+16)*M-B[i].sum() for i in range(32))==2*318406670424
+guard()
+print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
