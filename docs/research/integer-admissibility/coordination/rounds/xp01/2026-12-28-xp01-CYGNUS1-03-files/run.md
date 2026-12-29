@@ -65,3 +65,14 @@ Ran 22:31, 0.4 s. [run11b.out](run11b.out). Of 27 fields, only $D=-1$ (16 genera
 - **Command.** `python3 -I tower.py > run12.out`
 - **Prediction (frozen before the run).** Q1: for each of $\mu_\pm$, at least 95% of the starts with $R\le2$ are periodic within $10^5$ steps. Q2: at least 3 distinct cycles are reached for each. Q3: every cycle of length more than 3 has exactly half of its steps odd. Q4: escapes, if any, have odd fraction within 0.02 of $\tfrac12$. A failure of Q1 refutes CYG-4's first half on this ring. Discard rule: none.
 - **Outcome.** (appended after the run)
+
+### Run 12 outcome
+
+Ran 22:35, 4.4 s. [run12.out](run12.out). Self-checks passed. All 2400 starts with coordinates in $[-3,3]$ for each sign.
+
+| $\mu$ | Periodic, $R\le2$ | Periodic, $R\le3$ | Cycles | Non-periodic: odd fraction |
+|---|---|---|---|---|
+| $+\bar\tau$ | 613 / 624 (98.2%) | 2356 / 2400 | **64** (51 of length 26; longest 10,198) | 0.502 to 0.757 (44 orbits; 1 undecided) |
+| $-\bar\tau$ | 576 / 624 (92.3%) | 2212 / 2400 | **34** (longest 47,420) | 0.637 to 0.754 (188 orbits) |
+
+**Frozen prediction:** Q1 holds for $\mu_+$ and **fails for $\mu_-$** (92.3% < 95%). Q2 holds for both. **Q3 fails:** unbalanced cycles of lengths 3, 4, 6, 22, 344 and 2664 ($\mu_+$) and 3, 4, 6, 155 and 47,420 ($\mu_-$); every other cycle is exactly balanced. **Q4 fails:** the non-periodic orbits are not zero-drift fluctuations; almost all hold an odd fraction between 0.64 and 0.76. Runs used this wave: 8 to 12 (five of twelve).
