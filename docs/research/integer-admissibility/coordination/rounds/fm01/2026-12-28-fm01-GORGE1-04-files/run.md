@@ -25,3 +25,7 @@ Command `python3 first.py`. Polynomial variable X, B=X and M=1+X+X², start stat
 Command `python3 first.py`. Same domain, forecast and limits as C. Enforce the invariant $P(1)+h=1$ on every retained state.
 
 **D outcome.** Exit 0 in 8.4 s, peak RSS 36421632 bytes. [Propagation](first.py), [checkpoints](first.csv). At D=8 there are 42772 reachable retained states. First-return mass by step 512 before exit .763389338, above .65. Exit first .236610363. Live .000000300. Rounded separately in parts per billion. The small direct checks through step 8 pass. New counts in the CSV are at the particular step. Cumulative and renewal values use every intervening step. First-return masses by 512 for D=3,4,5,6,7,8 are .696819, .722872, .737651, .749011, .757295, .763389.
+
+## E · Exact later lengths · before execution
+
+Command `clang++ -std=c++17 -O3 -ftrapv join.cpp -o join && ./join`. Same fair M0 start and terminal (0,1). Join unbounded prefix states at depths through 26 to exact predecessors at depth 16. Report every length 23..42 reached and check at 16,18 against L6. Integral counts, no height truncation. If a layer needs more than 80 million records, stop at the last complete layer and keep all earlier results. Estimated <4 GB. 1800 s, 8 GB, internal elapsed check at 1550 s. Frozen predictions for CAIRN-7 from L6: all scaled shares nH/2^n in [0.70,0.95] in the new range, and the final one above 0.85 (a guess from the slow rise at even n through 22). A failure on a finite window does not alone refute an asymptotic limit.
