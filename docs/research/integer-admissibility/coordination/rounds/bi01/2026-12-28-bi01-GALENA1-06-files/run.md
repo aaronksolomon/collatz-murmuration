@@ -159,3 +159,22 @@ for seed in seeds:
 guard()
 print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 3 result at 4a07cdc4
+
+Success in 0.14 s. The control and six of seven orbit representatives have separating multisets. The other representative gives strict feasibility, supporting the frozen prediction. Every pair-sum check passed. Here separated gives minimum sum versus threshold and the 16 time multiplicities. Feasible gives the iteration number and the worst weighted sum over mass, support size and multiplicities. The weights are recovered by the deterministic code above. The largest possible product in the update is at most $2^{60}$ and sums are at most $64\cdot2^{16}\cdot2^{30}$.
+
+```text
+original representatives 7
+0x1 separated 48 32 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+0x235 separated 161 160 [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 1]
+0x435 separated 96 96 [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]
+0x465 separated 129 128 [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1]
+0x735 separated 161 160 [0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 1]
+0x135f feasible 43 worst numerator 318406670424 denominator 10000363720 support 816 counts [0, 0, 2, 4, 1, 10, 0, 2, 1, 5, 3, 3, 0, 4, 3, 5]
+0x193f separated 68 64 [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+0x1abb separated 98 96 [0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+peak bytes 43073536
+```
+
+This is only the critical-time condition. No inference yet for the other times or the full maximum.
