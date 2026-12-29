@@ -1,0 +1,26 @@
+crit mu=+conj(beta)^2: R<=1 fates {'cycle': 0, 'escape': 80, 'undecided': 0}, cycles reached so far 0, 1.8 s
+crit mu=+conj(beta)^2: R<=2 fates {'cycle': 0, 'escape': 544, 'undecided': 0}, cycles reached so far 0, 12.4 s
+crit mu=+conj(beta)^2: R<=3 fates {'cycle': 0, 'escape': 1776, 'undecided': 0}, cycles reached so far 0, 40.0 s
+
+crit mu=-conj(beta)^2: R<=1 fates {'cycle': 28, 'escape': 52, 'undecided': 0}, cycles reached so far 2, 1.2 s
+crit mu=-conj(beta)^2: R<=2 fates {'cycle': 72, 'escape': 472, 'undecided': 0}, cycles reached so far 2, 9.2 s
+crit mu=-conj(beta)^2: R<=3 fates {'cycle': 110, 'escape': 1666, 'undecided': 0}, cycles reached so far 2, 33.8 s
+   cycle len 1 odd 1 first R 1 least point (2, 1, -1, 1) N=1 max N 1
+   cycle len 148 odd 74 first R 1 least point (9, -26, -20, 0) N=3329 max N 14429704
+
+sub mu=u: R<=1 fates {'cycle': 80, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.0 s
+sub mu=u: R<=2 fates {'cycle': 544, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.1 s
+sub mu=u: R<=3 fates {'cycle': 1776, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.5 s
+   cycle len 1 odd 0 first R 1 least point (0, 0, 0, 0) N=0 max N 0
+   cycle len 3 odd 2 first R 1 least point (-1, 2, -1, -1) N=1 max N 2
+   cycle len 9 odd 4 first R 1 least point (-3, -8, 6, 0) N=1 max N 8
+   cycle len 10 odd 4 first R 1 least point (20, -3, -3, 14) N=2 max N 74
+   cycle len 10 odd 4 first R 1 least point (31, 14, -17, 17) N=1 max N 162
+   cycle len 13 odd 8 first R 1 least point (1, 0, 0, 0) N=1 max N 232
+   cycle len 26 odd 16 first R 1 least point (-1, 0, 0, 0) N=1 max N 13456
+
+sup mu=3u: R<=1 fates {'cycle': 0, 'escape': 80, 'undecided': 0}, cycles reached so far 0, 0.0 s
+sup mu=3u: R<=2 fates {'cycle': 0, 'escape': 544, 'undecided': 0}, cycles reached so far 0, 0.3 s
+sup mu=3u: R<=3 fates {'cycle': 0, 'escape': 1776, 'undecided': 0}, cycles reached so far 0, 0.8 s
+
+total time 100.1

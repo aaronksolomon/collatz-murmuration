@@ -21,3 +21,14 @@ Ran 2026-12-28 22:52, 0.1 s. [run8.out](run8.out). Eight generators of $P_1$ wit
 - **Command.** `python3 -I census.py > run9.out`
 - **Prediction (frozen before the run).** P1: for $\mu_\pm$, at least 95% of starts with $R\le2$ are periodic within $10^5$ steps; at least 3 distinct cycles are reached; every cycle of length more than 3 has exactly half of its steps odd. P2: for $\mu=u$ every start is periodic and at most 5 distinct cycles are reached. P3: for $\mu=3u$ at least 90% of starts escape. Discard rule: none.
 - **Outcome.** (appended after the run)
+
+### Run 9 outcome
+
+Ran 2026-12-28 23:00, 100 s. [run9.out](run9.out). Fates are printed per shell ($\max|\text{coord}|=R$): 80, 544 and 1776 starts. Critical $\mu_+$: **every start escapes** (2400 of 2400), no cycle. Critical $\mu_-$: 210 of 2400 periodic, 2190 escape, **two cycles**: a fixed point $2+i-\tau+i\tau$ (a unit) and a cycle of length 148 with 74 odd steps, least norm 3329, largest norm on it about $1.4\cdot10^7$. Subcritical $\mu=u$: all periodic, 7 cycles including $\{0\}$ (lengths 1, 3, 9, 10, 10, 13, 26). Supercritical $\mu=3u$: all escape. **Frozen prediction: P1 fails** (not 95% periodic; $\mu_+$ has no cycle at all); P2 fails (6 nonzero cycles, not at most 5); P3 holds. The cap $10^{40}$ is reached in fewer than $10^5$ steps by a zero-drift walk of step 0.865, so "escape" here does not yet separate drift from fluctuation. Run 10 asks which.
+
+## Run 10 · why the critical systems escape
+
+- **Domain.** $\mu_\pm$ of run 9, every start with coordinates in $[-1,1]$ (80). Per start, up to $10^6$ steps with no size cap. Record at each of the steps $10^3,10^4,10^5,10^6$: $\log|z|_A$, $\log|z|_B$, the fraction of odd steps so far, and whether the orbit has become periodic. Then the same for $\mathbb Z[\tau]$'s $T_+$ ($\mu=\bar\tau^2$, starts $a+b\tau$ with $|a|,|b|\le4$) as a control, in the same code. Stop rule: 25 minutes; report what is done.
+- **Question, not a frozen prediction.** Is the odd fraction of escaping orbits near $\tfrac12$ (a fluctuation of a zero-drift walk) or bounded away from it (a branch law that is not uniform)?
+- **Command.** `python3 -I diag.py > run10.out`
+- **Outcome.** (appended after the run)
