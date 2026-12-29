@@ -15,3 +15,7 @@ From this folder run `/opt/homebrew/bin/gtimeout 120 USER_HOME/.local/bin/python
 ## Run 2 · resolving the failed inequality
 
 Keep all ranges, exact arithmetic, resource limits, platform and the first two checks of run 1. In the square-root part compute both sides of the maximum by bounding exp(x)-1 below by x+x²/2 and above by x+x²/(2(1-x)) for 0<x<1. Print the rationally enclosed maximum and the minimum rounding gap, record both comparisons to 1944375.7, require the bounds to be ordered with the same maximizing pair. No exclusion of any admissible weight maximum, no proposed new threshold. Command from here `/opt/homebrew/bin/gtimeout 120 USER_HOME/.local/bin/python3.12 -u enclosure.py > enclosure.txt`. Stop on undecided floors or violated interval assumptions, 120 seconds, 2 GB RSS watchdog.
+
+## Run 2 outcome · 22:12
+
+[Source](enclosure.py), [standard output](enclosure.txt). Exit 0. The same fourth-root intervals, the square-root bound strictly between 1944375.70673255 and 1944375.70673261 at length 5811 and weight 2285. RSS reported at the last checkpoint 17121280 bytes. The exact height of an odd strip minimum below that bound is at most 1944375 by the odd constant coefficient. See the [live file](../2026-12-28-fm01-GROVE1-05-work.md).
