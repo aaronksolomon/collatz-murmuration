@@ -36,3 +36,5 @@ The steward updates these documents whenever a wave is digested, a direction is 
 ## Change log
 
 - 2026-12-27. Added separate entry points for launch setup and execution.
+
+**Added 2026-12-28.** Two pages that every seat of a live wave reads first: [live collaboration](live-collaboration.md), the maintainer's direction on how seats work together, and [the state of the mathematics](state-of-the-mathematics.md), one page of shared context with open questions for anyone, rewritten by the steward each wave.
