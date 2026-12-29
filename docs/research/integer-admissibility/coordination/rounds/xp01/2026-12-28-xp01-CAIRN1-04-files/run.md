@@ -25,3 +25,15 @@ Same domain and program family as L1, $m\le18$. **Function field, M0:** for each
 ## Run L3 — recorded 2026-12-28 22:25, before it started (sign control for $3x+1$)
 
 $3x+1$, $x$ modulo $2^m$, $m\in\{12,15,18\}$, $1\le q\le15$, equal-weight pairs as in L1. Difference coupling $y=x+q$: count $\delta_m=T^m(y)-T^m(x)=-q$ (reversal) and $=+q$ (persistence). Sum coupling $y=q-x$: count $T^m(y)+T^m(x)=q$ and $=-q$. Report both counts and their ratio. No prediction frozen. Program: [translate3.py](translate3.py).
+
+### Outcome of run L3
+
+Under a minute; output [L3.out](L3.out). Reported in the live file, entry 22:18. Runs used: 3 of 12.
+
+## Run L4 — recorded 2026-12-28 22:18, before it started (GORGE1's three checks)
+
+1. **Product on actual hits (M0).** For every equal-weight pair at $m\in\{16,17,18\}$, $1\le q\le15$: the number $k$ of steps where both points are odd (common odd steps), so that the top product over agreeing steps is $\gamma_1^{k}$ with $\gamma_1=1+t+t^2$. Its order modulo $t^{\deg q+1}$ is $2^{\lceil\log_2(\deg q+1)\rceil}$. Report the distribution of $k$ modulo that order among hits and among all top-returned pairs.
+2. **Weight split at $q=1$**, M0 and $3x+1$ (difference coupling), $m=16,18$: hits and pairs by weight $v$.
+3. **GORGE1's mod-3 rule (3x+1).** For each hit of L3, the parities of the last odd positions of the two words; tabulate hits by "same" or "opposite" for each event.
+
+No prediction frozen. Program: [translate4.py](translate4.py).
