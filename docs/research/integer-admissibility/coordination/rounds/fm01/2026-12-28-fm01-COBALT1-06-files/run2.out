@@ -1,0 +1,11 @@
+A. GROVE1's cubic X^3+4X^2+2X-2, M = 1+B, strip at the root in (-2,-1), start 1+B
+  roots -3.17008648663, -1.31110781747, 0.481194304092
+  forward 40 steps: in the strip and the value at the root in (0,1) increasing at every step: True; last value about 10^16
+  backward 40 steps: each predecessor maps forward to its successor and lies in the strip: True; outside the second strip with modulus increasing at every step: True; last modulus about 10^14
+B. X^3-4X^2+2, M = B-1, strip [0,1] at the root in (3,4), start B-3
+  roots -0.65544238155, 0.789244119041, 3.86619826251
+  start: value at the tiling place 0.86619826, at the root in (-1,0) -3.6554424, at the root in (0,1) -2.2107559
+  forward 200 steps: in the strip and the modulus at the root in (-1,0) above 1 and increasing at every step: True; 97 odd steps; last modulus about 10^58; value at the third place 2.5766602
+  strip points with modulus at most 1 at the expanding place, |c2| <= 40: 38; periodic among them (period <= 60): 2, in 2 cycles of lengths [1, 1]
+    cycle [(1, 0, 0)]
+    cycle [(0, 0, 0)]

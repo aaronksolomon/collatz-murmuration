@@ -1,0 +1,39 @@
+irreducible cubics x^3+ax^2+bx+c, |a|,|b|<=12, c=+-2, with a unit multiplier B-1 or B+1 tiling at a real place: 144
+of these, with another place where both branches expand: 124
+  x^3 -4 x^2 +0 x +2, M = B-1, tiling place B = 3.866198
+      other real place B = 0.789244: even slope 1.2670, odd slope 0.2670: mixed
+      other real place B = -0.655442: even slope 1.5257, odd slope 2.5257: both expand
+  x^3 -3 x^2 -1 x +2, M = B-1, tiling place B = 3.114908
+      other real place B = -0.860806: even slope 1.1617, odd slope 2.1617: both expand
+      other real place B = 0.745898: even slope 1.3407, odd slope 0.3407: mixed
+  x^3 -2 x^2 -2 x +2, M = B+1, tiling place B = -1.170086
+      other real place B = 2.481194: even slope 0.4030, odd slope 1.4030: mixed
+      other real place B = 0.688892: even slope 1.4516, odd slope 2.4516: both expand
+  x^3 +2 x^2 -2 x -2, M = B-1, tiling place B = 1.170086
+      other real place B = -2.481194: even slope 0.4030, odd slope 1.4030: mixed
+      other real place B = -0.688892: even slope 1.4516, odd slope 2.4516: both expand
+  x^3 +3 x^2 -1 x -2, M = B+1, tiling place B = -3.114908
+      other real place B = 0.860806: even slope 1.1617, odd slope 2.1617: both expand
+      other real place B = -0.745898: even slope 1.3407, odd slope 0.3407: mixed
+  x^3 +4 x^2 +0 x -2, M = B+1, tiling place B = -3.866198
+      other real place B = -0.789244: even slope 1.2670, odd slope 0.2670: mixed
+      other real place B = 0.655442: even slope 1.5257, odd slope 2.5257: both expand
+  x^3 -5 x^2 +1 x +2, M = B-1, tiling place B = 4.696393
+      other real place B = 0.821806: even slope 1.2168, odd slope 0.2168: mixed
+      other real place B = -0.518199: even slope 1.9298, odd slope 2.9298: both expand
+  x^3 -4 x^2 +2 x +2, M = B-1, tiling place B = 3.170086
+      other real place B = 1.311108: even slope 0.7627, odd slope 0.2373: both contract
+      other real place B = -0.481194: even slope 2.0782, odd slope 3.0782: both expand
+  x^3 -4 x^2 +2 x +2, M = B-1, tiling place B = 1.311108
+      other real place B = 3.170086: even slope 0.3154, odd slope 0.6846: both contract
+      other real place B = -0.481194: even slope 2.0782, odd slope 3.0782: both expand
+  x^3 -3 x^2 -3 x +2, M = B+1, tiling place B = -1.145103
+      other real place B = 3.669079: even slope 0.2725, odd slope 1.2725: mixed
+      other real place B = 0.476024: even slope 2.1007, odd slope 3.1007: both expand
+  x^3 -1 x^2 -5 x -2, M = B+1, tiling place B = -1.472834
+      other real place B = 2.935432: even slope 0.3407, odd slope 1.3407: mixed
+      other real place B = -0.462598: even slope 2.1617, odd slope 1.1617: both expand
+  x^3 +1 x^2 -5 x +2, M = B-1, tiling place B = 1.472834
+      other real place B = -2.935432: even slope 0.3407, odd slope 1.3407: mixed
+      other real place B = 0.462598: even slope 2.1617, odd slope 1.1617: both expand
+pattern of the other places over all 144: {('mixed',): 16, ('both expand', 'mixed'): 68, ('mixed', 'mixed'): 4, ('both contract', 'both expand'): 56}
