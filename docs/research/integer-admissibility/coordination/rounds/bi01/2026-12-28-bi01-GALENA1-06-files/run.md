@@ -435,3 +435,80 @@ The eight words and their XOR translates by 135f are the entire certificate. The
 Source precursor, 22:24 Pacific. Same eight masks, hexadecimal low 135f. For $K=2^a$, $0\le a\le10$, test the 32K bit seed defined at 22:23 by the following deterministic sequence. For each trial start the unsigned 32-bit state at the trial index starting at 1. For each $i=0,\ldots,K-1$ update in order by XOR with self shifted left 13, right 17, left 5 (truncate at 32 bits after each). Select the zero-based mask indexed by the low three bits and XOR with 135f if bit 3 set. Trial caps by increasing $a$ are 256, 256, 1024, 2048, 4096, 4096, 2048, 1024, 512, 128, 32. First check all critical times by summing the K small lifts directly. Discard if any reaches half. Otherwise check ALL times by ordinary truncated polynomial steps. First strict witness in this order ends the search. Record the trial, K, weights at the critical times, maximum and when first attained, or none at limits. For a witness verify the critical weights against the full orbit at each multiple of K and verify period closure. Control: seed 1 at 32 has peak 32 by direct steps. A mistake in the control or witness consistency voids the positive finding. No minimality inference from finite trials.
 
 Prediction: at least one explicit witness by K=1024. The strict threshold is maximum below $16K$. This is additional to the asymptotic proof and is not a test of the quarter-width bound. Command: `timeout 300 sh -c 'clang -O3 -std=c11 /tmp/galena1_bi01w7_finite.c -o /tmp/galena1_bi01w7_finite && /tmp/galena1_bi01w7_finite'`, macOS arm64, 300 seconds and 8 GB ceiling. Fixed arrays below 1 MiB, no dynamic allocations in the program. Source follows in a separate commit before execution.
+
+### Run 6 source
+
+```c
+#include <assert.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+static const uint32_t masks[] = {0x444c,0x1e1e,0x132f,0xa60e,0xfe19,0x1357,0x5991,0x1346};
+static const unsigned caps[] = {256,256,1024,2048,4096,4096,2048,1024,512,128,32};
+static uint64_t X[512], G[512];
+static uint32_t next_state(uint32_t v) {
+    v ^= v<<13;
+    v ^= v>>17;
+    v ^= v<<5;
+    return v;
+}
+int main(void){
+    uint32_t control=1;
+    int cmax=0;
+    for(int u=0;u<32;u++){
+        int w=__builtin_popcount(control);
+        if(w>cmax)cmax=w;
+        control ^= control<<1;
+    }
+    assert(control==1 && cmax==32);
+    printf("control %d\n",cmax);
+    for(unsigned a=0;a<=10;a++){
+        unsigned K=1u<<a, q=32*K, W=(q+63)/64, full=0;
+        for(unsigned trial=1;trial<=caps[a];trial++){
+            unsigned key[32]={0};
+            uint32_t v=trial;
+            memset(G,0,sizeof G);
+            for(unsigned i=0;i<K;i++){
+                v=next_state(v);
+                uint32_t R=masks[v&7]^((v&8)?0x135fu:0);
+                uint32_t f=0x135fu+(R<<16);
+                for(unsigned n=0;n<32;n++){
+                    unsigned j=i+K*n;
+                    if((f>>n)&1)G[j/64]|=UINT64_C(1)<<(j%64);
+                }
+                for(unsigned u=0;u<32;u++){
+                    key[u]+=__builtin_popcount(f);
+                    f ^= f<<1;
+                }
+            }
+            int drop=0;
+            for(unsigned u=0;u<32;u++)if(key[u]>=q/2)drop=1;
+            if(drop)continue;
+            full++;
+            memcpy(X,G,sizeof G);
+            unsigned max=0,first=0;
+            for(unsigned t=0;t<q;t++){
+                unsigned w=0;
+                uint64_t carry=0;
+                for(unsigned k=0;k<W;k++){
+                    uint64_t old=X[k];
+                    w+=__builtin_popcountll(old);
+                    X[k]=old^(old<<1)^carry;
+                    carry=old>>63;
+                }
+                if(q==32)X[0]&=UINT64_C(0xffffffff);
+                if(t%K==0)assert(w==key[t/K]);
+                if(w>max)max=w,first=t;
+            }
+            assert(memcmp(X,G,sizeof G)==0);
+            if(max<q/2){
+                printf("K=%u q=%u trial=%u full=%u max=%u first=%u\n",K,q,trial,full,max,first);
+                for(int u=0;u<32;u++)printf("%u%c",key[u],u==31?'\n':' ');
+                return 0;
+            }
+        }
+        printf("K=%u trials=%u full=%u no witness\n",K,caps[a],full);
+    }
+    return 0;
+}
+```
