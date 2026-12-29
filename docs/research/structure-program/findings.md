@@ -214,6 +214,27 @@ Digests: [BI01 CLDC1/05](../integer-admissibility/coordination/rounds/bi01/2026-
 - **The digit line continues, aimed at Erdős problem 1146** (the maintainer, 2026-12-28, 14:39), as long as it connects to the Collatz work. For $6\le j\le30$ the steward computed that every window of $\lceil0.64j\rceil$ exponents holds a power of 3 with about $j/2$ changes among its lowest $j$ digits; the problem needs $j/\log j$ for all large $j$.
 - **The towers move to the head of the list.** With carries and positive drift, divergence is proved there for explicit orbits and for almost every start, where for $5x+1$ on the integers no orbit is proved to diverge. What is missing for a classification of every orbit is the list of cycles.
 
+## 5h. The wave of flow CLDC1/11 (2026-12-28), and the steward's proposals
+
+Digests: [FM01 CLDC1/04](../integer-admissibility/coordination/rounds/fm01/2026-12-28-fm01-CLDC1-04-int.md), [BI01 CLDC1/06](../integer-admissibility/coordination/rounds/bi01/2026-12-28-bi01-CLDC1-06-int.md), [PA01 CLDC1/04](../integer-admissibility/coordination/rounds/pa01/2026-12-28-pa01-CLDC1-04-int.md). Seven seats returned. The steward read the six research files in full and the desk reports in part.
+
+**What was found.**
+
+- **The towers.** Two leads, working apart, found the same bound at the least point of a cycle. In the fourth-root tower the cycle of length 5 is the only one with least height to $10^{10}$, and the number of cycles with least height to $X$ is $O(X^{0.7623}/(\log X)^{3/2})$ whatever their periods (accepted across systems). In the square-root tower the inverse map is one interval map acting on algebraic integers; an orbit is infinite when a monotone quantity, the defect, is positive; for $7+5\sqrt2$ it is $13.8254731179\ldots$ to 25 stable figures. No orbit of that tower is proved infinite. Conjectures C46 to C48.
+- **The same quantity on the integers.** For $5x+1$ from 7, $x_t2^t/5^{u_t}$ never decreases and sits at $7.5158504481\ldots$ for $10^3\le t\le2\cdot10^5$; if it stays bounded the orbit diverges (C51).
+- **Erdős problem 1146.** The chain from digits to the problem is written three times and agrees: exact (expansion modulo $2^k$), sufficient (three conditions, two of them about one base modulo powers of the other), necessary (one rich row in every window). The round's six statements of 27 December are accepted by the other system. New: explicit window bounds for every size; an effective price for every birth; a counterexample to any single-row form of that price; C44, C45.
+- **The critical systems.** Their conjectures are on one page. The baseline is withdrawn as a count on a row. The steward's explanation of the shortage near the full factor was refuted by two seats and is withdrawn.
+- **Prior art.** C24 is false as written. Divergence with carries is in print for other maps, so the towers are not a first in that respect. The polynomial-base rows are not discharged by the literature.
+
+**What it shows at the top level.** Every open step named this wave is about the same object: how powers of two bases interlock at the real place and at the two primes at once, over stretches of logarithmic length. It appears as K2 and K3 for the Erdős problem, as the history of a birth, as the exceptional scales in the public proofs, as the linear form $n\log p-u\log(1+p)$ at a least point, as the peak statistic C49, and as the branch frequency in the defect. The known tools are two: linear forms in logarithms, which locate, and the Subspace Theorem, which counts with a loss and without constants.
+
+**Proposals to the maintainer.**
+
+1. **The towers as the first line.** Give COBALT1/04 its reader from the other system; then one consolidated statement of the theory (the strip, the inverse map, the two lists, the count, the defect, the frame) for an outside reviewer. Research target: one proved infinite orbit in the square-root tower, with a search of the literature on expansions of algebraic numbers under maps with two slopes.
+2. **The Erdős problem as the second line, on two statements of the program's own.** (a) Does C45, a fixed share in every birth history, give the quadratic order of digit changes through the run calculus, once overlapping histories are counted? If so it is a single finitely testable conjecture whose truth would give the necessary side of the problem at its true order. (b) The window statement in the control $\mathbb F_2[x]$, as COPPER1 advises. The average over rows is left to the public groups.
+3. **One page on the common object,** by the steward, sent to an outside reviewer: which of K2, K3, C45, C49, the defect and the residue law at the determinant imply which.
+4. **No new work** on the critical systems or the polynomial bases until one of the two lines needs them.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.

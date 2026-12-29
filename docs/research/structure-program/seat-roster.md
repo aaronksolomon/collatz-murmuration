@@ -35,7 +35,7 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/11](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-11-flow.md) | Seven resumes in one wave, with the checks the execution agent runs. GPT: GEODE1 and GRANITE1 in `pa01` (wave 5), GROVE1 and GORGE1 in `fm01` (wave 3), GALENA1 in `bi01` (wave 6). Fable: COBALT1 in `fm01` (wave 3), COPPER1 in `bi01` (wave 6). | **Ready** |
+| [CLDC1/11](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-11-flow.md) | Seven resumes in one wave, with the checks the execution agent runs. GPT: GEODE1 and GRANITE1 in `pa01` (wave 5), GROVE1 and GORGE1 in `fm01` (wave 3), GALENA1 in `bi01` (wave 6). Fable: COBALT1 in `fm01` (wave 3), COPPER1 in `bi01` (wave 6). | Closed 2026-12-28. All seven returned; the execution agent's record is in the flow |
 | [CLDC1/10](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-10-flow.md) | Earlier version of the same wave, without GALENA1 and without checks. | Superseded before use by CLDC1/11 |
 | [CLDC1/09](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-09-flow.md) | Two Fable resumes, one wave each. COBALT1 in `fm01` (wave 2), COPPER1 in `bi01` (wave 5). | Closed 2026-12-28. Both returned |
 | [CLDC1/06](../integer-admissibility/coordination/rounds/pm01/2026-12-27-pm01-CLDC1-06-flow.md) | Five GPT resumes. GEODE1 and GRANITE1 in `pa01`, GORGE1 and GROVE1 in `fm01`, GALENA1 in `bi01`. | Closed 2026-12-28. All five posted; GROVE1's row still reads working |
@@ -55,6 +55,8 @@ resume GCR1 for it.
 **State on remote `main` at 10:22, 2026-12-28.** Flows CLDC1/06, 08 and 09 are closed: every launch returned. COBALT1/03, COPPER1/07 and CINDER1/03 (second generation, Opus 5.5 by its session) are digested. **Only CLDC1/10 is open.** Its six launches are one wave with no order between them; the two Fable seats are the whole of the limit. Not resumed by it: GALENA1, CINDER1, the three seats of `vr01` (on hold) and COMET1 (its theme waits for GRANITE1). GROVE1's row still reads working from wave 2 although its file 03 is posted; check that its chat has stopped before sending its launch.
 
 **State at 14:46, 2026-12-28.** Flow CLDC1/10 was not run and is superseded by CLDC1/11, the only open flow. The change: by the maintainer's direction the digit line works on Erdős problem 1146, GALENA1 is resumed with COPPER1, and the flow now carries a table of checks for the execution agent (idle chats, board text, the Fable limit, early signs after the send).
+
+**State at 18:32, 2026-12-28.** No flow is open. Flow CLDC1/11 ran between 15:29 and 16:40: seven sends, seven returns, every check of its table passed (launch record by the execution agent GLA1). All seats are `awaiting-resume`. The next flow waits for the maintainer's choice among the proposals of [findings](findings.md) §5h.
 
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
@@ -132,3 +134,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-27, 22:07. `xp01` and `ld01` closed; VR01 wave 3 drafted on its board; flow CLDC1/09 launched by the maintainer at 21:58.
 - 2026-12-28, 10:22. Flows CLDC1/06, 08 and 09 closed. Flow CLDC1/10 issued: six resumes, one wave (GEODE1, GRANITE1, GROVE1, GORGE1 on GPT; COBALT1, COPPER1 on Fable).
 - 2026-12-28, 14:46. Flow CLDC1/10 superseded before use by CLDC1/11: seven resumes (GALENA1 added), with checks for the execution agent.
+- 2026-12-28, 18:32. Flow CLDC1/11 closed: seven returns, digested.
