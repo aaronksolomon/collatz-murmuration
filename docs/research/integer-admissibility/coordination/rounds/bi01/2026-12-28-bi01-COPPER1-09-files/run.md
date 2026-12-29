@@ -45,6 +45,20 @@ Recorded before execution. For a seed $G$ and its rows $P_t=(1+x)^tG\bmod x^q$, 
 
 **Rule.** One $K$ with all checks passing and maximum below $16K$ establishes $M(32K)<q/2$ for that $K$ by an explicit seed. Then my 22:15 guess and H1 are withdrawn, and the result does not depend on GALENA1's variance step. If no $K\le2^{16}$ succeeds and the critical maximum is below $16K$, the same program is run once more as `./run3 18` inside the same cap and that outcome is reported as part of this run. If that fails too, the claim stays GALENA1's argument alone and I say which rows exceed. A failed check voids the line it is on. No seed or order is changed after seeing a result.
 
+## Run 4 · the least $K$ with a seed of GALENA1's form below half (recorded before execution)
+
+**Question.** Run 3 found the maximum at a critical row for every $K\ge2^{10}$. How small can $K$ be? Scope: control, $y=1+x$, exact integers.
+
+**Program.** [run4.c](run4.c), `gcc -O3 -march=native -fopenmp`, command `./run4`, two threads, cap 30 minutes. Low seeds: the seven period-16 minimizers up to shift, `235 435 465 735 135f 193f 1abb` (GALENA1 run 3's list).
+
+1. $K=2$, $q=64$: all unordered pairs of lifts, no symmetry assumed, all 32 critical times. Exhaustive.
+2. $K=4$, $q=128$: all unordered pairs of symmetric pairs $(R,R+g)$, 16 paired critical times. Exhaustive in this family. For up to 50 critical witnesses per low seed: exact maximum over all 128 rows in all 24 orders of the four words.
+3. $K=8,16,32$: annealing on the critical sums (8 restarts of $3\cdot10^6$ moves, xorshift64 from state $20261228\cdot31+g+K$), then the exact maximum over all $32K$ rows for 200 orders. A period check is made on every full computation.
+
+**Predictions.** 4a. No witness at $K=2$ for any of the seven. 4b. No critical witness at $K=4$ (the law's margin is $0.08K$, below one unit until $K\ge13$). 4c. A witness for `135f` at $K=16$ or $K=32$ whose full maximum is below $16K$, and none for the other six low seeds (GALENA1's separating certificates forbid one at any $K$).
+
+**Rule.** Parts 1 and 2 are exhaustive in their families and their "none" is a statement. A "not reached" in part 3 is not a statement of absence. The least $K$ with a full maximum below $16K$ is reported with its words, as a seed anyone can check. No seed or schedule is changed after seeing a result.
+
 ## Outcomes
 
 **Run 1** (16.6 s, after commit `300c91d5`; output [run1.out](run1.out); program unchanged).
