@@ -77,3 +77,11 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 ### Outcome of run L7 (after the frozen record `722815ce`)
 
 Under a minute. L7a refuted; L7b, L7c hold. Note: [translate7.py](translate7.py) imports [translate.py](translate.py), which runs L1's computation again at import and prints it; [L7.out](L7.out) keeps only L7's own lines. Live file entry 22:28. Runs used: 7 of 12.
+
+## Run L8 — recorded 2026-12-28 22:30, before it started (first returns at the unkillable state; renewal check)
+
+M0, all $x$ modulo $X^{22}$, pair $(x,x+1)$. At each $t\le22$ record whether the weights are equal and $\delta_t=1$. Report the share $F_t$ of starts whose *first* such time is $t$, the occupation share $H_t/2^t$ (as L6), and the renewal identity $H_t/2^t=\sum_{s\le t}F_s\,H_{t-s}/2^{t-s}$ (with $H_0=1$), which holds if the state $(h=0,\delta=1)$ restarts the problem afresh (GORGE1/04, entries headed 22:11 and 22:26). Also $R_{22}=\sum_{t\le22}F_t$, a lower bound on the eventual return probability that uses no height cutoff. No prediction frozen. Program: [translate8.py](translate8.py).
+
+### Outcome of run L8
+
+3 s; output [L8.out](L8.out). The renewal identity holds at every $t\le22$; $R_{22}=0.6935$. Live file entry 22:30. Runs used: 8 of 12.
