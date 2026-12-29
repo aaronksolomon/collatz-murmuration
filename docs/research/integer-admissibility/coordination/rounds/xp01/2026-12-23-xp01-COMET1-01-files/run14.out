@@ -1,0 +1,164 @@
+F_13 D=3 x^3+4x^2+x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+1 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+2 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+3 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+4 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+5 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+6 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+7 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+8 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+9 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+10 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+4x^2+x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+10x^2+3x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+12x^2+9x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+11 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+9x^2+x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+3x^2+3x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+5x^2+4x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+8x^2+4x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+x^2+9x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+2x^2+10x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+11x^2+10x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+6x^2+12x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3 x^3+7x^2+12x+12 | least [1, 5, 25, 125] | frob [1, 5, 25, 125] | H' True | least==rate^K True
+F_13 D=3: 144 bases, rate 5; min least_K/rate^K = (1.0, 'x^3+10x^2+3x')
+   control F_13 D=3 x^3+5x^2+10x+4 | frob [1, 5, 41, 357] | Lucas law False
+   control F_13 D=3 x^3+3x^2+9x+3 | frob [1, 5, 41, 357] | Lucas law False
+   control F_13 D=3 x^3+3x^2+6x+11 | frob [1, 5, 41, 357] | Lucas law False
+   control F_13 D=3 x^3+5x^2+2x+8 | frob [1, 5, 37, 313] | Lucas law False
+   control F_13 D=3 x^3+11x+7 | frob [1, 5, 41, 357] | Lucas law False
+   control F_13 D=3 x^3+4x^2+4x+3 | frob [1, 5, 33, 229] | Lucas law False
+   control F_13 D=3 x^3+4x^2+12x+9 | frob [1, 5, 37, 313] | Lucas law False
+   control F_13 D=3 x^3+6x^2+4x+9 | frob [1, 5, 41, 357] | Lucas law False
+   control F_13 D=3 x^3+x^2+12x+11 | frob [1, 5, 41, 333] | Lucas law False
+   control F_13 D=3 x^3+6x^2+4x | frob [1, 5, 37, 313] | Lucas law False
+   control F_13 D=3 x^3+7x^2+5x+1 | frob [1, 5, 37, 313] | Lucas law False
+   control F_13 D=3 x^3+2x^2+11x+11 | frob [1, 5, 41, 353] | Lucas law False
+F_13 D=4 x^4+12x^3+2x^2+4x+8 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+2x^3+8x^2+7x+11 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+x^3+2x^2+9x+5 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+9x^3+6x^2+9x+12 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+2x^3+8x^2+7x+6 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+3x^3+5x^2+9x+12 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
+F_13 D=4 x^4+6x^3+7x^2+7x+6 | least [1, 4, 16] | frob [1, 4, 16] | H' True | least==rate^K True
