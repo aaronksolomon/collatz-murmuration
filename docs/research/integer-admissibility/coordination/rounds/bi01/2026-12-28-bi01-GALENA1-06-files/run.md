@@ -683,3 +683,19 @@ for name,r in (("first",result[0]),("best",min(result))):
     print("order",*(format(a,"04x") for a in orders[i]))
 print("peak bytes",resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 8 results, source d242adc274
+
+Executed the recorded source once, exit 0. The command took under one second. On this host the printed RSS is the native `ru_maxrss` field, so its unit follows the platform.
+
+```text
+control 512, orders 130 successes 130 critical peak matches 130
+critical [248, 246, 250, 240, 254, 254, 250, 240, 242, 254, 250, 252, 248, 252, 254, 252, 248, 246, 250, 240, 254, 254, 250, 240, 242, 254, 250, 252, 248, 252, 254, 252]
+first 0 254 64 221 hex 18185151181809f652521b1b41be1be440405ea104048d72e01f50af51ae8b74000000000000ffff00000000ffffffff0000ffff0000ffffffffffffffffffff
+order 444c 1e1e 132f a60e fe19 1357 5991 1346 5713 0d41 0070 b551 ed46 0008 4ace 0019
+best 0 254 64 221 hex 18185151181809f652521b1b41be1be440405ea104048d72e01f50af51ae8b74000000000000ffff00000000ffffffff0000ffff0000ffffffffffffffffffff
+order 444c 1e1e 132f a60e fe19 1357 5991 1346 5713 0d41 0070 b551 ed46 0008 4ace 0019
+peak bytes 10338304
+```
+
+All 130 trials pass, with the same peak 254 at time 64. They include repeated orders. The first order alone suffices. Its noncritical maximum is 221. Lucas expansion agrees at all times, including for the control. This is the eighth and last attempt, including the two initial setup failures. No computation remains running.
