@@ -45,3 +45,7 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 ## Run L5 — recorded 2026-12-28 22:20, before it started (the sum obstruction at the multiplier prime)
 
 **Prediction, from the proposition of entry 22:20 (a proof, so the run is a check of it and of the code):** over all equal-weight pairs with $v\ge1$ of the sum coupling $y=q-x$ ($1\le q\le15$, $x$ modulo $2^m$, $m\in\{12,15,18\}$): for $7x+1$ (shortcut $(7n+1)/2$) no sum $s$ is divisible by 7; for $T_2$ on $\mathbb Z[\sqrt{-2}]$ (starts $a+b\sqrt{-2}$ with $a,b$ modulo $2^{\lceil m/2\rceil}$, $q$ rational) no sum is divisible by $M=-1+\sqrt{-2}$. Controls: $3x+1$ modulo 3 and $5x+1$ modulo 5 have sums in every class. Report the distribution of $s$ modulo $P$ for each system. Program: [translate5.py](translate5.py).
+
+### Outcome of run L5
+
+3 s; output [L5.out](L5.out). As predicted: $7x+1$ has no sum divisible by 7 and $T_2$ none divisible by $M$; the controls hit every class. Live file entry 22:22. Runs used: 5 of 12.
