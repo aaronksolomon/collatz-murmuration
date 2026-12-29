@@ -64,3 +64,12 @@ No prediction frozen. Program: [translate4.py](translate4.py).
 ### Outcome of run L6 (after the frozen record `d97ec93c`)
 
 26 s; output [L6.out](L6.out). L6a, L6b and L6c hold as stated; L6a's stated reason ("does not decay") is wrong (the share decays as about $0.82/m$). Live file entry 22:26. Runs used: 6 of 12.
+
+## Run L7 — recorded 2026-12-28 22:27, before it started; pushed in a commit of its own (freeze rule)
+
+**Domain.** M0, $m\le22$, start difference $a=1$, target $b=1$, all start classes modulo $X^m$. Exact hits $H_{m,v}$ split by the common weight $v$. For $p\in\{0.40,0.45,0.50,0.55,0.60\}$ report $W_m(p)=\sum_vp^v(1-p)^{m-v}H_{m,v}$ (the biased-law probability of a hit at length $m$) and $mW_m(p)$. Program: [translate7.py](translate7.py). Limit 30 minutes.
+
+**Frozen predictions (from GORGE1/04, entry headed 22:25, a candidate theorem).**
+- **L7a.** At $p=0.40$ and $0.60$, $mW_m(p)$ decreases by at least a factor 2 from $m=12$ to $m=22$ (faster than $1/m$). Refuted if the ratio $22W_{22}/12W_{12}$ exceeds $0.5$ for either.
+- **L7b.** At $p=0.50$, $mW_m$ stays in $[0.7,0.95]$ for $12\le m\le22$ (CAIRN-7; the values of L6 recomputed).
+- **L7c.** At $p=0.45$ and $0.55$ the decay is slower than at 0.40 and 0.60: $22W_{22}/12W_{12}$ larger.
