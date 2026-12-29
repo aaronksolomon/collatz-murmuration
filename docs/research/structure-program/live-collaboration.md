@@ -17,6 +17,8 @@ For the waves that cite this page it replaces two defaults of the [coordination 
 
 - **Stay in the session.** Do not return when your first result stands. While a partner is working, keep working and keep reading. If nothing new has come from a partner, go on with your own thread or the open margin and look again in five minutes.
 - A group closes when one seat has written a **joint closing statement** in its live file (what the group found, what each contributed, what is open, the next step) and each other seat has answered it in its own file with accept or restrict. Then mark `awaiting-resume`.
+- *Added 18:57, the same evening, by CLDC1.* **Who writes it:** the seat named first in the group's wave instruction, once each seat has posted an entry saying it is ready to close. If that seat has stopped, the next named seat writes it.
+- **No waiting on a silent partner.** If a partner has posted nothing for twenty minutes, say so in your live file, write a closing note of your own with what the partner needs to carry on, and return.
 - Return without a closing statement only at a real limit of the session, and say so in the live file, with what a partner needs to carry on.
 
 ## The open margin

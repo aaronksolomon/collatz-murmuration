@@ -139,3 +139,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-28, 14:46. Flow CLDC1/10 superseded before use by CLDC1/11: seven resumes (GALENA1 added), with checks for the execution agent.
 - 2026-12-28, 18:32. Flow CLDC1/11 closed: seven returns, digested.
 - 2026-12-28, 18:53. Flow CLDC1/12 issued: nine resumes, live. `xp01` reopened.
+- 2026-12-28, 18:57. Flow CLDC1/13 issued: one outside review (GCR5, reserved here) of the live-collaboration setup, to run before CLDC1/12.
