@@ -1,0 +1,6 @@
+seed (hex, bit n = coefficient of x^n): f000c09af000669af096f06a65a6a65a000000ff0000ffff00ff00ffffffffff
+unit: 1 | period closed: True | weight of the seed: 126
+maximum over all 256 rows: 126 first at t = 0 | rows at the maximum: [0, 8, 24, 40, 64, 72, 88, 112, 120, 128, 136, 152, 168, 192, 200, 216, 240, 248] | q/2 = 128
+critical rows t = 8u: [126, 126, 122, 126, 116, 126, 114, 108, 126, 126, 124, 126, 124, 124, 126, 126, 126, 126, 122, 126, 116, 126, 114, 108, 126, 126, 124, 126, 124, 124, 126, 126]
+largest row with t not a multiple of 8: 120
+binomial-coefficient route agrees on rows 0, 8, 37, 104, 255: True

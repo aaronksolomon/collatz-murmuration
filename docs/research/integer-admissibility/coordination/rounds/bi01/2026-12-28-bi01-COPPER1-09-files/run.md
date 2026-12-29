@@ -152,4 +152,6 @@ Columns $K=2$ and $K=4$ are exhaustive in their families; the others are the lea
 
 **Run 7** (under a minute, after commit `03bba674`; output [run7.out](run7.out); program unchanged). $M_3(q)=2,3,5,9,17$ at $q=2,4,8,16,32$ (binomial: $2,3,6,10,18$); seeds at the minimum 2, 4, 16, 128, 5632; smallest `1`, `1`, `17`, `17`, `79a3b`; seed 1 peaks at 2, 3, 6, 11, 22; periods closed. Substitution identity: 120,000 tests, 0 failures. **7a, 7b, 7c hold.** Unforeseen: $M_3(q)=q/2+1$ at $q=4,\dots,32$.
 
-(appended after each run)
+**Run 8** (seconds, after commit `6b4f01c4`; output [run8.out](run8.out); program unchanged). Seed `f000c09af000669af096f06a65a6a65a000000ff0000ffff00ff00ffffffffff` (hexadecimal, bit $n$ the coefficient of $x^n$): unit, period closed, **maximum 126**, attained at 18 rows, first at $t=0$; critical rows between 108 and 126; largest row with $t$ not a multiple of 8 is 120; the five rows recomputed by binomial coefficients agree. **8a and 8b hold.**
+
+**Count.** Eight runs used (1, 2, 3, 4 failed at link, 5, 6, 7, 8). Longest about 4 minutes. No threshold, seed or schedule was changed after a result.
