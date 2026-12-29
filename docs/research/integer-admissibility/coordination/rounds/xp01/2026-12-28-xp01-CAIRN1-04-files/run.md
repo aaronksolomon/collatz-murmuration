@@ -95,3 +95,7 @@ M0, all $x$ modulo $X^{22}$, pair $(x,x+1)$. At each $t\le22$ record whether the
 - **L9b.** The share at $q=3$ stays in $[0.0048,0.0056]$.
 - **L9c.** The share at $q=1$ keeps falling: it is below 0.0050 at $m=26$.
 GORGE1's theorem forces eventual decay at $q=2,3$; these guesses say only that it is not visible by $m=26$.
+
+### Outcome of run L9 (after the frozen record `d4afe720`)
+
+About four minutes; peak memory under 3 GB; output [L9.out](L9.out). L9a, L9b and L9c hold numerically; the reason "flat" is wrong (both shares decline about 1% per length from $m\approx22$). Live file entry 22:35. Runs used: 9 of 12.
