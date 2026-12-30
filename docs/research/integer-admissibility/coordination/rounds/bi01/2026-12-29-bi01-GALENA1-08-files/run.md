@@ -851,3 +851,27 @@ for(let B=first;B<=last;B++){
 ```
 
 Invoke `fn(57,72,console.log)`.
+
+### Run 8 result
+
+Registration 281e2e73b1cf, exit 1.
+
+```text
+target 57 953 49 0 380338751504621398095965
+target 58 1029 50 0 2299867116436395846806705
+target 59 845 51 0 2526713143391490154867
+target 60 604 51 0 15726159690656744475496480379
+target 61 531 51 0 3877236388520005022588501
+target 62 462 49 0 5550691343823960922515187580
+target 63 415 55 0 69858209673628720495349681
+target 64 338 55 0 102231818838023615719387
+target 65 4406 53 0 8817188046430691039392472932319
+target 66 3631 53 0 238597941393721431327412028345
+target 67 3120 56 0 88414632574641990160294937
+target 68 2739 58 0 8286848277000419008142189
+target 69 2136 56 0 2852300296674601077591805832905
+target 70 1945 57 0 1239508117184014352235646051284704
+Error: time
+```
+
+Partial, V8 166.981 s. The depth-boundary time check fired after 70. All 14 completed lines agree byte for byte with run 5, including the chosen witnesses. Depths 71 and 72 have the checked 32-bit filter and exact recovery from runs 5–7, without this separate 40-bit replication. No discrepancy on a completed depth. Eight attempts used. No further run this wave.
