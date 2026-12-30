@@ -717,3 +717,27 @@ const fn=(minB,maxB,print)=>{
 ```
 
 Invoke `fn(8,11,console.log)`.
+
+### Run 6 result
+
+Registration 831b76f2378b, exit 0.
+
+```text
+both 8 320 159
+target 8 1314 8 0 5
+both 9 798 380
+target 9 2713 10 0 19
+both 10 1599 780
+target 10 4961 7 0 3719
+both 11 2949 1443
+target 11 8430 8 0 33257
+control 32 1 2 8 6
+control 48 1 2 12 12
+control 56 1 2 15 17
+control 64 1 2 8 6
+control 65 1 2 4 171
+control 71 1 2 39 43
+control 72 1 2 40 43
+```
+
+V8, 0.68 s. The full candidate sets agree at all four enlarged-budget depths. Both eight-position branches give positives at every one. The predicted controls hold. In the dependent case the strict count excludes a terminating endpoint. This supports treating the completed depths through 71 from run 5 as computed evidence.
