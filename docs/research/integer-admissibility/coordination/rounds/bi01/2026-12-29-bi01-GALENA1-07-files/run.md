@@ -603,3 +603,23 @@ function verify(log) {
     return out.join("\n");
 }
 ```
+
+### Run 6 result
+
+Registration 83f134678aa8, exit 0.
+
+```text
+header true
+189997057 true 8 8 true lower 12
+393598297 true 12 12 true lower 16
+427615909 true 7 7 true lower 11
+464573569 true 2 2 true lower 6
+1146777279 true 7 7 true lower 8
+1751517497 true 7 7 true lower 11
+1766825861 true 4 4 true lower 8
+2243284789 true 11 11 true lower 15
+2260041379 true 7 7 true lower 12
+printed 9 distinct depths 8,12,7,2,4,11
+```
+
+All nine passed both domain and depth checks. Each inverse walk hit a strictly smaller positive height, at depths 12, 16, 11, 6, 8, 11, 8, 15 and 12 respectively. This discharges all nine opens in run 5. It excludes these starts as global minima, without deciding the entire past of each start in isolation. No execution is running.
