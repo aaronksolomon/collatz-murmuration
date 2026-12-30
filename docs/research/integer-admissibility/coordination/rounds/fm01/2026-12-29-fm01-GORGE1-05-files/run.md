@@ -43,3 +43,7 @@ Successful. [Python](verified.py) and [C++](verified.cpp) gave byte-identical [c
 ```sh
 clang++ -O3 -std=c++17 wide.cpp -o wide && ./wide > residues.csv && python3 decode.py > wide.csv
 ```
+
+### D · outcome
+
+Passed. [State transitions](wide.cpp), [decoder](decode.py), [residues](residues.csv), [exact counts](wide.csv). The smaller box had 4,294 states and the larger had 3,048,694. All four residue passes per box completed, total wall time 44.201 seconds including compilation and decoding. Peak reported resident size at checkpoints 1,285,881,856 bytes. Validation against C passed. For $(125,79)$ reversal the gain is between .009 and .010 bits per step. All 16 gains are below .011, so both the registered interval and the proposed .05 prediction failed. No limiting rate inferred. The two lengths in the shorter control give gains below .003. All rate comparisons are integer inequalities.
