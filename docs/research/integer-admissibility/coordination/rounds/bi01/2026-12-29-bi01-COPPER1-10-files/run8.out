@@ -1,0 +1,8 @@
+line: BEST d=20 K=128 q=8192 start 2 | exact maximum 3681 at t=256 ...
+K = 128 | q = 8192 | unit: 1 | period closed: True
+maximum over all 8192 rows: 3681 | first at t = 256 = 2*K + 0 | fraction 0.44934 | as a reduced fraction of q: 3681/8192
+number of rows at the maximum: 11
+largest critical row (t = uK): 3681 | largest row off the critical times: 3663
+critical rows agree with the sums of word weights: True
+submask route agrees on rows [256, 128, 389, 4222, 8065, 5] : True
+seed weight: 3618 | common low coefficients (AND of all words, OR of all words): 000000000006135f fffffffffff6135f

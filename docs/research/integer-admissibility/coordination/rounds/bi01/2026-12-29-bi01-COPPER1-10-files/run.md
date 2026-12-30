@@ -166,3 +166,7 @@ Run 5 ended with a line below run 4's: $d=20$, $K=128$, $q=8192$, start 2, maxim
 | 22 | 256 | 16384 | 2 | 7737 ($0.4722q$) | 7737 | 0.47223 | `39135f` |
 
 **5a holds, narrowly:** one line of eighteen is below $0.45020q$, namely $3681/8192=0.44934$ at $d=20$, $K=128$, start 2. **5b holds.** The spread between starts at one setting ($0.4493$ to $0.4578$ at $d=20$, $K=128$) is as large as the spread between settings, so these runs locate the best common length at about 18 to 20 of 64 and do not resolve the third decimal.
+
+**Run 8** (seconds, after commit `681f3a02`; output [run8.out](run8.out); program run6.py unchanged, applied to run 5's `BEST` line). Unit; period 8192 closed; maximum 3681, first at $t=256=2K$; 11 rows at the maximum; largest critical row 3681; largest row off the critical times 3663; critical rows equal the sums of word weights; rows 256, 128, 389, 4222, 8065, 5 agree by the submask route; common coefficients exactly $0..19$, word `6135f`. **8a and 8b hold.**
+
+**Count.** Eight runs used (1 to 5 and 7 searches; 6 and 8 checks). Longest about 20 minutes (run 5). No seed, schedule, threshold or rule was changed after a result; run 6 was amended before execution as recorded.
