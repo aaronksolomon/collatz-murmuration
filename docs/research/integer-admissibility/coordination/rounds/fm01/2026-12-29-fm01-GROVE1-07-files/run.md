@@ -40,3 +40,9 @@ sed 's/reference(m,52)/reference(m,56)/' compare.py > extra/compare.py
 cd extra
 c++ -O3 -std=c++17 cap.cpp -o cap && ./cap > counts.txt && python3 compare.py > comparison.txt
 ```
+
+### Run 3 outcome · both shortcuts passed at 27 and 28
+
+Process exit zero. [Two new sizes](extra.txt), freeze c71f71c2. The last two columns of the output still show the earlier gates from run 1. For the **new** gate the four floors in parts per million under the column for $2n$ were 1000022 and 1000051 for 3, 999211 and 1000522 for 5. Hence all four relative errors were below $0.0008$, less than $1/28$. At $2^{28}$ the tower control has 6685024 joint survivors, exact whole-cap count by components. The new sizes used the first engine only. Three slots used in this wave.
+
+**Document audit.** [COBALT1 source](../2026-12-29-fm01-COBALT1-07-files/two.cpp), outputs [28](../2026-12-29-fm01-COBALT1-07-files/run2a.out) and [16–27](../2026-12-29-fm01-COBALT1-07-files/run2b.out), blobs 857f4b53, 7da95b50, 6fad2950. For each of the 143 depth lines I checked $|2000A_2N-2rA_fA_b|\le A_fA_b$ where $r$ is the displayed ratio in thousandths. All held. Keeping $A_2\ge200$ reproduces the seven grouped extrema in COBALT1's 21:28 entry. In each size the total $N$ is my $F_0$. Subtract the reported totals at depths 0–10 from $(F_0,F_n,F_n,F_{2n})$ using the permutation for the two backward identities. The checks on the residual tuple $(s,f,b,t)$ are $0\le t\le\min(f,b)$ and $f+b-t\le s$. All thirteen passed. At 28 the residual was $(79107,78346,78967,78209)$. This checks consistency, not each individual path or the depth of each success. No claims of asymptotic independence follow.
