@@ -126,3 +126,88 @@ native ru_maxrss 10862592
 ```
 
 All the predictions hold. The first line gives the floor of the absolute value at the negative root. For the second cubic the last two trajectory lines refer to the positive and far negative roots respectively. These are finite checks of the branch arithmetic. Infinite escape follows separately by inequalities.
+
+## Run 2 · exact root counts for the corrected family
+
+For $P_n$ of 06 at 22:22–25, $3\le n\le64$, count the roots with real part above $1/2$ and those inside the unit circle via signed polynomial remainders on the imaginary axis after two rational substitutions. The difference less one counts simultaneously contracting embeddings off the tiling root, as proved in the review. No approximate zeros. Abort on a nonconstant common factor, a failed half-plane control or parity check. Six known half-plane counts, including a conjugate pair on either side. Check the drift bracket $10^{-7}<\Delta_{12}<1.2\cdot10^{-7}$ by dyadic isolation and elementary log bounds. Predict one contracting pair at degrees 7 and 8 and none at the other degrees through 12 as corrected. Beyond that range test when the pair first persists, without fitting a cutoff to the data. Report every count. Additional prediction for the test, some pair at each degree 32 through 64.
+
+Command: `timeout 120 python3 /tmp/galena1_bi01_w8_r2.py`
+
+```python
+from math import comb, gcd
+from fractions import Fraction as F
+import resource
+def norm(a):
+    while a and not a[-1]: a.pop()
+    if not a: return []
+    h=gcd(*a)
+    return [v//h for v in a]
+def negrem(a,b):
+    # Multiply dividends only by POSITIVE scalars.
+    while len(a)>=len(b):
+        t=abs(b[-1])
+        c=a[-1]*(1 if b[-1]>0 else -1)
+        a=[t*v for v in a]
+        for i,v in enumerate(b): a[len(a)-len(b)+i]-=c*v
+        a=norm(a)
+    return [-v for v in a]
+def count_right(p):
+    n=len(p)-1
+    assert p[n]
+    # i^(-n) P(i t), in ascending order
+    u=norm([c*(1,0,-1,0)[(j-n)%4] for j,c in enumerate(p)])
+    v=norm([c*(0,1,0,-1)[(j-n)%4] for j,c in enumerate(p)])
+    seq=[u]
+    while v:
+        seq.append(v)
+        u,v=v,negrem(u[:],v)
+    assert len(seq[-1])==1
+    def var(x):
+        a=[f[-1]*x**(len(f)-1) for f in seq]
+        return sum(s*t<0 for s,t in zip(a,a[1:]))
+    r=n-var(1)+var(-1)
+    assert 0<=r<=2*n and r%2==0
+    return r//2
+def transform(p,cayley):
+    # z = (u-1)/(u+1), or z = (1+u)/2.
+    n=len(p)-1
+    a=[0]*(n+1)
+    for j,c in enumerate(p):
+        if not c: continue
+        for i in range(j+1):
+            if cayley:
+                for k in range(n-j+1):
+                    a[i+k]+=c*comb(j,i)*(-1)**(j-i)*comb(n-j,k)
+            else:
+                a[i]+=c*comb(j,i)*2**(n-j)
+    return a
+for a,r in [([-1,1],1),([1,1],0),([2,-3,1],2),([-2,1,1],1),([2,2,1],0),([2,-2,1],2)]:
+    assert count_right(a)==r
+print('six controls OK')
+def drift12():
+    l,h=F(2),F(3)
+    for _ in range(90):
+        t=(l+h)/2
+        if (t-2)*t**11>2*(t-1): h=t
+        else: l=t
+    # x/(1+x) <= log(1+x) <= x
+    a,b=[(t-2)**2/(4*(t-1)) for t in (l,h)]
+    L=a/(2+2*a)
+    H=b/2
+    print('n=12 scaled drift bounds times 10^14',L*10**14//1,-((-H*10**14)//1))
+    assert F(1,10**7)<L<H<F(12,10**8)
+drift12()
+pairs=[]
+for n in range(3,65):
+    p=[2,-2]+[0]*(n-3)+[-2,1]
+    assert len(p)==n+1 and sum(p)==-1 and p[0]==2
+    r=count_right(transform(p,False))
+    d=count_right(transform(p,True))
+    j=r-d-1
+    assert j>=0 and j%2==0
+    pairs.append(j//2)
+    if n<=12: print('n, right, disk, both outside tiling (embeddings)',n,r,d,j)
+print('contracting conjugate pairs in order n=3..64',*pairs)
+print('no pair at',*[i+3 for i,m in enumerate(pairs) if not m])
+print('native ru_maxrss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+```
