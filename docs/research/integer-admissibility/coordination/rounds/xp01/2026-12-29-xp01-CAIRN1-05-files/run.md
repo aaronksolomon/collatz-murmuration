@@ -11,3 +11,15 @@ Sandbox: the seat's own cloud workspace, 2 cores, 8 GB, exact integer arithmetic
 ## Run M2 — recorded 2026-12-29 21:31, before it started
 
 **Domain.** $3x+1$ shortcut map, every class modulo $2^N$, $N=26$, the pairs $(x,x+1)$ and $(x,x-1)$. For each class: the first equal-weight time $>0$ with displacement $-1$ (the first visit for $a=+1$, the first return for $a=-1$), and the equal-weight fusion time. Report, by $n\le N$: $V_\pm(n)$, the share whose first visit or return comes by $n$, and $F_\pm(n)$, the share that fuses by $n$ before any such visit or return. Rigorous bounds: $V_+\le r\le1-F_+$, $V_-\le R\le1-F_-$, $E_{+1}N_-=rg$ with $g=1/(1-R)$. No prediction frozen; exploratory. Program: [escape.py](escape.py).
+
+**M2 result (21:32).** [M2.out](M2.out).
+
+## Run M3 — recorded 2026-12-29 21:35, before it started
+
+**Domain.** The same quantities as M2, computed by propagating masses on the pair state instead of enumerating classes. State: $h\ge0$, an integer $z$ with $Y=3^hX+z$ where $X$ (the lower-weight path) is fresh and fair, and an orientation sign. Step: $e$ uniform, $f\equiv e+z\pmod2$, $h'=h+f-e$, $z'=(3^fz+f-3^{h'}e)/2$; at $h=0$, $e=1$, $f=0$, swap the two paths first. Exact rational masses (Python `Fraction` is too slow, so masses are dyadic integers scaled by $2^n$, held as Python ints). States with $h>40$ or $|z|>2^{40}$ move to an *undecided* bin and are never counted as visits or fusions, so the M2 bounds stay rigorous. Lengths up to 400, within 30 minutes; report $V_\pm,F_\pm$ by $n$. **Check:** at $n\le26$ the values must equal M2's exactly. Program: [chain.py](chain.py).
+
+**M3 result (21:35).** [M3.out](M3.out). Killed by the sandbox for lack of memory after $n=30$ (1.7 million states); it never reached $a=-1$. Its $a=+1$ lines agree with M2 exactly at every $n\le26$.
+
+## Run M4 — recorded 2026-12-29 21:36, before it started
+
+M3's program, with the cut tightened to $h>16$ or $|z|>2^{14}$ (undecided). Lengths up to 400, 13 minutes per sign. Same rigour: truncated mass is only ever counted as undecided. Program: [chain.py](chain.py), with `HMAX = 16` and `ZMAX = 1 << 14` (the only change).
