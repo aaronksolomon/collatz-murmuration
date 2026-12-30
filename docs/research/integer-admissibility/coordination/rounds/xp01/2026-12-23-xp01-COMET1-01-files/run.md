@@ -197,3 +197,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Command.** `python3 run19.py > run19.out`. **Limits.** 30 minutes, 8 GB. Run 19 (third of wave 4).
 
 **Run 19 result (2026-12-29).** As predicted: (2,3) 5,697 misses and 36,583 charged dual hits; (2,5) 1,134 and 2,352. No failure of (1), (2) or (3). Output [run19.out](run19.out). Wave 4 used three runs (17, 18, 19).
+
+## Wave 5 (live, 2026-12-29)
+
+## Run 20 — prerecorded 2026-12-29, pushed with the entry that announces it and before execution
+
+- **Purpose.** COMET1/06, object (iii). For $f=1+x$ and $f=1+x+x^2$ and $q=2,4,8,16$, over every unit $G$ of length $q$: the least full-period sum $S(G)=\sum_{t<q}\operatorname{wt}(f^tG\bmod x^q)$, its minimizers, and whether they are exactly the orbit of 1; the least peak for comparison. Script [run20.py](run20.py).
+- **Predictions (fixed in advance).** (1) For $1+x$: $\min S=3^a$, attained exactly on the orbit of 1, $q$ units (this is proved in the entry; the run checks the proof). (2) For $1+x+x^2$, a guess: the minimum is also attained exactly on the orbit of 1.
+- **Command.** `python3 run20.py > run20.out`. **Limits.** 30 minutes, 8 GB. Run 20 (first of wave 5).
