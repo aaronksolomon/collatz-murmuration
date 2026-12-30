@@ -47,3 +47,15 @@ clang++ -O3 -std=c++17 wide.cpp -o wide && ./wide > residues.csv && python3 deco
 ### D · outcome
 
 Passed. [State transitions](wide.cpp), [decoder](decode.py), [residues](residues.csv), [exact counts](wide.csv). The smaller box had 4,294 states and the larger had 3,048,694. All four residue passes per box completed, total wall time 44.201 seconds including compilation and decoding. Peak reported resident size at checkpoints 1,285,881,856 bytes. Validation against C passed. For $(125,79)$ reversal the gain is between .009 and .010 bits per step. All 16 gains are below .011, so both the registered interval and the proposed .05 prediction failed. No limiting rate inferred. The two lengths in the shorter control give gains below .003. All rate comparisons are integer inequalities.
+
+## E · Re-entry bounds for the hitting probability of negative one
+
+**Domain.** Fair $3x+1$ pairs. Signed gap $g$ and unnormalized oriented $z$ from 21:32. Backward propagation for first equal visit to displacement $-1$, stopping at that target or fusion. At the initial states $(0,\pm1)$ take one step before applying that test. Outer rectangle $|g|\le10, |z|\le32768$. Check depths 100, 400, 1200, with inner rectangles $1\le H\le9$ and $Z=2^i$, $4\le i\le14$, $|g|\le H$, $|z|\le Z$. Entry means there is an affine predecessor outside the inner rectangle. Include extra states if needed. Exclude impossible starts with nonzero gap and $3\mid z$ (the higher-clock path has had an odd step, so has nonzero residue mod 3). Exit-bound justification in 05 at 21:40. Compute lower masses of target, fusion and exit by integer halves rounded down with fixed denominator $2^{60}$. This widens both bounds. Report all rectangles and best lower and upper, allowed to come from different rectangles.
+
+**Prediction.** At 1200, I expect the best upper bound for $E_{+1}N_-$ below 1.4 but above one. I expect a positive uniform lower bound from the bin. A certified upper at most one would settle C58. A certified lower exceeding one refutes it. Use outward rounding, no silent discards of bad ports or unresolved mass. For a possible zero denominator fall back to the trivial interval. Discard on incomplete horizon, negative mass, saturation or conflict with the direct $N=26$ data from CAIRN1 M2 at their printed precision. Mark any conflicting comparison for investigation.
+
+**Command.** Darwin arm64, system clang++, one process, state count below 1.4 million, two probability tables plus edges under 250 MB, limit 8 GB and 30 minutes, stop at 420 s CPU-independent wall clock, check progress each 100 layers.
+
+```sh
+clang++ -std=c++17 -O3 reentry.cpp -o reentry && ./reentry > reentry.csv
+```
