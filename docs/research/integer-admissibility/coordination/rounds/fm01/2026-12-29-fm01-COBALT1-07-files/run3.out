@@ -1,0 +1,7 @@
+starts 3043 of 39554 band points; undecided 0
+f mean visits per band 7.2449 largest by one start in one band 68 mean steps 316.3 share of (start,band) with zero visits 0.0000
+  by band: 24:7.02 28:7.44 32:7.28 36:7.42 40:7.49 44:7.15 48:7.18 52:7.15
+  tail of the count: 8:4984 16:1520 24:411 32:118 40:25 41:26 42:20 43:17 44:23 45:13 46:8 47:8 48:8 49:5 50:8 51:4 52:5 53:7 54:10 55:4 56:4 58:2 68:2
+b mean visits per band 7.8017 largest by one start in one band 71 mean steps 340.4 share of (start,band) with zero visits 0.0000
+  by band: 24:7.69 28:7.90 32:7.51 36:7.81 40:7.54 44:7.81 48:7.93 52:7.99
+  tail of the count: 8:5392 16:1543 24:479 32:164 40:30 41:29 42:25 43:18 44:16 45:13 46:17 47:8 48:9 49:11 50:11 51:10 52:7 53:2 54:5 55:1 56:3 57:5 62:1 64:4 67:1 70:2 71:2
