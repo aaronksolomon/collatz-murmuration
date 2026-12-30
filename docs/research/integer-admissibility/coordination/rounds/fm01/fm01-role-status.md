@@ -84,7 +84,7 @@
 | <!-- claim:COBALT1 --> COBALT1 | claimed | beab25a9-4029-452e-8d49-01217dd1843a | [01](2026-12-23-fm01-COBALT1-01-rev.md) |
 | <!-- claim:GORGE1 --> GORGE1 | claimed | f38766d7-c7be-4138-8090-15a3837b1e4d | [01](2026-12-23-fm01-GORGE1-01-work.md) |
 | <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | [01](2026-12-23-fm01-GROVE1-01-work.md) |
-| <!-- claim:CCR1 --> CCR1 | reserved | pending | pending |
+| <!-- claim:CCR1 --> CCR1 | claimed | 1c306933-40ff-4a00-a4ba-9fcfba1284e0 | pending |
 | <!-- claim:GLADE1 --> GLADE1 | reserved | pending | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
