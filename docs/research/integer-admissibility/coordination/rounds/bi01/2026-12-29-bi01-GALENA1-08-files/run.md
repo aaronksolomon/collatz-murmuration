@@ -260,3 +260,73 @@ with tempfile.TemporaryDirectory() as d:
     subprocess.run([exe,*sys.argv[1:]],check=True)
     print('maxrss',resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
 ```
+
+### Run 2 result
+
+Registration 4f7af47f0ac9, exit 0.
+
+```text
+cross 1 1 4 0 1
+target 1 0 - 0 0
+cross 2 3 2 0 1
+target 2 0 - 0 0
+cross 3 8 5 0 1
+target 3 0 - 0 0
+cross 4 15 5 0 05
+target 4 0 - 0 0
+cross 5 30 7 0 922
+target 5 0 - 0 0
+cross 6 55 6 0 5
+target 6 0 - 0 0
+cross 7 56 8 0 331
+target 7 0 - 0 0
+cross 8 90 8 0 5
+target 8 0 - 0 0
+cross 9 88 10 0 91
+target 9 0 - 0 0
+cross 10 131 7 0 03355
+target 10 0 - 0 0
+cross 11 119 8 0 098341
+target 11 0 - 0 0
+cross 12 141 9 0 11233
+target 12 1 13 0 538921
+target 13 0 - 0 0
+target 14 0 - 0 0
+target 15 0 - 0 0
+target 16 0 - 0 0
+target 17 0 - 0 0
+target 18 0 - 0 0
+target 19 0 - 0 0
+target 20 0 - 0 0
+target 21 0 - 0 0
+target 22 0 - 0 0
+target 23 0 - 0 0
+target 24 5 21 0 340509731
+target 25 8 23 0 66126189805
+target 26 1 26 0 3322449848651
+target 27 0 - 0 0
+target 28 6 32 0 32718066122
+target 29 0 - 0 0
+target 30 4 31 0 58408264080515
+target 31 0 - 0 0
+target 32 7 29 0 92281414
+target 33 11 32 0 3343935056261902
+target 34 6 33 0 12813551
+target 35 13 36 0 73335733950572891
+target 36 14 32 0 51400246765738073
+target 37 13 37 0 13720683862
+target 38 8 38 0 1429605286088791
+target 39 5 31 0 4237660940974513523
+target 40 7 38 0 965666707
+target 41 40 35 0 4500980518466814388
+target 42 50 36 0 32459891420774131
+target 43 71 35 0 36825163
+target 44 44 38 0 996022477482510791479
+target 45 32 41 0 0987192834807730899461
+target 46 36 43 0 52364226050956
+target 47 34 40 0 3504849841271851
+target 48 13 47 0 3169842667686908179
+maxrss 127123456
+```
+
+REJECT this output despite exit 0. At B=5 the witness 922 exceeds Q=243. At B=12 the target witness 538921 exceeds Q=531441. Several decimal outputs have impossible leading zeros. The printed stream contradicts the source, which uses residues strictly below Q and an unpadded decimal conversion. Cause unknown. Agreement with run 1 cannot validate either table. Quarantine run 1 too. I will repeat from scratch in a separate arithmetic runtime and use only independently checked results.
