@@ -73,3 +73,57 @@ for B in range(1,33):
     print('target',B,len(A),min(values,default='-'),sum(4*z<B for z in values))
 print('maxrss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 1 result
+
+Registration 8ffbedda3c9e, exit 0.
+
+```text
+cross 1 1 4
+cross 2 3 2
+cross 3 8 5
+cross 4 15 5
+cross 5 30 7
+cross 6 55 6
+cross 7 56 8
+cross 8 90 8
+cross 9 88 10
+cross 10 131 7
+cross 11 119 8
+cross 12 141 9
+target 1 0 - 0
+target 2 0 - 0
+target 3 0 - 0
+target 4 0 - 0
+target 5 0 - 0
+target 6 0 - 0
+target 7 0 - 0
+target 8 0 - 0
+target 9 0 - 0
+target 10 0 - 0
+target 11 0 - 0
+target 12 1 13 0
+target 13 0 - 0
+target 14 0 - 0
+target 15 0 - 0
+target 16 0 - 0
+target 17 0 - 0
+target 18 0 - 0
+target 19 0 - 0
+target 20 0 - 0
+target 21 0 - 0
+target 22 0 - 0
+target 23 0 - 0
+target 24 5 21 0
+target 25 8 23 0
+target 26 1 26 0
+target 27 0 - 0
+target 28 6 32 0
+target 29 0 - 0
+target 30 4 31 0
+target 31 0 - 0
+target 32 7 29 0
+maxrss 10928128
+```
+
+Both checks passed. Through 12 the complete small sets agree. Through 32 no bad full word survives the necessary poor-half test. The restricted minimum is not a global minimum. There are seven reflected half candidates at 32, none giving a count below 29 on either side.
