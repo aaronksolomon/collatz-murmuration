@@ -88,6 +88,10 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 Run 5 is still running and phase two begins at 21:45. Run 6 is therefore executed now on the least line so far, **run 4, first line** ($d=20$, $K=64$, $q=4096$, maximum 1844 first at $t=1408$): `python3 run6.py run4.out "d=20 K=64"`. Predictions and rule unchanged. If run 5 ends with a lower line, that line is checked by the same program as run 8, recorded separately before it runs.
 
+## Run 8 · second implementation for run 5's best line (recorded before execution)
+
+Run 5 ended with a line below run 4's: $d=20$, $K=128$, $q=8192$, start 2, maximum 3681 first at $t=256$ (fraction $0.44934$). By the rule of run 6 it is checked by the same program: `python3 run6.py run5.out BEST`. **Predictions.** 8a. Maximum 3681, first at $t=256=2K$, period closed. 8b. The other two routes agree. **Rule.** As run 6. This is the eighth and last run of the wave.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
@@ -137,3 +141,28 @@ Run 5 is still running and phase two begins at 21:45. Run 6 is therefore execute
 **7a fails:** no line is below $0.4502q$; the best is $0.46930$. **7b holds. 7c is void.** One start per line, so by the rule this does not show that length 128 cannot improve on length 64; it shows that this search, at this effort, did not.
 
 **Run 6** (seconds, after commit `0e7c9856`; output [run6.out](run6.out); program unchanged; applied to run 4's first line as amended). Unit; period closed; maximum 1844, first at $t=1408=22K$; 4 rows at the maximum; largest critical row 1844; largest row off the critical times 1840; critical rows equal the sums of word weights; rows 1408, 64, 197, 2110, 4033, 5 agree by the submask route; the AND of all words is `6135f` and the OR is `fffffffffff6135f`, so the common coefficients are exactly $0..19$. **6a and 6b hold.**
+
+**Run 5** (about 20 min, after commit `b9e4dea1`; output [run5.out](run5.out); program unchanged; period checks pass).
+
+| $d$ | $K$ | $q$ | Start | Least critical maximum | Best exact maximum | Fraction | Common low word |
+|---|---|---|---|---|---|---|---|
+| 18 | 128 | 8192 | 0 | 3521 ($0.4298q$) | 3709 | 0.45276 | `1135f` |
+| 18 | 128 | 8192 | 1 | 3671 ($0.4481q$) | 3737 | 0.45618 | `135f` |
+| 18 | 128 | 8192 | 2 | 3523 ($0.4301q$) | 3699 | 0.45154 | `1135f` |
+| 18 | 256 | 16384 | 0 | 7539 ($0.4601q$) | 7539 | 0.46014 | `2135f` |
+| 18 | 256 | 16384 | 1 | 7506 ($0.4581q$) | 7506 | 0.45813 | `1135f` |
+| 18 | 256 | 16384 | 2 | 7480 ($0.4565q$) | 7480 | 0.45654 | `1135f` |
+| 20 | 128 | 8192 | 0 | 3750 ($0.4578q$) | 3750 | 0.45776 | `135f` |
+| 20 | 128 | 8192 | 1 | 3697 ($0.4513q$) | 3700 | 0.45166 | `2135f` |
+| 20 | 128 | 8192 | 2 | 3681 ($0.4493q$) | 3681 | **0.44934** | `6135f` |
+| 20 | 256 | 16384 | 0 | 7584 ($0.4629q$) | 7584 | 0.46289 | `6135f` |
+| 20 | 256 | 16384 | 1 | 7783 ($0.4750q$) | 7783 | 0.47504 | `135f` |
+| 20 | 256 | 16384 | 2 | 7629 ($0.4656q$) | 7629 | 0.46564 | `6135f` |
+| 22 | 128 | 8192 | 0 | 3769 ($0.4601q$) | 3769 | 0.46008 | `39135f` |
+| 22 | 128 | 8192 | 1 | 3764 ($0.4595q$) | 3764 | 0.45947 | `26135f` |
+| 22 | 128 | 8192 | 2 | 3740 ($0.4565q$) | 3740 | 0.45654 | `16135f` |
+| 22 | 256 | 16384 | 0 | 7820 ($0.4773q$) | 7820 | 0.47729 | `16135f` |
+| 22 | 256 | 16384 | 1 | 7775 ($0.4745q$) | 7775 | 0.47455 | `30135f` |
+| 22 | 256 | 16384 | 2 | 7737 ($0.4722q$) | 7737 | 0.47223 | `39135f` |
+
+**5a holds, narrowly:** one line of eighteen is below $0.45020q$, namely $3681/8192=0.44934$ at $d=20$, $K=128$, start 2. **5b holds.** The spread between starts at one setting ($0.4493$ to $0.4578$ at $d=20$, $K=128$) is as large as the spread between settings, so these runs locate the best common length at about 18 to 20 of 64 and do not resolve the third decimal.
