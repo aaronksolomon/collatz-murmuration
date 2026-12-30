@@ -59,3 +59,7 @@ Passed. [State transitions](wide.cpp), [decoder](decode.py), [residues](residues
 ```sh
 clang++ -std=c++17 -O3 reentry.cpp -o reentry && ./reentry > reentry.csv
 ```
+
+### E · outcome
+
+[Source](reentry.cpp) and [table](reentry.csv). The 26-step compatibility inequalities passed, along with mass, bounds and horizon checks. Total wall 4.076 s, peak reported resident memory 78,872,576 bytes. At depth 1200 the lower and upper bin values rounded outward in billionths are 574307077 and 787274578. The row with $H=8,Z=8192$ suffices by itself. The resulting interval for C58 is $[1.038454172,1.339229845]$. Both predeclared expectations held, and the lower exceeds one. The 400-step lower is already above one. All bounds are candidate evidence. The extremes among inner boxes bound the same exterior probability, so simultaneous use is valid.
