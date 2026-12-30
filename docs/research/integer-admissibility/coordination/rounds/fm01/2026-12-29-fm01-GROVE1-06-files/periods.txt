@@ -1,0 +1,15 @@
+q 2 f 3 orbits 1 min 2 optimal 1 witness 1
+q 2 f 7 orbits 1 min 2 optimal 1 witness 1
+triple translates 0 RSS bytes 1671168
+q 4 f 3 orbits 2 min 3 optimal 1 witness 9
+q 4 f 7 orbits 2 min 3 optimal 1 witness 1
+triple translates 9 RSS bytes 1671168
+q 8 f 3 orbits 16 min 6 optimal 8 witness e9
+q 8 f 7 orbits 16 min 5 optimal 2 witness c1
+triple translates 63 RSS bytes 1671168
+q 16 f 3 orbits 2048 min 10 optimal 7 witness fae1
+q 16 f 7 orbits 2048 min 9 optimal 8 witness f6a1
+triple translates 315 RSS bytes 1671168
+q 32 f 3 orbits 67108864 min 18 optimal 36 witness f9ca5e21
+q 32 f 7 orbits 67108864 min 17 optimal 176 witness fcf2c0c1
+triple translates 1395 RSS bytes 1671168
