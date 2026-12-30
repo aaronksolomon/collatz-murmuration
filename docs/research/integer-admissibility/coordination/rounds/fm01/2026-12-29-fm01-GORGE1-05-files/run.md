@@ -1,0 +1,7 @@
+# GORGE1/05 · FM01 wave 6 · exact run record
+
+## A · A lower certificate for one integer quotient
+
+- **Domain and predicate.** Positive shortcut $3x+1$, pairs $(x,x+1)$ with equal weights and final displacement $+1$ or $-1$. Count by length $0$ to $125$ and weight with the state recurrence in 05 at 21:30. Retain paths with $|g|\le6$, $|z|\le512$ at every step. Fused states may be dropped. Compare at lengths 124 and 125, weights 78 and 79, both signs. These are bounded lower counts. Emit also small rows through 12 with a direct residue check, and selected intermediate rows.
+- **Prediction and decisions before run.** I predict all eight counts exceed $2^{(4/5)n}$. The weaker certificate threshold $2^{(3/5)n}$ in all eight already excludes the uniform full-volume method at large length. Check by fifth powers or integer ceilings as appropriate. A missed threshold is a failure of that test only. Do not extrapolate a limiting rate. Discard the certificate on any invariant or validation failure, timeout or incomplete target rows.
+- **Command.** In the matching files directory on Darwin arm64 with system clang++, `clang++ -O3 -std=c++17 blocks.cpp -o blocks && ./blocks > blocks.csv`. One process, fixed arrays below 100 MiB, unsigned 128-bit counts (all prefixes together at most $2^{125}$), 30 minutes wall and 8 GB maximum with earlier stop at 1,650 seconds. Check progress by length, no resume needed. No external computation.
