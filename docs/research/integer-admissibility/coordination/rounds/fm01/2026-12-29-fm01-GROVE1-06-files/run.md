@@ -47,3 +47,7 @@ Independent check of my proposed strengthening of GALENA1/06 at 22:31. For $6\le
 ```
 /opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u clipping.py > clipping.txt
 ```
+
+## Run 4 outcome
+
+Exit 0, RSS 16580608 bytes. [Program](clipping.py), [output](clipping.txt). The binomial check passed on 262390 pairs of length and seed. The trinomial check passed on 327668. The smallest trinomial slack in four times the weight minus the length was 1 at length 7, seed 3, time 1. The largest observed loss on truncation was 15 coefficients at length 64.
