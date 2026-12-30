@@ -38,6 +38,18 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** As runs 1 and 2. Whichever of runs 2 and 3 gives the lower exact fraction is the seed I ask a partner to check. No change after a result.
 
+## Run 4 · common low parts of length 20, 24, 28 (recorded before execution)
+
+**Question.** Run 2 (16 common of 64) has critical rows near $0.42q$ and the maximum at $v=K-2^a$ near $0.46q$. Run 3 (32 common) could not bring the critical rows below $0.492q$. Is there a length between where the two meet lower than $0.4597q$?
+
+**Scope.** Control, $y=1+x$, exact integers.
+
+**Program.** [run4.c](run4.c): run3.c with the common part on coefficients $0..d-1$ for $d=20,24,28$ and $K=64,128$; generator state $20261229\cdot149+K+1000d$. `gcc -O3 -march=native -o run4 run4.c -lm`, `./run4`, one thread, cap 30 minutes.
+
+**Predictions.** 4a. The least critical maximum rises with $d$. 4b. Some $(d,K)$ gives an exact maximum below $0.45972q$ (about three in five). 4c. None below $0.42q$.
+
+**Rule.** As before. The best exact fraction over runs 2 and 4 is the seed offered for a partner's check.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
@@ -59,3 +71,5 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 | 128 | 8192 | 602, 593 | 3431 ($0.419q$) | **3766** | 0.45972 | $t=3710$: $u=28$, $v=K-2$ |
 
 **2a, 2b, 2c hold.** The critical rows fall to about $0.42q$ and stop mattering: in all three cases the maximum is at a row $v=K-2^a$, where the common low part contributes half its weight and every varying coordinate about half. Best: $M(8192)\le3766$, fraction $0.45972$.
+
+**Run 3** (under a minute, after commit `5e54578a`; output [run3.out](run3.out); program unchanged). No success at any $K$: with 32 common coefficients (the 16 of `135f` and 16 searched) the critical sums were never brought below $31.5K$, in 6 rounds of $2\cdot10^6$ moves each for $K=32,64,128$. **3a holds trivially, 3b fails, 3c is void.** By the rule this is not a statement of absence; it is one random start per $K$.
