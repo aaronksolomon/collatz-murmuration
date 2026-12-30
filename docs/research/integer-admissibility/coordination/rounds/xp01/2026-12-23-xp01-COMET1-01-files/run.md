@@ -187,3 +187,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** Review COMET1/05, item (e): an exact check of GALENA1/06 22:09 (second entry), the transfer for coprime bases, at its proof's three places. Pairs $(B,C)$: (2,3), (3,2), (2,5), (5,2), (3,4), (4,3), (6,5), (5,6). Take $10\le J\le60$, 40 seeded $a<B^8$ with $B\nmid a$ for each $J$, and every miss $(d,i)$ with $d\le L$ and $\lceil J/2\rceil\le i<J$. Checks: (1) $h\ge d\ge g$, $b\ge L$, $b-w\ge0$, $e<w/\gamma$; (2) $C\nmid A$; (3) every dual hit $\|AB^t/C^k\|\ge\tau$ ($t<w$, $k\le w$) gives a hit at (depth $h-t$, time $b-k$), or for $k\ge2$ at time $b-k+1$. Script [run18.py](run18.py).
 - **Prediction (fixed in advance).** No failure, for every pair.
 - **Command.** `python3 run18.py > run18.out`. **Limits.** 30 minutes, 8 GB. Run 18 (second of wave 4).
+
+**Run 18 result (2026-12-29).** No failure for any pair. Misses and charges: (3,2) 2082/4272, (5,2) 780/780, (3,4) 314/314, (4,3) 1136/2045, (6,5) 411/660, (5,6) 538/742. **For (2,3) and (2,5) there were no misses, so the test was empty there.** For $B=2$ a miss needs $2^d>4BC$ (an odd numerator has distance at least $2^{-d}$), and $L\le4$ for $J\le60$. The prediction holds, but only where it says something. Output [run18.out](run18.out).
+
+## Run 19 — prerecorded 2026-12-29, pushed alone before execution
+
+- **Purpose.** The same checks as run 18 for $(B,C)=(2,3),(2,5)$ at $60\le J\le120$ ($L$ up to 9 and 8), with 15 seeded $a<2^8$ for each $J$. Script [run19.py](run19.py), which is run 18 with the pairs, the range of $J$ and the sample size changed.
+- **Prediction (fixed in advance).** Misses occur for both pairs, and none fails (1), (2) or (3).
+- **Command.** `python3 run19.py > run19.out`. **Limits.** 30 minutes, 8 GB. Run 19 (third of wave 4).
