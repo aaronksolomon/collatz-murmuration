@@ -72,3 +72,9 @@ At horizon 1200, with 162,224 port states:
 **Limits.** 5 minutes, 2 GB. Script `q3.py`.
 
 **Discard rule.** None.
+
+## Q3 · outcome, appended 21:47
+
+**Ran** 21:47:28 to 21:47:29, exit 0. Output: [Q3.out](Q3.out); script: [q3.py](q3.py).
+
+From both starts, at $n=10,20,26$, $V$, $F$ and the open mass equal M2's six-decimal values exactly. M2 (`escape.py`) enumerates the actual integers $x\in[2^{26},2^{27})$ under the shortcut map, so this is a direct check of the chain's semantics.
