@@ -47,3 +47,9 @@ node verify.cjs control run1.out@1 run1.out@2 run1.out@3 > small.jsonl
 ```
 
 **Predictions.** All three exact periods $q=64K$ for $K=8,16,32$, maxima 249, 489, 968 first at 246, 462, 640 respectively. In particular $249<252=63q/128$ at 512. Predict **full row rank at every phase and every full-length dyadic cut with $k\le q/k$** at $q=512$ (finest $k=16$). One deficient phase there defeats the rank target. For each of the larger two lengths predict failure at $k=32$ at every phase by the common word bound at 21:38. No ranking across offsets, no arbitrary non-dyadic lengths, no conclusion on an unbounded sequence. Control predictions as before.
+
+## Run 2 · complete
+
+2026-12-29T21:40:20-08:00 start and finish to the second, plan 256476c4. Same V8 and source as run 1. One execution, no retries, no discards or failed checks. [All 11 events](small.jsonl) at 6c3f0fab, four starts, three intermediate counts, four completions, 3840 rows plus four returns and 3836 representative rank phases across 38 cuts. All predictions hold.
+
+The control replicated. At 512 the unique maximum is 249 at 246, critical peak 230 at 128 first. Rank equals $\min(k,r)$ at every cut and phase, including 16 at the $16\times32$ cut and 16 at the $32\times16$ cut. At 1024 and 2048 the maxima are 489 first at 462 and 968 first at 640 respectively. Both negative controls have rank 26 at every phase for $k=32$, despite full rank for $k\le16$. This settles the single-length test with full-length origin-aligned cuts.
