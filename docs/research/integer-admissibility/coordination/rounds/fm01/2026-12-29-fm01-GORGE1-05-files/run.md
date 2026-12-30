@@ -17,3 +17,15 @@ Same domain, predictions, thresholds, box, timeout and ceiling as A. Exact Pytho
 ```sh
 python3 blocks.py > certificate.csv && clang++ -O0 -std=c++17 diagnose.cpp -o diagnose && ./diagnose > check.csv
 ```
+
+### B · outcome
+
+Discarded. Python's full state check stopped at depth 1 after 0.053 s, exposing the algebra error in the live entry of 21:30. No diagnostic C++ program ran in B. At $g=0,z=1$, the first-step states are $(1,2)$ and $(-1,1)$, contradicting the minimum-increment formula. Source of the failed Python run retained as `blocks.py`. Diagnostic variant was never run.
+
+## C · Corrected maximum transition
+
+Same predictions, thresholds, environment, resource limits, direct checks, domain and stopping rules as B and A. Change only the coefficient on the affine state to the maximum increment in both programs (05 at 21:32), retaining the minimum increment in the count. Python compares all states at all lengths through 12 and both implementations must agree exactly on all emitted rows, otherwise discard. C++ uses A's assertions again. The two implementations share the recurrence and author. Command
+
+```sh
+python3 verified.py > verified.csv && clang++ -O3 -std=c++17 verified.cpp -o verified && ./verified > second.csv && cmp verified.csv second.csv
+```
