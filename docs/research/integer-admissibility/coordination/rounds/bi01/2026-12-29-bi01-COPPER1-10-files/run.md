@@ -50,6 +50,18 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** As before. The best exact fraction over runs 2 and 4 is the seed offered for a partner's check.
 
+## Run 5 · three starts at $d=18,20,22$ and larger $K$ (recorded before execution)
+
+**Question.** Run 4's best is at $d=20$ and depends on the common word found. Three starts each at $d=18,20,22$ and $K=128,256$.
+
+**Scope.** Control, $y=1+x$, exact integers.
+
+**Program.** [run5.c](run5.c): run4.c with those loops, generator state $20261229\cdot151+K+1000d+7919\,\mathrm{rep}$, summary lines, and the words of the best state overall printed at the end. `gcc -O3 -march=native -o run5 run5.c -lm`, `./run5`, one thread, cap 30 minutes (lines printed before the cap are the outcome).
+
+**Predictions.** 5a. Some line is below $0.45020q$ (three in five). 5b. None is below $0.43q$.
+
+**Rule.** As before. The best seed over runs 2, 4 and 5 goes to a second program of mine and to a partner.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
@@ -73,3 +85,15 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 **2a, 2b, 2c hold.** The critical rows fall to about $0.42q$ and stop mattering: in all three cases the maximum is at a row $v=K-2^a$, where the common low part contributes half its weight and every varying coordinate about half. Best: $M(8192)\le3766$, fraction $0.45972$.
 
 **Run 3** (under a minute, after commit `5e54578a`; output [run3.out](run3.out); program unchanged). No success at any $K$: with 32 common coefficients (the 16 of `135f` and 16 searched) the critical sums were never brought below $31.5K$, in 6 rounds of $2\cdot10^6$ moves each for $K=32,64,128$. **3a holds trivially, 3b fails, 3c is void.** By the rule this is not a statement of absence; it is one random start per $K$.
+
+**Run 4** (about 2 min, after commit `e364464b`; output [run4.out](run4.out); program unchanged; period checks pass).
+
+| $d$ | $K$ | $q$ | Least critical maximum | Best exact maximum over all rows | Fraction | Common low word |
+|---|---|---|---|---|---|---|
+| 20 | 64 | 4096 | 1838 ($0.4487q$) | **1844** | **0.45020** | `6135f` |
+| 20 | 128 | 8192 | 3783 ($0.4618q$) | 3783 | 0.46179 | `f135f` |
+| 24 | 64 | 4096 | 1929 ($0.4709q$) | 1929 | 0.47095 | `c1135f` |
+| 24 | 128 | 8192 | 3854 ($0.4705q$) | 3854 | 0.47046 | `26135f` |
+| 28 | 64, 128 | | no success | | | |
+
+**4a holds** (the critical maximum rises with $d$: $0.42$, $0.45$ to $0.46$, $0.47$, none below $0.492$ at $d=16,20,24,28$). **4b holds:** $1844/4096=0.45020$ at $d=20$, $K=64$. **4c holds.** In every successful case here the exact maximum is a critical row: with more common coefficients the rows $v=K-2^a$ are no longer the obstacle. The two $d=20$ lines differ by the common word the search settled on, so the result depends on that word.
