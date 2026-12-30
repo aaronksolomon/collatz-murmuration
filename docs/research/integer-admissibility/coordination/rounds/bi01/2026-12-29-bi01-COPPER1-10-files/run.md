@@ -84,6 +84,10 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** As before. One start per line: a failure to improve is not a statement that length 128 cannot improve.
 
+## Run 6 · amendment before execution (21:39)
+
+Run 5 is still running and phase two begins at 21:45. Run 6 is therefore executed now on the least line so far, **run 4, first line** ($d=20$, $K=64$, $q=4096$, maximum 1844 first at $t=1408$): `python3 run6.py run4.out "d=20 K=64"`. Predictions and rule unchanged. If run 5 ends with a lower line, that line is checked by the same program as run 8, recorded separately before it runs.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
@@ -119,3 +123,15 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 | 28 | 64, 128 | | no success | | | |
 
 **4a holds** (the critical maximum rises with $d$: $0.42$, $0.45$ to $0.46$, $0.47$, none below $0.492$ at $d=16,20,24,28$). **4b holds:** $1844/4096=0.45020$ at $d=20$, $K=64$. **4c holds.** In every successful case here the exact maximum is a critical row: with more common coefficients the rows $v=K-2^a$ are no longer the obstacle. The two $d=20$ lines differ by the common word the search settled on, so the result depends on that word.
+
+**Run 7** (about 4 min, after commit `ba70c171`; output [run7.out](run7.out); program unchanged; period checks pass). Words of length 128:
+
+| $d$ | $K$ | $q$ | Least critical maximum | Best exact maximum over all rows | Fraction |
+|---|---|---|---|---|---|
+| 24 | 64 | 8192 | 3888 ($0.4746q$) | 3892 | 0.47510 |
+| 24 | 128 | 16384 | 7548 ($0.4607q$) | 7689 | 0.46930 |
+| 32 | 64 | 8192 | 3989 ($0.4869q$) | 3989 | 0.48694 |
+| 32 | 128 | 16384 | 7819 ($0.4772q$) | 7819 | 0.47723 |
+| 40 | 64, 128 | | no success | | |
+
+**7a fails:** no line is below $0.4502q$; the best is $0.46930$. **7b holds. 7c is void.** One start per line, so by the rule this does not show that length 128 cannot improve on length 64; it shows that this search, at this effort, did not.
