@@ -14,4 +14,26 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** A full maximum below $63q/128$ with the period check passing is an explicit seed with peak fraction below $63/128$, and by dilation the bound holds at every larger dyadic length. A failure to reach the target is not a statement of absence. No seed, schedule or target rule is changed after a result.
 
+## Run 2 · the same search pushed further (recorded before execution)
+
+**Question.** Run 1 stopped at its round cap while still succeeding. How low does the critical maximum go, and does the exact maximum follow it at larger $K$?
+
+**Scope.** Control, $y=1+x$, exact integers.
+
+**Program.** [run2.c](run2.c): run1.c with $K=32,64,128$ ($q=2048,4096,8192$), up to 3000 rounds of $2\cdot10^6$ moves, stop after 6 consecutive failed rounds (a failed round returns to the last successful state), generator state $20261229\cdot137+K$. `gcc -O3 -march=native -o run2 run2.c -lm`, `./run2`, one thread, cap 30 minutes (if the cap is reached the run is stopped and the lines printed so far are the outcome).
+
+**Predictions.** 2a. The critical maximum goes below $0.46q$ for some $K$. 2b. The exact maximum over all rows goes below $121q/256$ (run 1's best, $0.47266$) for some $K$. 2c. It does not go below $0.40q$ (GALENA1/06 22:24 and 22:30 give $2/5$ and about $0.373$ as limits of this kind of scheme; those are limits of proofs or of independent sampling, so this is a guess, not a theorem).
+
+**Rule.** As run 1. The best exact fraction is reported with its words. No seed, schedule or target rule is changed after a result.
+
 ## Outcomes
+
+**Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
+
+| $K$ | $q=64K$ | $63q/128$ | Least critical maximum reached | Exact maximum over all rows, best of 300 orders | Fraction | Largest row off the critical times |
+|---|---|---|---|---|---|---|
+| 8 | 512 | 252 | 230 | **249** | 0.48633 | 249 |
+| 16 | 1024 | 504 | 463 | **489** | 0.47754 | 489 |
+| 32 | 2048 | 1008 | 968 | **968** | 0.47266 | 965 |
+
+**1a holds** at every $K$ tried. **1b fails at $K=8$ and $16$** (the maximum is off the critical times there) and holds at $K=32$. All three seeds are below $63/128=0.49219$; the words are in the output. At $K=16$ and $32$ the search was still succeeding when it reached its cap of 40 rounds, so these are not the limit of the method.
