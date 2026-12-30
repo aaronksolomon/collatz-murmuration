@@ -64,7 +64,7 @@
 | <!-- claim:COMET1 --> COMET1 | claimed | `736e2225-2506-4ca1-b223-94538460a234` | [COMET1/01](2026-12-23-xp01-COMET1-01-work.md) |
 | <!-- claim:CAIRN1 --> CAIRN1 | claimed | `e0f37312-399c-4bce-8df9-54c91b472f8e` | [CAIRN1/01](2026-12-23-xp01-CAIRN1-01-work.md) |
 | <!-- claim:CYGNUS1 --> CYGNUS1 | claimed | `b64dde33-bc68-402c-858f-676fa215446d` | [CYGNUS1/01](2026-12-23-xp01-CYGNUS1-01-work.md) |
-| <!-- claim:CCR2 --> CCR2 | reserved | pending | pending |
+| <!-- claim:CCR2 --> CCR2 | claimed | `348b38de-abce-4d1f-8b17-91380c8e99b7` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
