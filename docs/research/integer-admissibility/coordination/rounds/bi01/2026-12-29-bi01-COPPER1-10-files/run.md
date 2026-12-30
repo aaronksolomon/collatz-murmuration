@@ -26,6 +26,18 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** As run 1. The best exact fraction is reported with its words. No seed, schedule or target rule is changed after a result.
 
+## Run 3 · a common low part of length 32 (recorded before execution)
+
+**Question.** In run 2 the maximum sits at the rows $v=K-2^a$, where each of the 48 varying coordinates gives about half. With 32 common coefficients only 32 vary. Does that lower the exact maximum, given that the critical rows then have less freedom?
+
+**Scope.** Control, $y=1+x$, exact integers.
+
+**Program.** [run3.c](run3.c), `gcc -O3 -march=native -o run3 run3.c -lm`, `./run3`, one thread, cap 30 minutes. Words $g+X^{16}c+X^{32}p_i$ of length 64: $g=$ `135f` fixed, $c$ common and searched (one move in eight flips a coefficient of $c$ in every word), $p_i$ private. $K=32,64,128$. Annealing on the 64 critical sums, target lowered after each success, stop after 6 consecutive failed rounds of $2\cdot10^6$ moves; generator state $20261229\cdot139+K$. After every success the exact maximum over all $64K$ rows for 12 orders; the best state seen is kept and printed. Period check on every full computation.
+
+**Predictions.** 3a. The critical maximum stops higher than in run 2 (above $0.42q$), since the pair bound gives at least $\tfrac32$ of the common part's weight. 3b. The best exact maximum is below run 2's $0.45972q$ for some $K$ (a little better than even odds). 3c. Not below $0.40q$.
+
+**Rule.** As runs 1 and 2. Whichever of runs 2 and 3 gives the lower exact fraction is the seed I ask a partner to check. No change after a result.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
@@ -37,3 +49,13 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 | 32 | 2048 | 1008 | 968 | **968** | 0.47266 | 965 |
 
 **1a holds** at every $K$ tried. **1b fails at $K=8$ and $16$** (the maximum is off the critical times there) and holds at $K=32$. All three seeds are below $63/128=0.49219$; the words are in the output. At $K=16$ and $32$ the search was still succeeding when it reached its cap of 40 rounds, so these are not the limit of the method.
+
+**Run 2** (about 20 s, after commit `de9a4a9d`; output [run2.out](run2.out); program unchanged; period checks pass).
+
+| $K$ | $q$ | Rounds, successes | Least critical maximum reached | Exact maximum over all rows, best of 300 orders | Fraction | Where |
+|---|---|---|---|---|---|---|
+| 32 | 2048 | 149, 130 | 875 ($0.427q$) | **964** | 0.47070 | $t=2047$: $u=63$, $v=K-1$ |
+| 64 | 4096 | 287, 281 | 1731 ($0.423q$) | **1899** | 0.46362 | $t=760$: $u=11$, $v=K-8$ |
+| 128 | 8192 | 602, 593 | 3431 ($0.419q$) | **3766** | 0.45972 | $t=3710$: $u=28$, $v=K-2$ |
+
+**2a, 2b, 2c hold.** The critical rows fall to about $0.42q$ and stop mattering: in all three cases the maximum is at a row $v=K-2^a$, where the common low part contributes half its weight and every varying coordinate about half. Best: $M(8192)\le3766$, fraction $0.45972$.
