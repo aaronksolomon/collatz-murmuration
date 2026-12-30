@@ -135,3 +135,5 @@ Run 5 is still running and phase two begins at 21:45. Run 6 is therefore execute
 | 40 | 64, 128 | | no success | | |
 
 **7a fails:** no line is below $0.4502q$; the best is $0.46930$. **7b holds. 7c is void.** One start per line, so by the rule this does not show that length 128 cannot improve on length 64; it shows that this search, at this effort, did not.
+
+**Run 6** (seconds, after commit `0e7c9856`; output [run6.out](run6.out); program unchanged; applied to run 4's first line as amended). Unit; period closed; maximum 1844, first at $t=1408=22K$; 4 rows at the maximum; largest critical row 1844; largest row off the critical times 1840; critical rows equal the sums of word weights; rows 1408, 64, 197, 2110, 4033, 5 agree by the submask route; the AND of all words is `6135f` and the OR is `fffffffffff6135f`, so the common coefficients are exactly $0..19$. **6a and 6b hold.**

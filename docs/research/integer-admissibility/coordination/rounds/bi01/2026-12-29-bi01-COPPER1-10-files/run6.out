@@ -1,0 +1,8 @@
+line: d=20 K=64 q=4096 | rounds 184, successes 177 | least critica ...
+K = 64 | q = 4096 | unit: 1 | period closed: True
+maximum over all 4096 rows: 1844 | first at t = 1408 = 22*K + 0 | fraction 0.45020 | as a reduced fraction of q: 461/1024
+number of rows at the maximum: 4
+largest critical row (t = uK): 1844 | largest row off the critical times: 1840
+critical rows agree with the sums of word weights: True
+submask route agrees on rows [1408, 64, 197, 2110, 4033, 5] : True
+seed weight: 1843 | common low coefficients (AND of all words, OR of all words): 000000000006135f fffffffffff6135f
