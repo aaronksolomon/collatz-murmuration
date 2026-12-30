@@ -49,3 +49,4 @@ total time 101.1
 ## control crit mu=-conj(beta)^2
   shell R=1: starts 80, periodic 28, escaped 52, undecided 0, non-periodic share 0.6500, new cycles 2, cumulative 2, 2 s
   shell R=2: starts 544, periodic 72, escaped 472, undecided 0, non-periodic share 0.8676, new cycles 0, cumulative 2, 17 s
+  shell R=3: starts 1776, periodic 110, escaped 1666, undecided 0, non-periodic share 0.9381, new cycles 0, cumulative 2, 67 s
