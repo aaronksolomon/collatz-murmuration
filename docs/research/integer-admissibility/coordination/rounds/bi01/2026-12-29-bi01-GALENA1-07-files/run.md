@@ -500,3 +500,49 @@ timeout 1500 python3 /tmp/galena1_bi01_w8_r3.py 10000000000 < /dev/null
 ```
 
 **Precommitted test.** Every possible global minimum of a full native strip past at $s_0\le10^{10}$, relaxing the two initial windows as in run 3. Predict between 1.60 and 1.66 billion candidates and exactly one return at $(1,1,1,1)$ in five steps. Expect no unresolved branch, size or step stop. A false count prediction must be reported but does not decide coverage. A single unresolved path or failure to finish leaves this verification of the full census open. Stop without crediting a partial range as complete. Retain all progress lines, exit code, return and open counts. No dependency on agreement with the original number of candidates under its narrower windows.
+
+### Run 5 result
+
+Registration c3ebb99f2326, exit 1.
+
+```text
+using U=unsigned __int128;
+constexpr U P1=(U(85691403519881554ULL)<<64)|16036573105641784813ULL;
+constexpr U P2=(U(101904826760412361ULL)<<64)|626839358907520381ULL;
+constexpr U P3=(U(121185945036602069ULL)<<64)|16749816202232093311ULL;
+
+X 10000000000 d=0..1486508894
+return 1 1 1 1 period 5
+through 100000000 tested 109587059 steps 1870611202 cycle 1 cone 1 below 17268552 tube 92318505 open 0 longest 222
+unresolved 189997057 159767845 134348208 112972926 after 8
+through 200000000 tested 219174209 steps 3741238741 cycle 1 cone 1 below 34537391 tube 184636815 open 1 longest 222
+unresolved 393598297 330975397 278316025 234034948 after 12
+unresolved 427615909 359580685 302370109 254261941 after 7
+unresolved 464573569 390658249 328503121 276237097 after 2
+through 300000000 tested 328761191 steps 5611866223 cycle 1 cone 1 below 51806262 tube 276954923 open 4 longest 225
+through 400000000 tested 438348253 steps 7482497027 cycle 1 cone 1 below 69073702 tube 369274545 open 4 longest 263
+through 500000000 tested 547935253 steps 9353129793 cycle 1 cone 1 below 86341361 tube 461593886 open 4 longest 263
+through 600000000 tested 657522344 steps 11223768697 cycle 1 cone 1 below 103608832 tube 553913506 open 4 longest 263
+unresolved 1146777279 964320903 810893991 681877850 after 7
+through 700000000 tested 767109339 steps 13094386282 cycle 1 cone 1 below 120877380 tube 646231952 open 5 longest 263
+through 800000000 tested 876696609 steps 14965046231 cycle 1 cone 1 below 138145633 tube 738550969 open 5 longest 263
+through 900000000 tested 986283716 steps 16835648629 cycle 1 cone 1 below 155413306 tube 830870403 open 5 longest 263
+through 1000000000 tested 1095870746 steps 18706311914 cycle 1 cone 1 below 172681206 tube 923189533 open 5 longest 263
+unresolved 1751517497 1472844785 1238509900 1041458535 after 7
+unresolved 1766825861 1485717533 1249334548 1050560943 after 4
+through 1100000000 tested 1205457800 steps 20576917434 cycle 1 cone 1 below 189950275 tube 1015507516 open 7 longest 263
+through 1200000000 tested 1315044943 steps 22447569596 cycle 1 cone 1 below 207218248 tube 1107826686 open 7 longest 263
+through 1300000000 tested 1424632007 steps 24318182405 cycle 1 cone 1 below 224485355 tube 1200146643 open 7 longest 270
+unresolved 2243284789 1886370138 1586241887 1333865116 after 11
+unresolved 2260041379 1900460694 1598090585 1343828644 after 7
+through 1400000000 tested 1534219109 steps 26188861871 cycle 1 cone 1 below 241752092 tube 1292467006 open 9 longest 270
+complete tested 1629021791 steps 27807129163 cycle 1 cone 1 below 256691141 tube 1372330639 open 9 longest 270
+Traceback (most recent call last):
+  File "/tmp/galena1_bi01_w8_r3.py", line 124, in <module>
+    subprocess.run([exe,x],stdin=None if i==0 else subprocess.DEVNULL,check=True)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/var/folders/rn/6vvb1zdx0z59xqgkpcy8_fx00000gq/T/galena8_i1uzi7s5/past', '10000000000']' returned non-zero exit status 2.
+```
+
+The enumeration reached its end with one period-five return and nine open cases. The prediction on the candidate count holds. The prediction of zero guard stops fails. As designed, the native program returned 2 when it saw unresolved starts, so the Python wrapper exited 1. The nine starts were all printed (the print cap was ten). This run alone does not finish the check. A separate exact test will address the residual list.
