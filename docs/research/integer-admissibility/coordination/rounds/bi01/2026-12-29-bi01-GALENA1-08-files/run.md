@@ -749,3 +749,13 @@ Complete the omitted depth 72 only, run 4 method and fields. Expect zero failure
 Reuse fn from run 4.
 
 Invoke `fn(72,72,console.log)`.
+
+### Run 7 result
+
+Registration c29a01ad9a50, exit 0.
+
+```text
+target 72 1311 63 0 81957684390642532698541
+```
+
+V8, 32.214 s. Completed B=72, 1311 reflected candidates, minimum 63 among their placements, at 81957684390642532698541. No violation. This fills the sole omitted depth in run 5.
