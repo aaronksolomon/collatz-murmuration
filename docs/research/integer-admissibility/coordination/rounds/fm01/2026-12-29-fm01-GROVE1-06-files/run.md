@@ -51,3 +51,11 @@ Independent check of my proposed strengthening of GALENA1/06 at 22:31. For $6\le
 ## Run 4 outcome
 
 Exit 0, RSS 16580608 bytes. [Program](clipping.py), [output](clipping.txt). The binomial check passed on 262390 pairs of length and seed. The trinomial check passed on 327668. The smallest trinomial slack in four times the weight minus the length was 1 at length 7, seed 3, time 1. The largest observed loss on truncation was 15 coefficients at length 64.
+
+## Run 5 · wrapped multiplicity and gaps
+
+The proof after run 4 suggests the same coverage when the multiplicity $a$ at a simple nonzero root is at least $r$. Use $t=r-1-(a\bmod r)$ and check the untruncated columns and clipping estimate. For each $1\le j\le16$ check both multipliers on every unit and every power of two $r\le j$. Also test the binomial full-period peak against the greatest distance between a one and the next one or the end among all its rows at these lengths. For the binomial quarter-window test take every $6\le j\le24$, all units through degree $\lfloor3j/4\rfloor$ and $r$ the largest dyadic at most $\lceil16j/25\rceil$. Keep all endpoint and high-multiplicity cases. Checkpoints after the general and special tests. CPython 3.12.16, same RSS watchdog, 180-second wall limit.
+
+```
+/opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u gaps.py > gaps.txt
+```
