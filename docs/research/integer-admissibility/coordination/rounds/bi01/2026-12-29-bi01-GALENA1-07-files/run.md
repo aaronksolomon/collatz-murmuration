@@ -488,3 +488,15 @@ powers 1580727390048228883792942592411076077 18798122591250352464455763474814457
 ```
 
 V8 completed normally. The three comparisons returned true. The three count lines, step counts and indicated returns match run 3. All 1,587 distinct deferred starts were again rejected by the transverse inequality.
+
+## Run 5 · independent repeat at the original fourth-root cutoff
+
+Same driver and exact C++ checker as run 3 above, unmodified, no replays on stdin. This is a separate bounded verification of the published result of COBALT1/04 §1.3 as extended in 06 line 43. One process doing the enumeration, 1,500 seconds wall including compilation, 8 GB, working set estimated below 100 MiB. This replaces the 120-second default for this run. Run 3 including compilation and the $10^7$ check finished within 1.5 s, and run 4 matched both small cutoffs and all the previously deferred cases. No larger height attempted.
+
+Command
+
+```sh
+timeout 1500 python3 /tmp/galena1_bi01_w8_r3.py 10000000000 < /dev/null
+```
+
+**Precommitted test.** Every possible global minimum of a full native strip past at $s_0\le10^{10}$, relaxing the two initial windows as in run 3. Predict between 1.60 and 1.66 billion candidates and exactly one return at $(1,1,1,1)$ in five steps. Expect no unresolved branch, size or step stop. A false count prediction must be reported but does not decide coverage. A single unresolved path or failure to finish leaves this verification of the full census open. Stop without crediting a partial range as complete. Retain all progress lines, exit code, return and open counts. No dependency on agreement with the original number of candidates under its narrower windows.
