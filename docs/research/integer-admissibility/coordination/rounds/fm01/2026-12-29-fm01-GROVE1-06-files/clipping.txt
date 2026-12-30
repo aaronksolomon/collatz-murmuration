@@ -1,0 +1,3 @@
+f 3 checks 262390 min (4w-j,j,g,t) (6, 10, 1, 3) max (lost,j,g,t) (0, 50, 131071, 31)
+f 7 checks 327668 min (4w-j,j,g,t) (1, 7, 3, 1) max (lost,j,g,t) (15, 64, 98303, 31)
+OK. RSS bytes 16580608
