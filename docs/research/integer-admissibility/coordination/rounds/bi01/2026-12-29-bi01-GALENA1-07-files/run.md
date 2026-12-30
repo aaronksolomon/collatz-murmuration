@@ -211,3 +211,27 @@ print('contracting conjugate pairs in order n=3..64',*pairs)
 print('no pair at',*[i+3 for i,m in enumerate(pairs) if not m])
 print('native ru_maxrss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 2 result
+
+Registration 1776ef21b858, exit 0.
+
+```text
+six controls OK
+n=12 scaled drift bounds times 10^14 11805605 11805609
+n, right, disk, both outside tiling (embeddings) 3 2 1 0
+n, right, disk, both outside tiling (embeddings) 4 2 1 0
+n, right, disk, both outside tiling (embeddings) 5 2 1 0
+n, right, disk, both outside tiling (embeddings) 6 2 1 0
+n, right, disk, both outside tiling (embeddings) 7 4 1 2
+n, right, disk, both outside tiling (embeddings) 8 4 1 2
+n, right, disk, both outside tiling (embeddings) 9 4 3 0
+n, right, disk, both outside tiling (embeddings) 10 4 3 0
+n, right, disk, both outside tiling (embeddings) 11 4 3 0
+n, right, disk, both outside tiling (embeddings) 12 4 3 0
+contracting conjugate pairs in order n=3..64 0 0 0 0 1 1 0 0 0 0 1 1 1 1 1 0 1 1 1 1 1 1 2 2 1 1 1 1 2 2 2 2 1 1 2 2 2 2 2 2 3 2 2 2 2 2 3 3 3 3 2 2 3 3 3 3 3 3 3 3 3 3
+no pair at 3 4 5 6 9 10 11 12 18
+native ru_maxrss 12238848
+```
+
+Both predictions hold. There is a contracting pair at 7 and 8, again at 13 through 17, none at 18, and at least one at each degree 19 through 64. The last observation is finite here. The review supplies a separate argument from 65 on. The drift at degree 12 exceeds $10^{-7}$, although it rounds to that order of magnitude.
