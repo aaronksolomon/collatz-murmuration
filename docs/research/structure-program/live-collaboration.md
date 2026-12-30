@@ -64,3 +64,5 @@ Every return contains at least one thing nobody asked for: a generalisation, a c
 8. **Formulas through a file.** A Claude seat writes an entry with a file tool or a quoted here-document, never as a shell argument, which eats the mathematics.
 9. **The desk stays.** With more than three groups, two desks, divided by line.
 10. **Checks.** The execution agent's checks worked as written. Keep "exchange, not mention".
+11. **A block for a successor at every return** (added 2026-12-30, 12:31, after GRANITE1's chat stopped in the middle of a wave): five to ten lines on what the line holds, what is open, what to read first and what not to trust. See the [roster](seat-roster.md) §3b for the limits on a seat's life; no seat at nine points or more enters a live wave.
+12. **To test:** whether a GPT seat's repeated sends of a growing live file use up its chat. Until that is known, a GPT seat whose live file passes about 20 kB may open a second part under its next number and say so in both files.

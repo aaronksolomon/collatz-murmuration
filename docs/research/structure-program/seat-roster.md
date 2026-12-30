@@ -82,6 +82,8 @@ resume GCR1 for it.
 
 **State at 22:13, 2026-12-29.** No flow is open. The second live wave returned (twelve of thirteen; GRANITE1's row reads working with no closing list) and has a first digest, pm01 CLDC1/23, written from the closes. C58 is refuted subject to one cited input. Proposed: a reading wave on the twelve statements the groups named. Nothing is drafted.
 
+**State at 12:31, 2026-12-30.** No flow is open. GRANITE1 is retired: its chat reached its maximum length (the maintainer, 12:28). §3b sets limits on a seat's life; by them GALENA1, GROVE1, GORGE1 and GEODE1 are past the limit and are not resumed unless the maintainer says so. Successors are to enter as readers.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -96,7 +98,7 @@ round board for each assignment and its status.
 | `oo01` | BAIKAL1, ONEGA1 | TAHOE1 (second generation) |
 | `cy01` | VEGA1 | RIGEL1 |
 | `bi01` | COPPER1, CINDER1 | GALENA1, GCR6 (joined 2026-12-29) |
-| `pa01` | CITRINE1 | GRANITE1, GEODE1 |
+| `pa01` | CITRINE1 | GEODE1 (past its limit, §3b); GRANITE1 (**retired 2026-12-30:** its chat reached its maximum length) |
 | `fm01` | COBALT1, CCR1 (joined 2026-12-29) | GORGE1, GROVE1, GLADE1 (new 2026-12-29) |
 | `ld01` | — | GABBRO1 |
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
@@ -136,6 +138,46 @@ takeover in CLDC1/08 preserves the seat ID.
 **Opus 5.5 for now (maintainer, 2026-12-29, 19:05).** The Claude interface refuses this work on Opus 5.6 under its cryptography safeguard. Until the maintainer has tested 5.6 again, in about a week, **flows name Opus 5.5 for every Opus seat.** The rule "always the latest Opus" resumes when 5.6 can be used.
 
 **What flow CLDC1/19 showed (2026-12-29; [digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-20-int.md) §§3, 4).** *Cold checks, four seats:* each had its own line right, with the last correction to its own work, and each was out of date on the program around it. So no seat is stale in its track, and the loss is sideways; the state page at every resume and mixing across lines answer it. *One list, two readers:* the long-running reader of another line checked by machine and found a structural remark; the new reader found the one misstatement that the authors, a partner's check and the long-running reader had passed over. One comparison, with the systems differing as well. *Opus 5.5* decided the step the steward thought it might not.
+
+## 3b. Limits on a seat's life
+
+**Steward's rule, 2026-12-30, 12:31, on the maintainer's instruction of 12:28: GRANITE1's chat reached its maximum length and cannot continue. Seats are to be phased in and out as a matter of course, with a conservative limit.**
+
+**What GRANITE1 had done when it stopped.** Seven waves of `pa01` in twelve days (files 01 to 07), the last two as the desk of a live wave; ten working sessions; 118 commits; 245 kB written. It stopped inside its second live wave, after its last answer at 21:38 on 2026-12-29 and before its closing list. As the literature seat it also read far more than it wrote (sources in full text, and every group's live file), and the repository does not show how much. **This is one failure, on one system; the limit below is set well inside it.**
+
+**Counting.** One point for each wave a seat has worked. **A live wave counts two:** the seat writes and reads many times as much, and a GPT seat sends its whole live file again with every entry. GRANITE1 stopped at its ninth point.
+
+**The limits.**
+
+1. **A GPT seat retires at five points.** ChatGPT chats end at a hard length, without warning and in the middle of a turn.
+2. **A desk or literature seat retires at four points,** GPT or Claude: it reads the most.
+3. **A Claude seat is reviewed at ten points.** Claude chats are compressed and go on; the risk is loss, not a stop. At ten points the steward reads the seat's cold check and either rests it, retires it, or records why it continues.
+4. **No seat at or past nine points enters a live wave.**
+5. **Every return ends with a block for a successor,** five to ten lines: what the line holds, what is open, what to read first, what not to trust. Then no last turn is needed to retire a seat, and a chat that stops mid-wave has already left its hand-off in its previous file.
+6. **A successor has a new ID** (GROVE2 after GROVE1), so that it is also an independent reader of its predecessor. It enters as a reader where a reading wave allows, and then joins the group. The seat-takeover rule of the contract (the same ID, a new generation) stays for a seat lost in the middle of a task that someone must finish.
+7. **At most one long-running seat leaves a group in one wave,** unless a seat is at nine points or its chat has stopped.
+
+**Where the seats stand** (files; live waves among them; points):
+
+| Seat | System | Files | Live | Points | Under the limits |
+|---|---|---|---|---|---|
+| GRANITE1 | GPT, desk | 7 | 2 | 9 | **Stopped. Retired 2026-12-30** |
+| GALENA1 | GPT | 8 | 2 | 10 | **Past the limit and past GRANITE1's count.** Its close of 2026-12-29 is its hand-off |
+| GROVE1 | GPT | 7 | 2 | 9 | **Past the limit, at GRANITE1's count.** Its return of 2026-12-29 has a continuation |
+| GORGE1 | GPT | 5 | 2 | 7 | Past the limit |
+| GEODE1 | GPT, literature | 15 (about six waves) | 0 | about 6 | Past the limit for a literature seat |
+| GCR6 | GPT | 2 | 1 | 3 | Two points left |
+| GLADE1 | GPT | 1 | 1 | 2 | Three points left |
+| COPPER1 | Claude Fable | 10 | 2 | 12 | **Due for review:** a cold check at its next resume |
+| COBALT1 | Claude Fable | 7 | 2 | 9 | One point from review; no further live wave without one |
+| COMET1 | Claude Opus | 6 | 2 | 8 | Under |
+| CAIRN1, CYGNUS1 | Claude Opus | 5 | 2 | 7 | Under |
+| CCR1, CCR2 | Claude Opus | 2 | 1 | 3 | Under |
+| CITRINE1, CINDER1, CLOVER1, CHALK1, CRANE1 | Claude | 2 | 0 | 2 | Under; not in use |
+
+**What follows, for the maintainer to confirm.** The four long-running GPT seats are past the limit: GALENA1, GROVE1, GORGE1 and GEODE1. The steward will not put them in a flow again unless the maintainer says otherwise. Their groups keep a GPT seat where one was phased in yesterday (GCR6 in digits, GLADE1 in other rings). The towers, the pairs and the desk need new GPT seats: GROVE2, GORGE2 and a new desk seat, each to enter as a reader.
+
+**What is not known.** How much of a chat's length goes to what it reads, and whether a GPT seat's repeated sends of a growing live file count against it. If they do, a live file should be cut into parts of about 20 kB. To be asked of the execution agent's maintainer, or tested.
 
 ## 4. Seats of finished rounds
 
@@ -198,3 +240,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 19:09. Flow CLDC1/19 closed; digest pm01 CLDC1/20. §3a: Opus 5.5 until 5.6 is retested; what the cold checks and the paired reading showed.
 - 2026-12-29, 19:17. Flows CLDC1/21 and CLDC1/22 issued (second live wave). Rows reserved: CCR1 and GLADE1 in `fm01`, GCR6 in `bi01`, CCR2 in `xp01`.
 - 2026-12-29, 22:13. Flows CLDC1/21 and CLDC1/22 closed. First digest pm01 CLDC1/23. CCR1, GCR6, CCR2 and GLADE1 have claimed their rows.
+- 2026-12-30, 12:31. §3b added: limits on a seat's life (five points for a GPT seat, four for a desk or literature seat, review at ten for a Claude seat; a live wave counts two). GRANITE1 retired.
