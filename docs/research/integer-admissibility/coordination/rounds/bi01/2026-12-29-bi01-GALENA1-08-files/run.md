@@ -483,3 +483,97 @@ target 48 13 47 0 934767756936095282918
 ```
 
 V8, 2.954 s. Direct sets agree through 12 and there are no failures through 48. The counts and minima agree with the first streams on common depths, the witnesses in run 2 are unreliable. Only the recomputed data here are used. For example B=12 gives 129835 and B=32 gives 41418229. The target minima are on the subset with a qualifying half, except that a violation would always be in that subset.
+
+## Run 4 · V8 integer verification
+
+B=1 through 56, single V8 worker. Same predicate and fields as run 3, least starting numerator among ties. Use a separate 32-bit bucket filter. Each signed term and odd offset is rounded down in magnitude to units of $D/2^{32}$ before giving it its sign, so the sum is accurate within nine units modulo $2^{32}$ for $j\le8$. Visit the entire residue interval from $-10$ through $\lceil 2^{32}Q/D\rceil+10$ inclusive. Verify the ordered positions, integer prefix and full-count identities with BigInt for all surviving candidates. For eight changes (intended extension) partition by whether the fourth position is before B, storing first four below B if so, otherwise storing last four from B onward. Predict agreement on counts and minima with run 3 at every common depth, no violation. Stop before extension on discrepancy or failed check. 180 s at depth boundaries, expected below 256 MiB.
+
+Save the following as the expression fn in JavaScript (V8, single thread).
+
+```javascript
+const fn=(from,to,print)=>{
+ const start=Date.now()
+ function check(t){if(!t)throw Error("failed check")}
+ check(1<=from&&from<=to&&to<=72)
+ const T=4294967296
+ for(let B=from;B<=to;B++){
+  const s=2*B,Q=3n**BigInt(B),D=2n**BigInt(s+1),k=Math.floor((B-1)/8)
+  const seen=new Set(), a=new Uint32Array(s)
+  const scale=v=>Number(((v<<32n)/D)&4294967295n)
+  for(let i=0;i<s;i++)a[i]=scale(Q<<BigInt(s-i))
+  let width=20+Number(((Q<<32n)+D-1n)/D), m=Infinity,w=0n,bad=0
+  function hit(v,len){
+   let h=0
+   for(let i=0;i<len;i++){
+    if(4n*v>Q&&4n*v<3n*Q)h++
+    v=v*2n%Q
+   }
+   return h
+  }
+  function back(v,n){while(n-->0)v=(v+v%2n*Q)/2n;return v}
+  function exact(x,p,y,q,j){
+   let L=0n,last=-1,alt=1n
+   for(let t=0;t<j;t++){
+    let i=t<p?(x>>>(8*t))&255:(y>>>(8*(t-p)))&255
+    check(i>last&&i<s)
+    L+=alt<<BigInt(s-i)
+    last=i;alt=-alt
+   }
+   L-=BigInt(j%2)
+   const c=(-Q*L)&(D-1n)
+   if(c===0n||c>=Q||c%3n===0n)return
+   let v=(L*Q+c)/D
+   check(v*D===L*Q+c&&v>0n&&2n*v<Q&&v%3n&&hit(v,s)===j&&!seen.has(v))
+   seen.add(v)
+   for(let r of [v,back(v,s)]){
+    const h=hit(r,2*s)
+    const bits=(r*(1n<<BigInt(2*s+1))/Q).toString(2).padStart(2*s+1,"0")
+    check(r>0n&&r<Q&&r%3n&&h===bits.split("").filter((x,i)=>i&&x!==bits[i-1]).length)
+    if(h<m||h===m&&r<w){m=h;w=r}
+    if(4*h<B){bad++;print("failure "+B+" "+r)}
+   }
+  }
+  function gen(t,lo,hi,sign,fn){
+   function next(i,n,val,word){
+    if(n===t){fn(val>>>0,word>>>0);return}
+    let z=n%2?-sign:sign
+    for(let b=i;b<=hi-(t-n);b++)next(b+1,n+1,val+z*a[b],word|(b<<(8*n)))
+   }
+   next(lo,0,0,0)
+  }
+  function join(j,right){
+   let p=j>>1,q=j-p
+   let t=right?q:p,lo=right?B:0,hi=j===8&&!right?B:s
+   let count=1
+   for(let i=1;i<=t;i++)count=count*(hi-lo-i+1)/i
+   let shift=32-Math.max(8,Math.ceil(Math.log2(count))),size=2**shift
+   let head=new Uint32Array(T/size),next=new Uint32Array(count+1)
+   let key=new Uint32Array(count+1),word=new Uint32Array(count+1),n=0
+   gen(t,lo,hi,right&&p%2?1:-1,(v,u)=>{
+    let b=v>>>shift
+    next[++n]=head[b];key[n]=v;word[n]=u;head[b]=n
+   })
+   check(n===count)
+   const offset=j%2?scale(Q):0
+   gen(right?p:q,0,s,!right&&p%2?1:-1,(v,u)=>{
+    if(right&&(u>>>24)<B)return
+    let low=(-offset-v-10)>>>0
+    let b=low>>>shift,steps=Math.floor(((low&(size-1))+width)/size)
+    for(let d=0;d<=steps;d++){
+     for(let z=head[(b+d)&(head.length-1)];z;z=next[z]){
+      if(((key[z]-low)>>>0)>width)continue
+      let x=right?u:word[z],y=right?word[z]:u
+      if(p&&((x>>>(8*(p-1)))&255)>=(y&255))continue
+      exact(x,p,y,q,j)
+     }
+    }
+   })
+  }
+  for(let j=1;j<=k;j++){join(j,false);if(j===8)join(j,true)}
+  print("target "+[B,seen.size,w?m:"-",bad,w].join(" "))
+  if(Date.now()-start>180000)throw Error("time")
+ }
+}
+```
+
+Invoke `fn(1,56,console.log)`.
