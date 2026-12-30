@@ -29,3 +29,11 @@ M3's program, with the cut tightened to $h>16$ or $|z|>2^{14}$ (undecided). Leng
 ## Run M5 — recorded 2026-12-29 21:41, before it started
 
 M4's program, copied to [chain5.py](chain5.py) with the cut at $h>20$ or $|z|>2^{17}$ and a stop after 170 seconds per sign; memory is watched by the sandbox limit. Same rigour. Its purpose is a larger box: the exact undecided mass $U_n=1-V_n-F_n$ is bounded above by $1-V_n^{\rm box}-F_n^{\rm box}$, which tests CCR2 21:34 §2 (local exponent rising from 0.20 toward 0.5).
+
+**M5 result (21:46).** [M5.out](M5.out).
+
+## Run M6 — recorded 2026-12-29 21:47 (first written as "21:49", a time estimated ahead of the clock), before it started (line-check)
+
+An independent reimplementation of GORGE1's certificate F ([fm01 GORGE1/05](../../../fm01/2026-12-29-fm01-GORGE1-05-work.md) 21:44), written from that entry alone, without reading `witness.cpp`. Signed state $(g,z)$, $g=v-u$, $z=3^{(-g)_+}Y-3^{g_+}X$; $e$ fair, $f\equiv e+z$, $g'=g+f-e$, $2z'=3^{H'-H}z+3^{(-g')_+}f-3^{g'_+}e$ with $H'-H=\max(e-g_+,\,f-(-g)_+)$. Box $O$: $|g|\le10$, $|z|\le32768$; payoffs $(0,-1)\mapsto D$, $(0,0)\mapsto0$, exit from $O\mapsto11\cdot2^{40}$, timeout 0, with $D=20\cdot2^{40}$; 1200 backward layers, each average rounded down to an integer numerator. **Pass condition:** my $\min_BW$, and my numerators for $r$ and $R$ (one mandatory first step from $(0,1)$, resp. $(0,-1)$), equal GORGE1's $12152696847026$, $9505238353800$, $12564069465180$. Program: [certF.py](certF.py).
+
+**M6 result (21:48).** [M6.out](M6.out). All three numerators equal GORGE1's.
