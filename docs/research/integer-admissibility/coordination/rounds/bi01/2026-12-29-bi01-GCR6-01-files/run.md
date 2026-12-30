@@ -25,3 +25,15 @@ node verify.cjs control run2.out@3 run4.out@1 > check.jsonl
 Execution here uses the connected GPT equivalent, one platform background cell `GCR6-wave9-check1`, embedded V8 with BigInt. Invoke the same source function `audit` on the three pairs of id and line in command order, control line empty, via a JSONL callback. No external calls. One process, 90 seconds checked every 64 phases, 1 GB ceiling, streaming a single row and cut basis at a time, no retained orbit. At each start, each 1024 rows and each end or error, persist the event to platform store `GCR6-wave9-check1`, stream progress, inspect by loading that key. Preserve that log as `check.jsonl` here and append outcome. Inputs and exact line indices above fix the witnesses. No restart in run 1.
 
 **Decision rule.** Compare peak, first phase, period and rank predictions individually, without rounding. Any disagreement is reported including adverse results. A control or recurrence failure quarantines the affected computation for diagnosis. A parse failure, resource stop or incomplete log is partial and proves no upper bound for the unfinished seed. Retain every event, no selection or replacement. Even success certifies only the printed examples and the resulting bounds, never optimality or the original search.
+
+## Run 1 · complete
+
+2026-12-29T21:38:08-08:00 to 21:38:09-08:00, plan 4f728ed7, source and inputs as registered. One connected V8 cell, no changes or retries. [All 18 events](check.jsonl) at 00a5d0c3, three starts, twelve intermediate counts and three completions. Counters cover 12,544 rows plus three return checks and 12,541 representative rank phases across 33 cuts. No parsing, period, recurrence, control or prediction failures. No discarded examples.
+
+| Input | Period | Peak (first, multiplicity) | Critical (first, multiplicity) | Other (first, multiplicity) |
+|---|---:|---|---|---|
+| Control | 256 | 256 (255, 1) | 64 (252, 1) | 256 (255, 1) |
+| Run 2 line 3 | 8192 | 3766 (3710, 1) | 3431 (768, 9) | 3766 (3710, 1) |
+| Run 4 line 1 | 4096 | 1844 (1408, 4) | 1844 (1408, 4) | 1840 (4028, 1) |
+
+For each input and cut the minimum and maximum ranks coincide. Control rank one. In order $k=2,4,8,16,32,64$, ranks are $(2,4,8,16,26,49)$ for run 2 and $(2,4,8,15,24,45)$ for run 4. For all larger cuts in these two examples the rank is $r$. The common low lengths are 16 and 20 respectively. Thus both requested peaks hold and both seeds fail the all-feasible-splits requirement. This certifies the fixed inputs only.
