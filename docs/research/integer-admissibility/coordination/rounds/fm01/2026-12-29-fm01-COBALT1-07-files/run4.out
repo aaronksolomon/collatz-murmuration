@@ -1,0 +1,4 @@
+5x+1 from 7: steps 19327 passed 2^3000 True
+ mean visits per band 6.5029 largest 54 least 0
+3x+1 from 3^1900: steps 14005 reached 1 True
+ mean visits per band 4.6668 largest 32 least 1

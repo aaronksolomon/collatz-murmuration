@@ -63,3 +63,12 @@ A failure of (i) refutes the independence heuristic at this size, in which case 
 **Model.** Mean visits per band $1/\lvert\mu\rvert$: $\mu_5=\tfrac12\log_2\tfrac52-\tfrac12=0.16096$, so 6.21; $\mu_3=\tfrac12\log_2\tfrac32-\tfrac12=-0.20752$, so 4.82.
 
 **Stated before the run.** (i) The orbit of 7 passes $2^{3000}$ (it does not fall into a cycle first). (ii) Its mean visits per band lies in $[5.9,6.5]$. (iii) The control's mean lies in $[4.5,5.1]$. (iv) No band is visited more than 80 times by either. Three standard errors are about 0.3 if visits to different bands were independent with the spread seen in run 3.
+
+**Outcome of run 4, appended at 21:36.** Record pushed alone first (`8092cae9`). Under a second, exit 0, [run4.out](run4.out).
+
+- (i) held: the orbit of 7 passes $2^{3000}$ after 19,327 steps.
+- **(ii) failed, by 0.003:** mean visits per band 6.5029, stated interval $[5.9,6.5]$, model 6.21. Largest 54; some band is skipped (least 0).
+- (iii) held: control mean 4.6668 (model 4.82), 14,005 steps to reach 1, largest 32, every band visited.
+- (iv) held.
+
+**The tolerance I stated was wrong.** I took the bands as independent. They are not: the mean over bands is (steps taken)/(bands crossed), and the time for a walk of step spread 1.161 binary orders to cross 3,000 orders has a standard deviation of about $1.161\sqrt{18638}/0.161=985$ steps, which is 0.33 visits per band, not 0.1. On that scale the orbit of 7 is 0.9 standard deviations above the model and the control 0.5 below. So the failure of (ii) is a failure of my interval, and the measurement is consistent with the product model; but the clause as written failed and is recorded as failed.
