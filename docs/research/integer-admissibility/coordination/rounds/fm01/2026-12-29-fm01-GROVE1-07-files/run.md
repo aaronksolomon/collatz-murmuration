@@ -27,3 +27,16 @@ Same domain, horizons, predicates, controls and frozen prediction as run 1, ever
 **Model.** For a record product $M^u/p^v$, prepending digit $e$ changes the record to $\max(1,M^{u+e}/p^{v+1})$. Sum reciprocal records by multiplicity over denominator $2^tM^t$. In contrast run 1 appends a digit, retaining the endpoint weight as well. Integer sign tests on differences in $\mathbb Z[\sqrt2]$ give all gates and floors.
 
 **Predictions.** Both held on all specified sizes. Among all 18 relative comparisons at $n=24,25,26$ the largest error was below $0.37\%$ (5, $n=24,t=48$). At $n=26$ the square-root triple $(F_0,F_n,F_{2n})=(40503782,5841295,1943839)$. The two ratio displays there are $1000065,999929$ against $1000000$. This does not test the limiting exponent. Smaller sizes include failures of a 5 percent envelope, e.g. the tower at $n=12$ and 5 at $n=10$. Neither prediction was made for those sizes. Two of eight run slots used.
+
+## Run 3 · new sizes and table audit
+
+**Freeze.** Same test and systems on every start through $2^n$ at $n=27,28$. For both positive integer shortcuts 5 and 3 at each size predict $\lvert n(F_{2n}-2^nP_{2n})\rvert\le2^nP_{2n}$. No dropping sizes. Data through 26 seen. The tower at the same sizes is a consistency check only, since I saw COBALT1's tower margins through 28. A floored ratio interval wholly on one side of the gate decides the score. Report undecided if it straddles a threshold or a guard fails. Also check the document arithmetic of COBALT1's run 2 (integer cross-products for top ratios and depth extrema with its 200 cutoff, sums vs unreported tails).
+
+**Limits.** Same local environment and per-size checkpoints as run 1, one process chain, 600 s wall watchdog, below 8 GB. Exact integer arithmetic. Even at $2^{28}$ tested coordinates are below $2^{29}$ and signed products below $2^{63}$. Keep both outputs together. From the run directory:
+```sh
+mkdir -p extra
+sed 's/for(int n=8;n<=26/for(int n=27;n<=28/' cap.cpp > extra/cap.cpp
+sed 's/reference(m,52)/reference(m,56)/' compare.py > extra/compare.py
+cd extra
+c++ -O3 -std=c++17 cap.cpp -o cap && ./cap > counts.txt && python3 compare.py > comparison.txt
+```
