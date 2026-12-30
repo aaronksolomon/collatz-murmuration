@@ -62,6 +62,16 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** As before. The best seed over runs 2, 4 and 5 goes to a second program of mine and to a partner.
 
+## Run 6 · second implementation for the best seed (recorded before execution)
+
+**Question.** Is the best exact fraction of runs 2, 4 and 5 reproduced by a second program in another language, from the printed words alone? Scope: control, $y=1+x$, exact integers. This is a check, not a new statement.
+
+**Program.** [run6.py](run6.py), Python 3.13 big integers, `python3 run6.py FILE PREFIX`, applied to the output line with the least exact fraction among runs 2, 4 and 5 (the `BEST` line of run 5 if that is the least). It rebuilds the seed from the words, computes every row by $P\mapsto P+xP$, checks the period, recomputes the 64 critical rows as sums of word weights, and recomputes a few rows through the submasks of $t$.
+
+**Predictions.** 6a. The maximum, its first time and the period agree with the C program's line. 6b. Both other routes agree.
+
+**Rule.** Agreement makes the bound a statement checked by two programs of mine; a partner's check is still asked for. Disagreement withdraws the seed and the next best line is tested in the same way.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
