@@ -37,3 +37,15 @@ A failure of (i) refutes the independence heuristic at this size, in which case 
 - **(i) held.** Top band, $T=K$: $R$ between 1.101 ($K=17$) and 1.434 ($K=16$); for $K\ge18$ between 1.125 and 1.194. The control $R'$ lies between 1.125 and 1.320, and for $K\ge22$ agrees with $R$ to within 0.04. At $K=28$: $N=81{,}007{,}564$, $A_f=3{,}198{,}733$, $A_b=2{,}758{,}670$, $A_2=126{,}320$, $R=1.160$, $R'=1.151$. For $T=2K$ at $K=28$: $A_2=8{,}677$, $R=1.192$, $R'=1.135$.
 - **(ii) held.** At $K=28$ the two-sided counts at margins $d=0..6$ are 126,320; 520,335; 944,164; 1,187,380; 1,192,641; 1,001,065; 704,266. They peak at $d=3,4$ and then fall with the number of points, because from $d=5$ on most points survive (96 per cent at $d=10$).
 - **(iii) failed on the three-cycle.** Mass below $P^h$ over mass above: 3.4 for the cycle of $1+\pi$ (peak 4.83), 20.7 for $3+2\pi$ (peak 32.97), 29.6 for $11+8\pi$ (peak 197.0). Phases above $P^h$: 1, 1, 2. I had said "more than ten times" for each.
+
+## Run 3 · recorded at 21:26, before the run
+
+**Purpose.** Board item (ii): how often one orbit of the square-root tower visits a band $[2^n,2^{n+1})$, far above its start, on its future and on its past separately; against the value a random walk gives.
+
+**Domain.** Every 13th native strip point with $2^{16}<s\le2^{17}$ in the enumeration order of run 2 (about 3,000 starts). Each is followed forward until its height exceeds $2^{60}$ and backward until its height exceeds $2^{60}$, at most 20,000 steps each way, in exact integers. Visits are counted in the bands $n=24..55$; the band of a point is taken from its height in double precision (points within $10^{-15}$ of a band edge could be misfiled; that does not matter for means).
+
+**Command.** `python3 run3.py > run3.out`. **Limits.** Five minutes, 1 GB.
+
+**Model.** If the heights behave as products of independent steps, the mean number of visits to a band is the reciprocal of the drift in binary orders per step: forward $\mu_f=\tfrac12\log_2(M/p)-\tfrac14=0.13577$, so $7.37$; backward $\mu_b=\tfrac1p\cdot\tfrac12-(1-\tfrac1p)\log_2(M/p)=0.12757$, so $7.84$.
+
+**Stated before the run.** (i) The mean over starts and bands of forward visits lies in $[7.2,7.5]$. (ii) The mean of backward visits lies in $[7.7,8.0]$. (iii) No start is left undecided at 20,000 steps. (iv) The largest number of visits by one start to one band, either direction, is below 80. A failure of (i) or (ii) means single orbits do not follow the product law at these heights, which would be the interesting outcome.
