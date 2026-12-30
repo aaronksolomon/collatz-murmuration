@@ -1,0 +1,51 @@
+crit mu=+conj(beta)^2: R<=1 fates {'cycle': 0, 'escape': 80, 'undecided': 0}, cycles reached so far 0, 1.9 s
+crit mu=+conj(beta)^2: R<=2 fates {'cycle': 0, 'escape': 544, 'undecided': 0}, cycles reached so far 0, 12.5 s
+crit mu=+conj(beta)^2: R<=3 fates {'cycle': 0, 'escape': 1776, 'undecided': 0}, cycles reached so far 0, 40.0 s
+
+crit mu=-conj(beta)^2: R<=1 fates {'cycle': 28, 'escape': 52, 'undecided': 0}, cycles reached so far 2, 1.2 s
+crit mu=-conj(beta)^2: R<=2 fates {'cycle': 72, 'escape': 472, 'undecided': 0}, cycles reached so far 2, 9.6 s
+crit mu=-conj(beta)^2: R<=3 fates {'cycle': 110, 'escape': 1666, 'undecided': 0}, cycles reached so far 2, 34.1 s
+   cycle len 1 odd 1 first R 1 least point (2, 1, -1, 1) N=1 max N 1
+   cycle len 148 odd 74 first R 1 least point (9, -26, -20, 0) N=3329 max N 14429704
+
+sub mu=u: R<=1 fates {'cycle': 80, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.0 s
+sub mu=u: R<=2 fates {'cycle': 544, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.2 s
+sub mu=u: R<=3 fates {'cycle': 1776, 'escape': 0, 'undecided': 0}, cycles reached so far 7, 0.5 s
+   cycle len 1 odd 0 first R 1 least point (0, 0, 0, 0) N=0 max N 0
+   cycle len 3 odd 2 first R 1 least point (-1, 2, -1, -1) N=1 max N 2
+   cycle len 9 odd 4 first R 1 least point (-3, -8, 6, 0) N=1 max N 8
+   cycle len 10 odd 4 first R 1 least point (20, -3, -3, 14) N=2 max N 74
+   cycle len 10 odd 4 first R 1 least point (31, 14, -17, 17) N=1 max N 162
+   cycle len 13 odd 8 first R 1 least point (1, 0, 0, 0) N=1 max N 232
+   cycle len 26 odd 16 first R 1 least point (-1, 0, 0, 0) N=1 max N 13456
+
+sup mu=3u: R<=1 fates {'cycle': 0, 'escape': 80, 'undecided': 0}, cycles reached so far 0, 0.0 s
+sup mu=3u: R<=2 fates {'cycle': 0, 'escape': 544, 'undecided': 0}, cycles reached so far 0, 0.3 s
+sup mu=3u: R<=3 fates {'cycle': 0, 'escape': 1776, 'undecided': 0}, cycles reached so far 0, 0.9 s
+
+total time 101.1
+## tower mu=+conj(tau)
+  shell R=1: starts 80, periodic 80, escaped 0, undecided 0, non-periodic share 0.0000, new cycles 7, cumulative 7, 0 s
+  shell R=2: starts 544, periodic 533, escaped 11, undecided 0, non-periodic share 0.0202, new cycles 9, cumulative 16, 0 s
+  shell R=3: starts 1776, periodic 1743, escaped 32, undecided 1, non-periodic share 0.0186, new cycles 48, cumulative 64, 1 s
+  shell R=4: starts 4160, periodic 4066, escaped 93, undecided 1, non-periodic share 0.0226, new cycles 47, cumulative 111, 3 s
+  shell R=5: starts 8080, periodic 7887, escaped 181, undecided 12, non-periodic share 0.0239, new cycles 160, cumulative 271, 9 s
+  shell R=6: starts 13920, periodic 13615, escaped 276, undecided 29, non-periodic share 0.0219, new cycles 126, cumulative 397, 15 s
+  cycle lengths: [3, 4, 6, 6, 22, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26, 26] ...; longest 13866
+## tower mu=-conj(tau)
+  shell R=1: starts 80, periodic 75, escaped 5, undecided 0, non-periodic share 0.0625, new cycles 10, cumulative 10, 0 s
+  shell R=2: starts 544, periodic 501, escaped 43, undecided 0, non-periodic share 0.0790, new cycles 7, cumulative 17, 0 s
+  shell R=3: starts 1776, periodic 1636, escaped 140, undecided 0, non-periodic share 0.0788, new cycles 17, cumulative 34, 1 s
+  shell R=4: starts 4160, periodic 3828, escaped 330, undecided 2, non-periodic share 0.0798, new cycles 11, cumulative 45, 4 s
+  shell R=5: starts 8080, periodic 7505, escaped 537, undecided 38, non-periodic share 0.0712, new cycles 30, cumulative 75, 16 s
+  shell R=6: starts 13920, periodic 12806, escaped 1064, undecided 50, non-periodic share 0.0800, new cycles 19, cumulative 94, 31 s
+  cycle lengths: [2, 3, 4, 6, 6, 16, 16, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52] ...; longest 47420
+## control crit mu=+conj(beta)^2
+  shell R=1: starts 80, periodic 0, escaped 80, undecided 0, non-periodic share 1.0000, new cycles 0, cumulative 0, 6 s
+  shell R=2: starts 544, periodic 0, escaped 544, undecided 0, non-periodic share 1.0000, new cycles 0, cumulative 0, 36 s
+  shell R=3: starts 1776, periodic 0, escaped 1776, undecided 0, non-periodic share 1.0000, new cycles 0, cumulative 0, 123 s
+  shell R=4: starts 4160, periodic 0, escaped 4160, undecided 0, non-periodic share 1.0000, new cycles 0, cumulative 0, 284 s
+  cycle lengths: []; longest None
+## control crit mu=-conj(beta)^2
+  shell R=1: starts 80, periodic 28, escaped 52, undecided 0, non-periodic share 0.6500, new cycles 2, cumulative 2, 2 s
+  shell R=2: starts 544, periodic 72, escaped 472, undecided 0, non-periodic share 0.8676, new cycles 0, cumulative 2, 17 s
