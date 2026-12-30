@@ -1,0 +1,4 @@
+f 3 checks 294773 wrapped 53500 gap orbits 4115
+f 7 checks 294773 wrapped 20733 gap orbits 0
+quarter checks 561712 wrapped 1192 equalities for chosen row 54 first (j,g,a,r,t,wt) (20, 33411, 0, 8, 7, 5)
+OK. RSS bytes 21086208
