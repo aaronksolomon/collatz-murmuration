@@ -546,3 +546,60 @@ subprocess.CalledProcessError: Command '['/var/folders/rn/6vvb1zdx0z59xqgkpcy8_f
 ```
 
 The enumeration reached its end with one period-five return and nine open cases. The prediction on the candidate count holds. The prediction of zero guard stops fails. As designed, the native program returned 2 when it saw unresolved starts, so the Python wrapper exited 1. The nine starts were all printed (the print cap was ten). This run alone does not finish the check. A separate exact test will address the residual list.
+
+## Run 6 · all nine open cases of run 5
+
+V8 BigInt, call the function below on the printed output of run 5 (including the header). Same local limits as run 4, 120 s and 8 GB. Every printed unresolved tuple, no sampling. Re-isolate the three powers at 256 fractional bits. Check the header, an enlarged sanity window, the first visit to the 120-bit guard, the distance from the cut at the reported index, and whether an inverse leaves the cone or falls strictly below the starting height, with both height bounds directed. Stop after at most 512 steps per row. Output constant coefficient, window check, reported depth, first guard depth, cut distance below $2^{-31}$, exit and inverse depth.
+
+**Prediction.** Header agrees, all nine are in the sanity window, first guard depths match and all nine subsequently fall below their starting heights or leave the cone. At reported depths $\le12$, ambiguous comparison means very near the common endpoint, forcing the backward itinerary toward the odd fixed point and a long string of odd inverses. Even a single inconsistent tuple would require examining the execution evidence before claiming confirmation.
+
+```js
+function verify(log) {
+    const I=1n<<256n;
+    function power(j){
+        let low=I, high=2n*I;
+        while(high-low>1n){
+            const t=(low+high)>>1n;
+            if((t*t)**2n < 2n**j*I**4n)low=t;else high=t
+        }
+        return low;
+    }
+    const P=power(1n),Q=power(2n),T=power(3n);
+    const F=[P,Q,T].map(x=>x>>136n);
+    const header=Array.from(log.matchAll(/U\((\d+)ULL\)<<64\)\|(\d+)ULL/g),
+         x=>(BigInt(x[1])<<64n)+BigInt(x[2]));
+    const headerOK=header.length===3&&header.every((x,j)=>x===F[j]);
+    const out=['header '+headerOK];
+    const indices=[];
+    for(const row of log.split('\n')){
+        if(!row.startsWith("unresolved ")) continue;
+        const words=row.split(' ');
+        let [a,b,c,d]=words.slice(1,5).map(BigInt);
+        const k=Number(words[6]),input=[a,b,c,d];
+        indices.push(k);
+        const s=a*I+b*P+c*Q+d*T,w=a*I-b*P+c*Q-d*T;
+        let window= -52n*I < 100n*w && 100n*w < 44n*I &&
+          25n*((a*I-c*Q)**2n+(b*P-d*T)**2n)<64n*I*I && s<10000000001n*I;
+        let first=-1,small=false,status='open',j=0;
+        for(;j<512;j++){
+            const e=a+b+c+d+2n;
+            const V=(a*I-b*P+c*Q-d*T)+(Q>>1n);
+            const A=(a<<120n)-b*F[0]+c*F[1]-d*F[2]+(F[1]>>1n);
+            if(first<0&& -(2n**88n)<=A && A<=2n**88n)first=j;
+            if(j===k)small= V-e>-(I>>31n) && V+e<(I>>31n);
+            if(-e<=V&&V<=e){status="sign"; break}
+            if (V>0n) [a,b,c,d]=[2n*d,a,b,c];
+            else {
+                let h=2n*(a-b+c-d)+1n;
+                [a,b,c,d]=[h,a-h,b-a+h,c-b+a-h]
+            }
+            if(a<0n||b<0n||c<0n||d<0n){status='cone';break}
+            if(a*I+b*(P+1n)+c*(Q+1n)+d*(T+1n)<s){status="lower";break}
+            if(input.every((y,l)=>[a,b,c,d][l]===y)){status="return";break}
+        }
+        out.push([input[0],window,k,first,small,status,j+1].join(" "))
+    }
+    out.push("printed "+indices.length+" distinct depths "+[...new Set(indices)].join(","));
+    return out.join("\n");
+}
+```
