@@ -235,3 +235,143 @@ native ru_maxrss 12238848
 ```
 
 Both predictions hold. There is a contracting pair at 7 and 8, again at 13 through 17, none at 18, and at least one at each degree 19 through 64. The last observation is finite here. The review supplies a separate argument from 65 on. The drift at degree 12 exceeds $10^{-7}$, although it rounds to that order of magnitude.
+
+## Run 3 · independent fourth-root test and exact replays
+
+Check B′ as a census of least heights. One Python driver running one native executable at a time, Apple clang++ 17 on arm64, integer arithmetic only. Budget 120 seconds including compilation and 8 GB memory. Read four coefficients from each line beginning `undecided ` of the tube4 section before the square-root section of [run3.out](../../fm01/2026-12-28-fm01-COBALT1-04-files/run3.out) at blob faa15b64d2441f1c7fbb41ce3b7903b0883d2700. No dependency on the authors’ branch code. Standard input is these four whitespace-separated decimal fields in order, one tuple per line. Recompute all such pasts. Then run independently at heights 100, 3000 and $10^7$ with a widened initial window. Measure throughput for the feasibility of a single repeat at the reported $10^{10}$ cutoff. No increase of the census domain.
+
+Predict 1,587 replays all rejected, one returning minimum at each cutoff (1,1,1,1) of period five, no unresolved comparisons, counts at least 14, 387, 1272964 respectively. Rejection uses a sup norm lower bound in place of the exact complex radius and only after odd inverses. Count every candidate, stop or flag every ambiguity, retain any failed prediction. Options for a larger repeat depend on these results and the wall bound. Successful replays or a small census by themselves do not verify the full result.
+
+Command (after writing the source to the given path and extracting the four fields as specified)
+
+```sh
+timeout 120 python3 /tmp/galena1_bi01_w8_r3.py 100 3000 10000000 < deferred.txt
+```
+
+```python
+import math,sys,os,subprocess,tempfile
+from pathlib import Path
+import resource
+src = r"""#include <algorithm>
+#include <array>
+#include <cassert>
+#include <cstdio>
+#include <cstdlib>
+#include "powers.h"
+using L=long long;
+using S=__int128;
+using A=std::array<S,4>;
+constexpr S R=S(1)<<52, p=P1>>68, q=P2>>68, r=P3>>68;
+constexpr S pH=1+(P1>>108), qH=1+(P2>>108), rH=1+(P3>>108);
+constexpr U top=U(1)<<127;
+struct Counts {
+  L seen=0, steps=0, cycle=0, cone=0, below=0, tube=0, open=0;
+  int longest=0;
+  void show() {
+    assert(seen==cycle+cone+below+tube+open);
+    std::printf("tested %lld steps %lld cycle %lld cone %lld below %lld tube %lld open %lld longest %d\n",
+      seen,steps,cycle,cone,below,tube,open,longest);
+    std::fflush(stdout);
+  }
+};
+inline U distance0(U u) {return std::min(u,U(0)-u);}
+inline S mag(S u){return u<0?-u:u;}
+inline S pos(S u){return std::max(S(0),u);}
+inline L lower(A v) {return L((R*(v[0]+1)+p*v[1]+q*v[2]+r*v[3])>>40);}
+void trace(const A& start,Counts& ct) {
+  ++ct.seen;
+  U s0=lower(start);
+  A v=start;
+  int k=0;
+  for (;;) {
+    auto [a,b,c,d]=v;
+    if (k==512 || a+b+c+d>=(S(1)<<85)) break;
+    U w=(U(a)<<120)-P1*U(b)+P2*U(c)-P3*U(d)+(P2>>1);
+    if (distance0(w)<=(U(1)<<88)) break;
+    bool even=w<top;
+    if(even) v={2*d,a,b,c};
+    else {
+      // (pi*y-1)/(1+pi) = (pi*y-1)(-1+pi-pi^2+pi^3)
+      S u=2*d-1;
+      v={-u+2*(a-b+c),u-a+2*(b-c),-u+a-b+2*c,u-a+b-c};
+    }
+    ++k; ++ct.steps;
+    ct.longest=std::max(ct.longest,k);
+    if(v==start) {
+      ++ct.cycle;
+      std::printf("return %lld %lld %lld %lld period %d\n",L(start[0]),L(start[1]),L(start[2]),L(start[3]),k);
+      return;
+    }
+    if(even) continue;
+    auto [f,g,h,j]=v;
+    if(std::min(std::min(f,g),std::min(h,j))<0){++ct.cone;return;}
+    U high=4096*(f+1)+g*pH+h*qH+j*rH;
+    if(high<s0){++ct.below;return;}
+    U re=(U(f)<<64)-U(h)*(P2>>56);
+    U im=U(g)*(P1>>56)-U(j)*(P3>>56);
+    U dist=std::max(distance0(re),distance0(im));
+    U error=f+g+h+j;
+    if(dist>error && 40*((dist-error)>>54)*s0 > (63*high<<10)){
+      ++ct.tube;return;
+    }
+  }
+  ++ct.open;
+  if(ct.open<=10) std::printf("unresolved %lld %lld %lld %lld after %d\n",L(start[0]),L(start[1]),L(start[2]),L(start[3]),k);
+}
+int main(int argc,char **argv){
+  assert(argc==2);
+  L X=std::atoll(argv[1]);
+  assert(0<X && X<=10000000000LL);
+  Counts recheck;
+  L A0,A1,A2,A3;
+  while(std::scanf("%lld%lld%lld%lld",&A0,&A1,&A2,&A3)==4) {
+    assert(std::min({A0,A1,A2,A3})>=0 && std::max({A0,A1,A2,A3})<=10000000000LL);
+    trace({A0,A1,A2,A3},recheck);
+  }
+  if(recheck.seen){std::printf("replays ");recheck.show();}
+  Counts ct;
+  L last=L(((S(X)+4)*R)/(4*r));
+  std::printf("X %lld d=0..%lld\n",X,last);
+  for(L d=0;d<=last;++d){
+    S bmid=q*d;
+    L b0=L(pos(bmid-11*R/8+R-1)>>52), b1=L((bmid+11*R/8)>>52);
+    for(L b=b0;b<=b1;++b) {
+      S odd=b*p+d*r;
+      S im=b*p-d*r;
+      if(mag(im)>2*R) continue;
+      S cmid4=b*r+2*d*p;
+      L c0=L(pos(cmid4-3*R+4*R-1)>>54), c1=L((cmid4+3*R)>>54);
+      for(L c=c0;c<=c1;++c) {
+        S center=odd-q*c;
+        if(center<0) continue;
+        L a=2*L(center>>53)+1;
+        S real=a*R-c*q, w=a*R-center;
+        if(100*w < -51*R || 100*w>43*R || mag(real)>2*R) continue;
+        if(10000*(real*real+im*im)>158*158*R*R) continue;
+        if(a*R+odd+c*q>S(X)*R) continue;
+        trace({a,b,c,d},ct);
+      }
+    }
+    if(d && d%100000000==0){std::printf("through %lld ",d);ct.show();}
+  }
+  std::printf("complete ");ct.show();
+  return ct.open || recheck.open || ct.cycle!=1 || recheck.cycle ? 2:0;
+}
+"""
+with tempfile.TemporaryDirectory(prefix="galena8_") as tmp:
+    folder=Path(tmp)
+    hdr="using U=unsigned __int128;\n"
+    for i in range(1,4):
+        a=1<<(480+i)
+        v=math.isqrt(math.isqrt(a))
+        assert v**4<=a<(v+1)**4
+        hdr+=f"constexpr U P{i}=(U({v>>64}ULL)<<64)|{v%(1<<64)}ULL;\n"
+    print(hdr,flush=True)
+    (folder/"powers.h").write_text(hdr)
+    (folder/"past.cpp").write_text(src)
+    exe=str(folder/"past")
+    subprocess.run(["clang++","-std=c++17","-O3",str(folder/"past.cpp"),"-o",exe],check=True)
+    for i,x in enumerate(sys.argv[1:]):
+        subprocess.run([exe,x],stdin=None if i==0 else subprocess.DEVNULL,check=True)
+    print("child maxrss",resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+```
