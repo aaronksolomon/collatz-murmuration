@@ -13,3 +13,13 @@
 ## 2 · Darwin launcher for the same audit · 21:30 Pacific
 
 Identical domains, tests and no discards as in 1. [runner.py](runner.py) imports the same panel functions. One start at a time, at most 100001 states, 7 GiB ceiling with abort at 5 GiB RSS checked every 0.1 s. Command `UV_CACHE_DIR=../uv timeout 900 uv run --offline --no-project --python 3.12 python -u runner.py >audit2.jsonl 2>audit2.err`. Same background environment and checkpoints. Inspect with `tail -n 2 audit2.jsonl`. Count the failed launch against the eight slots.
+
+## 3 · Challenge the radius-three interpretation on the whole row · 21:32 Pacific
+
+**Separate freeze before execution.** Baseline CYGNUS1/03 runs 8, 9 and 12 at `5e54578a`, GLADE1/01 at `0ce0a186`. Tested quantity is the number of primitive cycles anywhere in the order at exactly $2m$ steps and $m$ odd steps, for $1\le m\le13$. No box, no cutoff on state size. Tower $\alpha^2=\tau$ with $\mu=\pm\bar\tau$ and opposed $\beta=-1-i+i\tau$ with $\mu=\zeta\bar\beta^2$ for $\zeta=1,-1,i,-i$. Same residue and constant 1.
+
+**Prediction.** At $m=13$ both the plus tower and the opposed twist $-i$ will have more than 1000 primitive cycles each, within a factor of two of each other. The minus tower and the two original opposed signs will have fewer than ten each. Each inequality is separately falsifiable. No discards. Large matched populations weaken the use of small boxes for C60. A large discrepancy calls for a local residue obstruction. A small count in both after matching would challenge the word/index estimate itself. Neither finiteness nor infinitude is on trial.
+
+**Procedure.** [rows.js](rows.js), to be committed before execution. Exact BigInt ring arithmetic. Split into two halves by odd count, join complementary residues of the affine numerator using the adjoint of multiplication by the closing divisor. Remove repetitions using all proper divisor rows. Cross-check the total number of candidate words, divisibility by least period and exact multiplication back at each accepted root on row 26. On that row additionally count primitive cycles by least maximum absolute coordinate and keep an example. Stop on inconsistency, preserve completed rows. No random seed.
+
+**Command and limits.** Connected V8 executing the committed source with a per-panel checkpoint callback, equivalent local command `node --max-old-space-size=1024 rows.js >rows.jsonl`. Six panels, at most 8192 half words per side and 10400600 pairs on the last row per panel. Cap 180 s, 1 GiB working target, no parallel jobs for this run. Flush each completed row to JSONL or the session store. Preserve the compact counts and witnesses in this directory. Run 2 has its own separate evidence.
