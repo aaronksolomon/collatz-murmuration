@@ -29,3 +29,7 @@ Same predictions, thresholds, environment, resource limits, direct checks, domai
 ```sh
 python3 verified.py > verified.csv && clang++ -O3 -std=c++17 verified.cpp -o verified && ./verified > second.csv && cmp verified.csv second.csv
 ```
+
+### C · outcome
+
+Successful. [Python](verified.py) and [C++](verified.cpp) gave byte-identical [counts](verified.csv). The Python full-state validation at depths 0–12 passed, including 405 surviving states at depth 12. There were 4,294 states at 125. Reported maximum resident sizes at checkpoints were 96,927,744 and 55,427,072 bytes respectively, combined sequential wall time including compilation 3.285 s. The smallest target count is 4,245,873,857,525,493,999,530,603,004. All eight miss the predicted four-fifths rate but exceed the three-fifths decision threshold. Each exceeds $2^{91}$ by inspection (post hoc). The full-volume method fails as detailed in 05 at 21:33. The failed sources [A](blocks.cpp) and [B](blocks.py) retain the wrong recurrence to document the error only.
