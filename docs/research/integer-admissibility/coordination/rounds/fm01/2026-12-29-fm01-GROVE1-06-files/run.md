@@ -71,3 +71,7 @@ Binomial unit orbits at dyadic lengths through 16, exhaustive by the same normal
 ```
 /opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u local_rank.py > local_rank.txt
 ```
+
+## Run 6 outcome
+
+Exit 0, RSS 16744448 bytes. [Program](local_rank.py), [output](local_rank.txt). The strict bound held throughout, including the full-width case where one extra high-time step may be needed. For the 32 and 256 witnesses the greatest dependent lengths were 6 and 47 against peaks 18 and 126. At 32, time 1, the two substrings of length 6 starting at 1 and 9 coincide. At 256, time 41, a string of 47 zeros begins at 33.
