@@ -51,3 +51,15 @@ A failure of (i) refutes the independence heuristic at this size, in which case 
 **Stated before the run.** (i) The mean over starts and bands of forward visits lies in $[7.2,7.5]$. (ii) The mean of backward visits lies in $[7.7,8.0]$. (iii) No start is left undecided at 20,000 steps. (iv) The largest number of visits by one start to one band, either direction, is below 80. A failure of (i) or (ii) means single orbits do not follow the product law at these heights, which would be the interesting outcome.
 
 **Outcome of run 3, appended at 21:27.** Record pushed alone first (`1b99f51b`). One second, exit 0, [run3.out](run3.out). 3,043 starts of the 39,554 points of the band. **All four clauses held.** (i) forward mean 7.2449 visits per band (model 7.37); (ii) backward mean 7.8017 (model 7.84); (iii) none undecided (mean 316 steps forward, 340 backward to pass $2^{60}$); (iv) largest count by one start in one band 68 forward, 71 backward. No (start, band) pair has zero visits. The number of pairs with exactly $k$ visits falls by a factor of about 0.28 for each 8 more visits ($k=8,16,24,32,40$: 4984, 1520, 411, 118, 25 forward), a rate of about 0.155 per visit. Bands within a few orders of the cap $2^{60}$ lose later revisits, which lowers their means slightly (52: 7.15 forward).
+
+## Run 4 · recorded at 21:36, before the run
+
+**Purpose.** The integer line of the return: the statement of run 3 carried to the integers, on one named orbit, with a control.
+
+**Domain.** (a) Shortcut $5x+1$ ($x\mapsto x/2$ or $(5x+1)/2$) from 7, until the value exceeds $2^{3000}$. (b) Control, shortcut $3x+1$ from $3^{1900}$ (about $2^{3011}$), until it reaches 1. Exact integers. Visits counted in each band $[2^n,2^{n+1})$, $100\le n<2900$.
+
+**Command.** `python3 run4.py > run4.out`. **Limits.** Two minutes, 1 GB.
+
+**Model.** Mean visits per band $1/\lvert\mu\rvert$: $\mu_5=\tfrac12\log_2\tfrac52-\tfrac12=0.16096$, so 6.21; $\mu_3=\tfrac12\log_2\tfrac32-\tfrac12=-0.20752$, so 4.82.
+
+**Stated before the run.** (i) The orbit of 7 passes $2^{3000}$ (it does not fall into a cycle first). (ii) Its mean visits per band lies in $[5.9,6.5]$. (iii) The control's mean lies in $[4.5,5.1]$. (iv) No band is visited more than 80 times by either. Three standard errors are about 0.3 if visits to different bands were independent with the spread seen in run 3.
