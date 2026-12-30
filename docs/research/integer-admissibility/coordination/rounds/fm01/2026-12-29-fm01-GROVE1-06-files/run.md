@@ -63,3 +63,11 @@ The proof after run 4 suggests the same coverage when the multiplicity $a$ at a 
 ## Run 5 outcome
 
 Exit 0, peak RSS 21086208 bytes. [Program](gaps.py), [output](gaps.txt). All 294773 coverage checks per multiplier passed, including 53500 and 20733 with multiplicity at least the chosen width. The gap comparison held on 4115 binomial orbits through width 16. All 561712 binomial quarter-window checks passed, including 1192 wrapped cases. At the chosen time only, equality occurred 54 times. The first had length 20, seed 33411, time 7, weight 5. This does not assert that 5 is its peak.
+
+## Run 6 · local rank consequence
+
+Binomial unit orbits at dyadic lengths through 16, exhaustive by the same normalization as run 2, plus the binomial optimal representative `f9ca5e21` of length 32 and the length-256 witness. For every phase and every dyadic stride $1\le r\le q$ find the longest $1\le L\le r$ for which some equally spaced length-$L$ substrings starting at indices $b,b+r,\ldots$ are dependent, with all substrings fully contained in the row. Take 0 when none. Test that the maximum $L$ over phases and strides is strictly smaller than the orbit peak. Use all maximal lists for $0\le b<r$ since a dependence on a sublist extends by zeros. Binary search in length is exact because a witness at a longer length restricts to the shorter one with the same coefficients. Record the distinct pairs of peak and maximum dependent length, an attaining example per length, and the per-stride maxima for the 256 case. CPython 3.12.16, same 1 GB RSS watchdog, 180 seconds, checkpoint after each length.
+
+```
+/opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u local_rank.py > local_rank.txt
+```
