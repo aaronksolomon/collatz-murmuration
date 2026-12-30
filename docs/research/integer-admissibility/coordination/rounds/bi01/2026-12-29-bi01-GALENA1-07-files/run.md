@@ -112,3 +112,17 @@ path((1,1,0),40,t)
 path((1,1,0),40,r,True)
 print('native ru_maxrss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
 ```
+
+### Run 1 result
+
+Registration 829b9bfe1a84, exit 0.
+
+```text
+(-3, 1, 0) forward 200 odd 97 floor abs 33955594747638877004818708101815947286808223294161615622170
+B candidates 38 periodic [((0, 0, 0), 1), ((1, 0, 0), 1)]
+(1, 1, 0) forward 40 odd 20 floor abs 30040610014987213
+(1, 1, 0) back 40 odd 16 floor abs 987758890118161
+native ru_maxrss 10862592
+```
+
+All the predictions hold. The first line gives the floor of the absolute value at the negative root. For the second cubic the last two trajectory lines refer to the positive and far negative roots respectively. These are finite checks of the branch arithmetic. Infinite escape follows separately by inequalities.
