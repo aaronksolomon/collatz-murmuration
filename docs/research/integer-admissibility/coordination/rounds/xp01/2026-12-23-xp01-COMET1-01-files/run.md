@@ -195,3 +195,5 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** The same checks as run 18 for $(B,C)=(2,3),(2,5)$ at $60\le J\le120$ ($L$ up to 9 and 8), with 15 seeded $a<2^8$ for each $J$. Script [run19.py](run19.py), which is run 18 with the pairs, the range of $J$ and the sample size changed.
 - **Prediction (fixed in advance).** Misses occur for both pairs, and none fails (1), (2) or (3).
 - **Command.** `python3 run19.py > run19.out`. **Limits.** 30 minutes, 8 GB. Run 19 (third of wave 4).
+
+**Run 19 result (2026-12-29).** As predicted: (2,3) 5,697 misses and 36,583 charged dual hits; (2,5) 1,134 and 2,352. No failure of (1), (2) or (3). Output [run19.out](run19.out). Wave 4 used three runs (17, 18, 19).
