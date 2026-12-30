@@ -35,3 +35,7 @@ New proposed rank test. For both multipliers, every length $n=kr\le16$, $r$ a po
 ```
 /opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u structure.py > structure.txt
 ```
+
+## Run 3 outcome
+
+Exit 0, peak RSS 18235392 bytes. [Program](structure.py), [output](structure.txt). Both lists match bit for bit. Peaks at 256, 512, 2048 are 126, 254, 1023, respectively. All 8698 and 13050 reduced-seed checks passed. For binomial and trinomial respectively 132210 and 110564 proper-span cases had every column simultaneously active, with zero exceptions. At full rank 39644 and 43292 failed to activate all columns. The per-phase table is for the 256 example. At width 64 there is no phase activating all columns even though the rank is four throughout.
