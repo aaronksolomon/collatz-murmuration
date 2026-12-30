@@ -21,3 +21,7 @@ Darwin arm64, Apple Clang 17 C++17. For each of the two multipliers and each pow
 ```
 /opt/homebrew/bin/gtimeout 240 /bin/sh -c '/usr/bin/clang++ -std=c++17 -O3 periods.cpp -o periods && ./periods' > periods.txt
 ```
+
+## Run 2 outcome
+
+Exit 0. [Source](periods.cpp), [output](periods.txt). RSS 1671168 bytes. For each multiplier the counts of orbits were 1, 2, 16, 2048 and 67108864. At size 32 alone this accounts for all 2147483648 units once each by normalization. Binomial minima 2, 3, 6, 10, 18 and trinomial minima 2, 3, 5, 9, 17. All tested triple translates passed.
