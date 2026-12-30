@@ -759,3 +759,95 @@ target 72 1311 63 0 81957684390642532698541
 ```
 
 V8, 32.214 s. Completed B=72, 1311 reflected candidates, minimum 63 among their placements, at 81957684390642532698541. No violation. This fills the sole omitted depth in run 5.
+
+## Run 8 · V8 integer verification
+
+Recompute B=57 to 72 from the other split and compare every field with runs 5 and 7. Exact binary64 integers below $2^{44}$ and BigInt. Bucket the positive-first sums using the high 40 fractional bits of $Q/2^{i+1}$ and an outward allowance of ten on both sides. Split eight positions by the fifth being below B (first four below B) or at least B (last four at least B). Recover the full bit string and the numerator just above the lower endpoint, count by XOR of binary quotient digits. Predict equality including tie-broken witnesses. Single V8 worker, arrays below 32 MiB plus runtime, 150 s checked at depth boundaries. A disagreement blocks the affected count and will be recorded, a time stop leaves only completed depths checked.
+
+Save the following as the expression fn in JavaScript (V8, single thread).
+
+```javascript
+const fn=(first,last,print)=>{
+const T=2**40,U=2**20,begin=Date.now()
+const head=new Int32Array(U),next=new Int32Array(1200000)
+const val=new Float64Array(next.length),code=new Uint32Array(next.length)
+function ok(x){if(!x)throw Error('check')}
+for(let B=first;B<=last;B++){
+ const s=2*B,Q=3n**BigInt(B),D=2n**BigInt(s+1)
+ const q=Number((Q<<40n)/D),span=q+21
+ ok(span<U)
+ const f=new Float64Array(s)
+ for(let i=0;i<s;i++)f[i]=Number(((Q<<40n)>>BigInt(i+1))%BigInt(T))
+ function enumList(n,start,end,cut,emit){
+  if(!n)return emit(0,0)
+  for(let a=start;a<cut;a++){
+   if(n===1){emit(f[a],a);continue}
+   for(let b=a+1;b<end;b++){
+    let x=f[a]-f[b],y=a+256*b
+    if(n===2){emit(x,y);continue}
+    for(let c=b+1;c<end;c++){
+     let z=x+f[c],u=y+65536*c
+     if(n===3){emit(z,u);continue}
+     for(let d=c+1;d<end;d++)emit(z-f[d],u+16777216*d)
+    }
+   }
+  }
+ }
+ let seen=new Set(),best=Infinity,witness=0n,bad=0
+ function count(v,n){
+  let L=(v<<BigInt(n+1))/Q
+  let b=(L^(L>>1n))&((1n<<BigInt(n))-1n)
+  let t=0;while(b){b&=b-1n;t++}return t
+ }
+ function test(x,y,p,j){
+  if(p&&((x>>>(8*p-8))&255)>=(y&255))return
+  let bits="0",z=0
+  for(let i=0;i<j;i++){
+   let at=i<p?(x>>>(8*i))&255:(y>>>(8*(i-p)))&255
+   ok(at+1>=bits.length)
+   bits+=String(z).repeat(at+1-bits.length)
+   z^=1
+  }
+  bits+=String(z).repeat(s+1-bits.length)
+  const L=BigInt('0b'+bits),r=L*Q/D+1n
+  if(r*D/Q!==L||r%3n===0n)return
+  ok(0n<r&&2n*r<Q&&!seen.has(r)&&count(r,s)===j)
+  seen.add(r)
+  const prev=r*prevfactor%Q
+  ok((prev<<BigInt(s))%Q===r)
+  for(const v of [r,prev]){
+   let hits=count(v,2*s)
+   if(hits<best||hits===best&&v<witness){best=hits;witness=v}
+   if(4*hits<B){bad++;print("bad "+B+" "+v)}
+  }
+ }
+ let prevfactor=1n
+ for(let i=0;i<s;i++)prevfactor=prevfactor*((Q+1n)/2n)%Q
+ for(let j=1;j<=(B-1)/8;j++){
+  const p=j>>1,rightSign=p%2?-1:1,offset=j%2?q:0
+  for(let rev=0;rev<=(j===8?1:0);rev++){
+   let n=0
+   head.fill(0)
+   const end=j===8&&!rev?B:s
+   enumList(p,rev?B:0,end,end,(v,u)=>{
+    let h=((rev?rightSign:1)*v+3*T)%T,b=Math.floor(h/U)
+    next[++n]=head[b];head[b]=n;val[n]=h;code[n]=u
+   })
+   ok(n<next.length)
+   enumList(j-p,0,s,end,(v,u)=>{
+    let low=(offset-(rev?1:rightSign)*v+3*T-q-11)%T
+    let b=Math.floor(low/U),c=Math.floor((low+span)/U)
+    for(;b<=c;b++)for(let i=head[b&(U-1)];i;i=next[i]){
+     let t=val[i]-low
+     if((t<0?t+T:t)<=span)test(rev?u:code[i],rev?code[i]:u,p,j)
+    }
+   })
+  }
+ }
+ print("target "+[B,seen.size,best,bad,witness].join(" "))
+ if(Date.now()-begin>150000)throw Error("time")
+}
+}
+```
+
+Invoke `fn(57,72,console.log)`.
