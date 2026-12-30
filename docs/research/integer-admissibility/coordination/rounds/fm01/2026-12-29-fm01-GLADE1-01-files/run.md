@@ -45,3 +45,9 @@ Same domain and limits on iteration as run 4 for O-i, from the beginning. [scan.
 ```
 
 For the outer loop the fast test is exact. A deterministic orbit that crosses the cap for the first time cannot have repeated earlier, since it would be confined to its pre-exit states. All non-exits are replayed with a full dictionary. The compressed odd step uses $j=(a+b-1)/2$, $q=j+c-d$ and returns $(1+j-2b-c-d,q+a+1,q,b-j+c+d)$ by expanding the step in [join.js](join.js).
+
+## 6 · Fixed-time cross-check · 21:45
+
+Check every tower sign and radius-one opposed critical sign at the original horizon, using V8 BigInt independent of Python, no extrapolation or selection by a terminal statistic. For T use every nonzero start through radius three. For O use every nonzero radius-one start. Record first repeated states before the same strict cap and index 100000. For the remainder, keep going without the cap to exactly step 100000, count odds, track extrema and compute exact binary orders in the opposed case. The second check need not track repeat detection after cap. Compare run 2's reported numerical ranges. If there is disagreement, retain both records, restrict the corresponding claim and give reproducible witnesses. No new prediction. Outputs independent of the phase census and confinement proofs.
+
+[fixed.js](fixed.js) in connected V8, equivalent `node --max-old-space-size=1024 fixed.js`, panels may be invoked separately. Per-panel checkpoints, all starts accounted, one process, cap 480 s active execution in total, 1 GiB target. On timeout report coverage. Stop affected scientific use if inconsistent.
