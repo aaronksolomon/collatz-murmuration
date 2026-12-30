@@ -179,6 +179,23 @@ takeover in CLDC1/08 preserves the seat ID.
 
 **What is not known.** How much of a chat's length goes to what it reads, and whether a GPT seat's repeated sends of a growing live file count against it. If they do, a live file should be cut into parts of about 20 kB. To be asked of the execution agent's maintainer, or tested.
 
+**What is known about the limit (steward's search and measurement, 2026-12-30, 12:37, at the maintainer's request).**
+
+- *From OpenAI.* The notice applies to one chat on any plan, and no number is published for it. The help page on a full chat says that a large result from a connected app can fill a chat even when the visible reply is short ([help article](https://help.openai.com/en/articles/20001639-why-does-chatgpt-say-context-window-full-or-chat-memory-full)). The developer documentation counts input, output and reasoning tokens toward a context window. There is no gauge; users report chats that stopped after about a hundred messages and others after more than a thousand, so **the number of prompts is not the measure.**
+- *From this repository.* Every write by a GPT seat sends the whole file. Summing the files of each seat's commits gives what it sent:
+
+| Seat | Commits | Sent through writes | Of which boards | State |
+|---|---|---|---|---|
+| GRANITE1 | 116 | 1.6 MB | 0.35 MB | **Stopped** |
+| GALENA1 | 194 | 4.3 MB | 0.89 MB | Working on 2026-12-29 |
+| GORGE1 | 254 | 3.6 MB | 0.43 MB | Working on 2026-12-29 |
+| GROVE1 | 206 | 3.5 MB | 0.69 MB | Working on 2026-12-29 |
+| GCR6 | 41 | 0.9 MB | 0.22 MB | Working |
+| GEODE1 | 56 | 0.55 MB | 0.22 MB | Idle since 2026-12-28 |
+
+- **Reading.** The seat that stopped had sent less than half of what three working seats had sent, in fewer commits. So neither the number of turns nor the volume written explains it, and the guess in the paragraph above about live files is not supported. What set GRANITE1 apart is what it **read**: sources in full text and every group's live file, which is the case OpenAI's page names. One failure cannot settle this.
+- **So the limits above stand as a conservative count, and two things are added.** (i) A desk or literature seat reads sources by section or by abstract where that answers the question, and one desk seat serves one live wave. (ii) The execution agent's check V3 also reports any notice that a chat is nearing its limit; a seat that shows one is retired at that return.
+
 ## 4. Seats of finished rounds
 
 None of these is open. A stopped or lost seat is taken over only when the maintainer names it.
@@ -241,3 +258,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 19:17. Flows CLDC1/21 and CLDC1/22 issued (second live wave). Rows reserved: CCR1 and GLADE1 in `fm01`, GCR6 in `bi01`, CCR2 in `xp01`.
 - 2026-12-29, 22:13. Flows CLDC1/21 and CLDC1/22 closed. First digest pm01 CLDC1/23. CCR1, GCR6, CCR2 and GLADE1 have claimed their rows.
 - 2026-12-30, 12:31. §3b added: limits on a seat's life (five points for a GPT seat, four for a desk or literature seat, review at ten for a Claude seat; a live wave counts two). GRANITE1 retired.
+- 2026-12-30, 12:37. §3b: what is known about the ChatGPT conversation limit (OpenAI's pages; bytes sent by each GPT seat). The limits stand; reading load, not writing, is the likely cause.
