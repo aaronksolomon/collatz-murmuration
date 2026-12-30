@@ -31,3 +31,9 @@ Each run is recorded here before it starts and its outcome appended after. At mo
 (ii) At $K=28$, $T=K$, the two-sided count in each margin $d=1,\dots,6$ is at least the two-sided count at $d=0$.
 (iii) On each of the three known cycles the mass below $P^h$ is more than ten times the mass above.
 A failure of (i) refutes the independence heuristic at this size, in which case K′ is withdrawn. This is a table, not a proof: largest size $2^{28}$; the control is $R'$.
+
+**Outcome of run 2, appended at 21:25.** Record pushed alone first (`ff0ec93b`). The binary was written to `/tmp/two`, not `./two`, to keep it out of the repository; the commands were otherwise as recorded. After the record and before the run I ran `/tmp/two 12` once as a smoke test (size 12 is outside the run's domain; it printed 2,473 strip points, the expected $0.6036\cdot2^{12}$). The two processes took 27 seconds; exit 0; outputs [run2a.out](run2a.out) ($K=28$), [run2b.out](run2b.out) ($K=16..27$), [run2c.out](run2c.out) (cycles).
+
+- **(i) held.** Top band, $T=K$: $R$ between 1.101 ($K=17$) and 1.434 ($K=16$); for $K\ge18$ between 1.125 and 1.194. The control $R'$ lies between 1.125 and 1.320, and for $K\ge22$ agrees with $R$ to within 0.04. At $K=28$: $N=81{,}007{,}564$, $A_f=3{,}198{,}733$, $A_b=2{,}758{,}670$, $A_2=126{,}320$, $R=1.160$, $R'=1.151$. For $T=2K$ at $K=28$: $A_2=8{,}677$, $R=1.192$, $R'=1.135$.
+- **(ii) held.** At $K=28$ the two-sided counts at margins $d=0..6$ are 126,320; 520,335; 944,164; 1,187,380; 1,192,641; 1,001,065; 704,266. They peak at $d=3,4$ and then fall with the number of points, because from $d=5$ on most points survive (96 per cent at $d=10$).
+- **(iii) failed on the three-cycle.** Mass below $P^h$ over mass above: 3.4 for the cycle of $1+\pi$ (peak 4.83), 20.7 for $3+2\pi$ (peak 32.97), 29.6 for $11+8\pi$ (peak 197.0). Phases above $P^h$: 1, 1, 2. I had said "more than ten times" for each.
