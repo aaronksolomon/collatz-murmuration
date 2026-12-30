@@ -113,7 +113,7 @@ headings or sentences before issue.
 |---|---|---|
 | `chatgpt` | `6.3 Astra` | Light, Medium, High, Extra High, Pro |
 | `chatgpt` | `6.2 Sol` | Instant, Medium, High, Extra High, Pro |
-| `claude` | `Fable 5.2` or `Opus 5.6` | Low, Medium, High, Extra, Max where available |
+| `claude` | `Fable 5.2`, `Opus 5.6` or `Opus 5.5` | Low, Medium, High, Extra, Max where available |
 
 The program's usual GPT pair is `6.3 Astra` with `Pro`. Older records call
 it GPT 6 Pro. Use the launcher's current names when preparing a new flow.
@@ -130,6 +130,13 @@ request to Opus 5.5, and the chat then stays on that model (the
 maintainer's report of the app's notice, 2026-12-27; the six Opus seats of
 flow CLDC1/08 report the same). Each seat records in its header the model
 its session reports.
+
+**From 2026-12-29 (the maintainer, 19:05): write `Opus 5.5` in each Opus
+launch block.** The Claude interface now refuses this program's work on
+Opus 5.6 under its cryptography safeguard, and the seats of flow CLDC1/19
+were sent on Opus 5.5. The maintainer will test Opus 5.6 again in about a
+week. Until he reports that it works, the rule of the latest Opus is
+suspended.
 
 ## Validate and hand off
 

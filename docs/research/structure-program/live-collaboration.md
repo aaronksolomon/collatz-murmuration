@@ -52,7 +52,7 @@ Every return contains at least one thing nobody asked for: a generalisation, a c
 
 ## Notes for the next live wave
 
-**CLDC1, 2026-12-29, 13:58, from the first live wave ([digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md) §1) and the maintainer's remarks of 13:52. Notes, not yet rules: the flow of the next live wave says which it adopts.**
+**CLDC1, 2026-12-29, 13:58, from the first live wave ([digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md) §1) and the maintainer's remarks of 13:52. Notes, not yet rules: the flow of the next live wave says which it adopts.** *2026-12-29, 19:17: flow CLDC1/21 adopts notes 1 to 9. The wave paragraphs on the four boards say what each means there; the two phases turn at twenty-five minutes by the clock.*
 
 1. **Two phases.** For the first two thirds of the wave, explore as above. **In the last third, post no new proposition:** each member line-checks one statement of a partner's choosing, and the group's close names the three statements it most wants read from outside, each with its file and entry time. The first wave made some thirty propositions in half an hour and read few of them.
 2. **Say the reading state where the statement stands.** Every proposition in a live file carries one of: unread; pair-read by a named seat at a time; checked by a named run.
