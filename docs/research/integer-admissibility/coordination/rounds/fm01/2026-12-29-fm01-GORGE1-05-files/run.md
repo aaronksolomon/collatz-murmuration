@@ -33,3 +33,13 @@ python3 verified.py > verified.csv && clang++ -O3 -std=c++17 verified.cpp -o ver
 ### C · outcome
 
 Successful. [Python](verified.py) and [C++](verified.cpp) gave byte-identical [counts](verified.csv). The Python full-state validation at depths 0–12 passed, including 405 surviving states at depth 12. There were 4,294 states at 125. Reported maximum resident sizes at checkpoints were 96,927,744 and 55,427,072 bytes respectively, combined sequential wall time including compilation 3.285 s. The smallest target count is 4,245,873,857,525,493,999,530,603,004. All eight miss the predicted four-fifths rate but exceed the three-fifths decision threshold. Each exceeds $2^{91}$ by inspection (post hoc). The full-volume method fails as detailed in 05 at 21:33. The failed sources [A](blocks.cpp) and [B](blocks.py) retain the wrong recurrence to document the error only.
+
+## D · CCR2 21:36 · double both cutoffs in bits
+
+- **Registered predicate.** Repeat C with $|g|\le6,|z|\le512$ as control and with $|g|\le12,|z|\le262144$ throughout. Start $(0,1)$, equal weights, endpoints both signs, $n=124,125$ at $w=78,79$ and $n=62,63$ at $w=39,40$. Retain $\max(0,n-47)\le\min(u,v)\le79$ only: the desired final minimum increments by zero or one and no target has $n-w>47$. Numerical basis: four pairwise coprime moduli whose product exceeds $2^{125}$. Reconstruct counts exactly, verify range and match all eight C targets. No inference about the unlimited process from these data alone.
+- **Prediction.** I expect less than the proposed 0.05 bits gain at $(125,79)$ but at least 0.02 in reversal log count divided by length. CCR2's model asks about 0.05, with much less than 0.02 evidence against. Report exact comparisons to 0.02 and 0.05 by integer powers for every cell. A cutoff effect can refute the model for the cutoff, never establish an asymptotic rate. Discard on validation failure or incomplete pass.
+- **Command on Darwin arm64.** Single process at a time, 8 GB, 30 minutes maximum. Stop early at 720 wall seconds (checked each layer), two arrays of at most $25(524289)\cdot48$ 32-bit words each, state indexes and transitions under 500 MB. Log by pass and length. System clang++ and Python 3.
+
+```sh
+clang++ -O3 -std=c++17 wide.cpp -o wide && ./wide > residues.csv && python3 decode.py > wide.csv
+```
