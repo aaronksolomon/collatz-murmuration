@@ -73,3 +73,7 @@ clang++ -std=c++17 -O3 reentry.cpp -o reentry && ./reentry > reentry.csv
 ```sh
 clang++ -O3 -std=c++17 witness.cpp -o witness && ./witness > witness.txt
 ```
+
+### F · outcome
+
+Passed. [Source](witness.cpp) and [integer transcript](witness.txt). Total wall 7.253 s including compilation, peak reported resident size 23,707,648 bytes. Monotonicity and range passed. The minimum over **all** shell states and that over the restricted subset both give 12,152,696,847,026 versus the provisional 12,094,627,905,536. The mandatory first step plus 1200 layers gives combined lower numerator larger than the unit by 79,075,263,460. F uses no residue exclusion in the argument in 05 at 21:44. Its relative simplicity makes it preferable for checking the strict inequality. It is a second implementation by this author.
