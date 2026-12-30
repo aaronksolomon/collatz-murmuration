@@ -35,8 +35,8 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/21](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-21-flow.md) | **The second live wave, first turn:** thirteen launches. Towers: GROVE1, COBALT1 + CCR1. Digits: GALENA1, COPPER1 + GCR6. Pairs: GORGE1, CAIRN1 + CCR2. Other rings: CYGNUS1, COMET1 + GLADE1 (new GPT). Desk: GRANITE1. Two Fable seats; other Claude seats on Opus 5.5. | **Ready** |
-| [CLDC1/22](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-22-flow.md) | A second turn for the same thirteen seats. Staged launch by launch, only for seats the maintainer names. | **Ready, optional** |
+| [CLDC1/21](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-21-flow.md) | **The second live wave, first turn:** thirteen launches. Towers: GROVE1, COBALT1 + CCR1. Digits: GALENA1, COPPER1 + GCR6. Pairs: GORGE1, CAIRN1 + CCR2. Other rings: CYGNUS1, COMET1 + GLADE1 (new GPT). Desk: GRANITE1. Two Fable seats; other Claude seats on Opus 5.5. | Closed 2026-12-29. Thirteen sends, twelve returns; the desk (GRANITE1) went idle without its list. First digest pm01 CLDC1/23 |
+| [CLDC1/22](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-22-flow.md) | A second turn for the same thirteen seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused |
 | [CLDC1/19](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-19-flow.md) | **The reading wave, ordinary mode, no Fable seat:** COMET1 and CYGNUS1 (Opus, long-running, `xp01`), GROVE1 and GALENA1 (GPT, long-running), and three new readers (GCR6; CCR1 and CCR2 on Opus). | Closed 2026-12-29. Seven sends, seven returns; all Claude seats on Opus 5.5; digest pm01 CLDC1/20 |
 | [CLDC1/18](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-18-flow.md) | **A reading wave, ordinary mode:** seven readings of the statements that carry the first live wave. Long-running seats read across the lines (COBALT1, COPPER1, GROVE1, GALENA1); three new readers (GCR6; CCR1 and CCR2 on Opus). | Superseded before use by CLDC1/19: Claude readers on Opus |
 | [CLDC1/15](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-15-flow.md) | **The first live wave, first turn:** the nine resumes of CLDC1/12 with the checks rewritten after the outside review. | Closed 2026-12-29. Ran 2026-12-28, 22:03 to 22:40: nine sends, nine returns, three joint statements; digest pm01 CLDC1/17 |
@@ -80,6 +80,8 @@ resume GCR1 for it.
 
 **State at 19:17, 2026-12-29.** Open flows: CLDC1/21 (to run) and CLDC1/22 (optional second turn). The second live wave: four groups and a desk, each group with a fresh member; CCR1, GCR6 and CCR2 join rounds under their IDs, GLADE1 is new.
 
+**State at 22:13, 2026-12-29.** No flow is open. The second live wave returned (twelve of thirteen; GRANITE1's row reads working with no closing list) and has a first digest, pm01 CLDC1/23, written from the closes. C58 is refuted subject to one cited input. Proposed: a reading wave on the twelve statements the groups named. Nothing is drafted.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -93,12 +95,12 @@ round board for each assignment and its status.
 |---|---|---|
 | `oo01` | BAIKAL1, ONEGA1 | TAHOE1 (second generation) |
 | `cy01` | VEGA1 | RIGEL1 |
-| `bi01` | COPPER1, CINDER1 | GALENA1; GCR6 (joins 2026-12-29, reserved) |
+| `bi01` | COPPER1, CINDER1 | GALENA1, GCR6 (joined 2026-12-29) |
 | `pa01` | CITRINE1 | GRANITE1, GEODE1 |
-| `fm01` | COBALT1; CCR1 (joins 2026-12-29, reserved) | GORGE1, GROVE1; GLADE1 (new 2026-12-29, reserved) |
+| `fm01` | COBALT1, CCR1 (joined 2026-12-29) | GORGE1, GROVE1, GLADE1 (new 2026-12-29) |
 | `ld01` | — | GABBRO1 |
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
-| `xp01` | COMET1, CAIRN1, CYGNUS1; CCR2 (joins 2026-12-29, reserved) | — |
+| `xp01` | COMET1, CAIRN1, CYGNUS1, CCR2 (joined 2026-12-29) | — |
 | `as01` (retired) | CORAL1 | GLACIER1 |
 | `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6 |
 
@@ -195,3 +197,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 16:02. Flow CLDC1/18 superseded by CLDC1/19 (Claude readers on Opus: COMET1 and CYGNUS1 in place of COBALT1 and COPPER1). §3a: the rule on models by kind of work.
 - 2026-12-29, 19:09. Flow CLDC1/19 closed; digest pm01 CLDC1/20. §3a: Opus 5.5 until 5.6 is retested; what the cold checks and the paired reading showed.
 - 2026-12-29, 19:17. Flows CLDC1/21 and CLDC1/22 issued (second live wave). Rows reserved: CCR1 and GLADE1 in `fm01`, GCR6 in `bi01`, CCR2 in `xp01`.
+- 2026-12-29, 22:13. Flows CLDC1/21 and CLDC1/22 closed. First digest pm01 CLDC1/23. CCR1, GCR6, CCR2 and GLADE1 have claimed their rows.

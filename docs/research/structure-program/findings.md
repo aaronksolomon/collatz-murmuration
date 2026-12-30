@@ -256,6 +256,16 @@ Digest: [pm01 CLDC1/20](../integer-admissibility/coordination/rounds/pm01/2026-1
 - **On seats:** every long-running seat had its own line right and was out of date on the program around it. A new reader found the one misstatement that the authors and a long-running reader had passed over.
 - **Models:** Opus 5.6 is refused for this work by the interface; Opus 5.5 was used and decided the hardest step.
 
+## 5k. The second live wave (2026-12-29, 21:13 to 21:56)
+
+First digest, from the groups' closes: [pm01 CLDC1/23](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-23-int.md). Thirteen seats, four groups and a desk, a fresh member in each group. **Nothing below has an outside reader, and the steward has not read the bodies.**
+
+- **C58 is refuted,** subject to one cited input: for $3x+1$ the expected number of equal-weight reversals from displacement 1 is above 1 (certificate reproduced by three seats' programs and by the steward), though the partial sums to length 26 reach only $0.19$. The count is below 1 at the bias of C43 and above 1 at the fair one.
+- **Towers:** visits of one orbit to a band come in clusters; lags of intermediate length are excluded; the number of clusters is the open step.
+- **Digits:** the signed duality adopted; tying births on one unit leads back to the powers of 3 (C65); C52 through depth 72; in the control the rank condition is free in the limit and seeds reach $0.4493$.
+- **Other rings:** a quantitative gap between the two critical quartic orders; the complex tower keeps gaining cycles; no support for C61.
+- **Method:** every fresh member changed something; each group named three statements for outside reading; the desk did not return.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -280,3 +290,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-27, 22:02. Audit rows B5 and B8 applied; §5f added from the evening's five digests.
 - 2026-12-29, 12:36. §5i added: the first live wave.
 - 2026-12-29, 19:09. §5j added: the reading wave.
+- 2026-12-29, 22:13. §5k added: the second live wave, first digest.
