@@ -37,3 +37,11 @@ Identical domains, tests and no discards as in 1. [runner.py](runner.py) imports
 ## 5 · Finish the third panel · 21:41
 
 Same domain and limits on iteration as run 4 for O-i, from the beginning. [scan.js](scan.js), V8 BigInt with constant-space repeat detection until an exact replay is needed. Equivalent `node --max-old-space-size=1024 scan.js`. Cap 480 s cumulative active execution, 1 GiB target. Checkpoints per 100 starts. Compare 900 with run 4, stop on contradiction, keep all evidence. No new prediction. Exits without repeat cannot hide a cycle. Slow fallback checks every state if no exit or early detection. A full panel separates the matched counts seen through tails from those on the row.
+
+**Run 5 outcome · 21:42.** Complete, `ffb23112`, 20075 ms V8. The 900 checkpoint agrees. All 2400 nonzero starts, 2356 cap exits, 44 returns, no timeout. 39 starts reach three cycles of period 26 with minima 11, 55 and 15, the other five reach one cycle of period 16. A terminal checkpoint follows.
+
+```json
+{"name":"O-i","n":2400,"exits":2356,"timeout":0,"returns":44,"reach26":39,"periods":{"16":1,"26":3},"radii":[11,55,15],"witness":{"start":["-1","-2","-1","-3"],"tail":49,"point":["-6","6","-11","-8"],"best":"11"}}
+```
+
+For the outer loop the fast test is exact. A deterministic orbit that crosses the cap for the first time cannot have repeated earlier, since it would be confined to its pre-exit states. All non-exits are replayed with a full dictionary. The compressed odd step uses $j=(a+b-1)/2$, $q=j+c-d$ and returns $(1+j-2b-c-d,q+a+1,q,b-j+c+d)$ by expanding the step in [join.js](join.js).
