@@ -39,3 +39,11 @@ New proposed rank test. For both multipliers, every length $n=kr\le16$, $r$ a po
 ## Run 3 outcome
 
 Exit 0, peak RSS 18235392 bytes. [Program](structure.py), [output](structure.txt). Both lists match bit for bit. Peaks at 256, 512, 2048 are 126, 254, 1023, respectively. All 8698 and 13050 reduced-seed checks passed. For binomial and trinomial respectively 132210 and 110564 proper-span cases had every column simultaneously active, with zero exceptions. At full rank 39644 and 43292 failed to activate all columns. The per-phase table is for the 256 example. At width 64 there is no phase activating all columns even though the rank is four throughout.
+
+## Run 4 · wider quarter-window degree ranges
+
+Independent check of my proposed strengthening of GALENA1/06 at 22:31. For $6\le j\le50$ and binomial $f$ take all unit polynomials of degree at most $\lfloor8j/25\rfloor$. For $6\le j\le64$ and trinomial $f$ take all unit polynomials of degree at most $\lfloor j/4\rfloor$. Let $r$ be the largest power of two at most $\lceil16j/25\rceil$ in the first case and at most $j/2$ in the second. Divide out $f^a$ exactly, test $t=r-1-a$ lies in the prescribed window. Form the untruncated product by direct multiplication and test coverage of all residues modulo $r$, the proposed clipping bound and strict weight above $j/4$ on truncation. Print the tightest slack and largest lost weight for each range. Checkpoints per multiplier. CPython 3.12.16, RSS watchdog 1 GB, wall time 180 seconds.
+
+```
+/opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u clipping.py > clipping.txt
+```
