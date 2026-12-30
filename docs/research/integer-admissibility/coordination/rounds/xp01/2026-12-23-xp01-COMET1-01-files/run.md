@@ -229,3 +229,9 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - All three predictions held. (1) Single contracting places exactly at $n=7,8$, $13\le n\le17$, $19\le n\le30$, with two such places at $n=25,26$. (2) No single expanding place at any $n$. (3) A two-place expanding potential at $n=18$.
 - Beyond the predictions, for the linear parts: a **two-place expanding potential exists at every $3\le n\le30$**. A **two-place contracting potential exists at $n=5,6$, $9\le n\le12$ and $n=18$, and at no $n$ in $\{3,4\}$.**
 - Output [run22.out](run22.out). Wave 5 has used three runs (20, 21, 22).
+
+## Run 23 — prerecorded 2026-12-29, pushed with the entry that announces it and before execution
+
+- **Purpose.** Line-check of CYGNUS1/05 run 15 (21:38), shells $R=1$–$4$ of the tower $\alpha^2=\tau$, both signs of $\mu=\pm\bar\tau$, with a separate implementation written from the definition (generic multiplication reduced by $\alpha^4=\alpha^2-2$, division by $\alpha$ through $\alpha(\alpha-\alpha^3)=2$). The rules are run 15's: $10^5$ steps, escape above $10^{60}$, cycles keyed by least state. Script [run23.py](run23.py).
+- **Prediction (fixed in advance).** Every per-shell count (starts, periodic, escaped, undecided, new and cumulative cycles) agrees with run15.out for $R\le4$ for both signs. Run 15's published cumulative counts: $\mu_+$ 7, 16, 64, 111; $\mu_-$ 10, 17, 34, 45.
+- **Command.** `python3 run23.py > run23.out`. **Limits.** 30 minutes, 8 GB. Run 23 (fourth of wave 5).
