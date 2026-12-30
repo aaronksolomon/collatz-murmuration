@@ -59,3 +59,7 @@ The proof after run 4 suggests the same coverage when the multiplicity $a$ at a 
 ```
 /opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u gaps.py > gaps.txt
 ```
+
+## Run 5 outcome
+
+Exit 0, peak RSS 21086208 bytes. [Program](gaps.py), [output](gaps.txt). All 294773 coverage checks per multiplier passed, including 53500 and 20733 with multiplicity at least the chosen width. The gap comparison held on 4115 binomial orbits through width 16. All 561712 binomial quarter-window checks passed, including 1192 wrapped cases. At the chosen time only, equality occurred 54 times. The first had length 20, seed 33411, time 7, weight 5. This does not assert that 5 is its peak.
