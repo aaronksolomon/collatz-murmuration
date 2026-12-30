@@ -675,3 +675,45 @@ Error: time
 ```
 
 V8, 208.268 s. Time check fired after finishing B=71. Partial run only, no B=72. No failure or failed assertion on the completed depths. Counts from 65 onward provisional pending a separate check of the eight-position branch. Retain the stop and all completed cases.
+
+## Run 6 · V8 integer verification
+
+Check both branches of the eight-change search on B=8 through 11, by forcing budget 8 and comparing the entire candidate set with direct enumeration over units up to reflection. Expect positives in each branch and exact agreement. Print B, left count, right count for exactly 8 and the usual target line for the enlarged budget. Check controls at B=32,48,56,64,65,71,72. Print B, strict middle-half hits and binary changes on $1/4^B$, then adjacent changes through degree $4B$ for the formal inverse powers of the binomial and trinomial. Predict 1 and 2 in the dependent case, 8 and 6 in the dyadic polynomial cases. Full precision, same time and space bounds as run 4. A failed assertion blocks the eight-change extension. Bind the literal run 4 function as fn4, preserving source for the explicit substitutions.
+
+Save the following as the expression fn in JavaScript (V8, single thread).
+
+```javascript
+const fn=(minB,maxB,print)=>{
+ const script="("+fn4.toString()+")"
+ const branch=eval(script.replace("k=Math.floor((B-1)/8)","k=8").replace("for(let j=1;j<=k;j++){join", "let left8=0,right8=0;for(let j=1;j<=k;j++){join").replace("seen.add(v)","seen.add(v);if(j===8){if((x>>>24)<B)left8++;else right8++}").replace('print("target "', 'check(left8>0&&right8>0);for(let r=1n;2n*r<Q;r++)if(r%3n)check((hit(r,s)<=8)===seen.has(r));print("both "+[B,left8,right8].join(" "));print("target "'))
+ branch(minB,maxB,print)
+ for(let B of [32,48,56,64,65,71,72]){
+  const Q=4n**BigInt(B),N=4*B
+  let r=1n,mid=0,changes=0
+  for(let i=0;i<N;i++){
+   if(4n*r>Q&&4n*r<3n*Q)mid++
+   let t=2n*r%Q
+   if((2n*r>=Q)!==(2n*t>=Q))changes++
+   r=t
+  }
+  function inv(f){
+   let a=1n
+   for(let j=0;j<B;j++){
+    let t=a
+    a^=t<<1n
+    if(f===2)a^=t<<2n
+   }
+   let h=0,y=1n,u=0n
+   for(let i=0;i<=N;i++){
+    if(((y>>BigInt(i))&1n)!==0n){u|=1n<<BigInt(i);y^=a<<BigInt(i)}
+   }
+   if((a&1n)!==1n||(y&((1n<<BigInt(N+1))-1n))!==0n)throw Error("inverse")
+   for(let i=0;i<N;i++)h+=Number(((u^(u>>1n))>>BigInt(i))&1n)
+   return h
+  }
+  print("control "+[B,mid,changes,inv(1),inv(2)].join(" "))
+ }
+}
+```
+
+Invoke `fn(8,11,console.log)`.
