@@ -63,3 +63,13 @@ clang++ -std=c++17 -O3 reentry.cpp -o reentry && ./reentry > reentry.csv
 ### E · outcome
 
 [Source](reentry.cpp) and [table](reentry.csv). The 26-step compatibility inequalities passed, along with mass, bounds and horizon checks. Total wall 4.076 s, peak reported resident memory 78,872,576 bytes. At depth 1200 the lower and upper bin values rounded outward in billionths are 574307077 and 787274578. The row with $H=8,Z=8192$ suffices by itself. The resulting interval for C58 is $[1.038454172,1.339229845]$. Both predeclared expectations held, and the lower exceeds one. The 400-step lower is already above one. All bounds are candidate evidence. The extremes among inner boxes bound the same exterior probability, so simultaneous use is valid.
+
+## F · A single-payoff check of the candidate counterexample
+
+**Predicate and prediction.** Same integer starts, target and outer box as E. Independent implementation by the same author. Give a path stopped upon leaving the outer rectangle the provisional payoff $11/20$, the target one, fusion and deadline zero. Compute one lower array with scale $20\cdot2^{40}$, rounding down. Check after 1200 layers that every state in the inner rectangle $|g|\le8$, $|z|\le8192$ with $|g|=8$ or $2|z|+3^{|g|}>8192$ has value at least $11/20$. Try including **all** such states, also separately the necessary $g=0$ or $3\nmid z$ subset. No inverse transition or exact-exit ratio used. I predict the boundary test passes at least on that subset and $r+R>1$ under the provisional charge. Both the port test on a superset of reachable entries and the strict sum are required. Failure means this certificate is insufficient. No selection of another threshold. Discard on overflow, incomplete or failed arithmetic checks.
+
+**Command and limits.** Darwin arm64, system clang++, single process, integer half-sums, fixed buffers below 100 MB, 30 minutes and 8 GB maximum, earlier stop at 300 s wall, checkpoints every 300 layers. The online proof can be checked from this source and a proof of almost-sure return to gap zero followed by fusion.
+
+```sh
+clang++ -O3 -std=c++17 witness.cpp -o witness && ./witness > witness.txt
+```
