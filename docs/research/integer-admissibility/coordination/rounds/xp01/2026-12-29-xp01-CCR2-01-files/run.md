@@ -51,3 +51,24 @@ $H_{m,v}(1,-1)/(K^2/G)$ falls on the same rows from 0.054 to 0.020. **The frozen
 **Limits.** At most 10 minutes wall time, 4 GB memory; Python 3 with numpy. Script: `q2.py`.
 
 **Discard rule.** None. A disagreement with GORGE1's numbers is reported as found.
+
+## Q2 · outcome, appended 21:47
+
+**Ran** 21:46:23 to 21:46:31, exit 0, within the limits; no evenness failure. Output: [Q2.out](Q2.out); script: [q2.py](q2.py).
+
+At horizon 1200, with 162,224 port states:
+- $\min_BW=12152696847026$, against $cD=12094627905536$;
+- $r$ numerator $9505238353800$ and $R$ numerator $12564069465180$, both over $D=21990232555520$;
+- $r+R-D=79075263460$.
+
+**All four integers equal GORGE1's (fm01 GORGE1/05 21:44) exactly.** Horizons 600 and 1000 also pass, with excesses $71984447343$ and $79036115496$.
+
+## Q3 · recorded 21:47, before the run: does the chain reproduce direct enumeration?
+
+**Purpose.** Q2 shares GORGE1's model, so it cannot catch a model error common to both. Q3 checks the model's semantics against CAIRN1's class enumeration.
+
+**Computation.** Propagate exact masses forward from $(0,1)$ and from $(0,-1)$ with Q2's transition rule, untruncated (a dict of states). Report the first-visit (positive time) and first-fusion masses for $n\le26$, and compare them with [M2.out](../2026-12-29-xp01-CAIRN1-05-files/M2.out) at $n=10,20,26$.
+
+**Limits.** 5 minutes, 2 GB. Script `q3.py`.
+
+**Discard rule.** None.
