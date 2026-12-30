@@ -23,3 +23,9 @@ Sandbox: the seat's own cloud workspace, 2 cores, 8 GB, exact integer arithmetic
 ## Run M4 — recorded 2026-12-29 21:36, before it started
 
 M3's program, with the cut tightened to $h>16$ or $|z|>2^{14}$ (undecided). Lengths up to 400, 13 minutes per sign. Same rigour: truncated mass is only ever counted as undecided. Program: [chain.py](chain.py), with `HMAX = 16` and `ZMAX = 1 << 14` (the only change).
+
+**M4 result (21:39).** [M4.out](M4.out).
+
+## Run M5 — recorded 2026-12-29 21:41, before it started
+
+M4's program, copied to [chain5.py](chain5.py) with the cut at $h>20$ or $|z|>2^{17}$ and a stop after 170 seconds per sign; memory is watched by the sandbox limit. Same rigour. Its purpose is a larger box: the exact undecided mass $U_n=1-V_n-F_n$ is bounded above by $1-V_n^{\rm box}-F_n^{\rm box}$, which tests CCR2 21:34 §2 (local exponent rising from 0.20 toward 0.5).
