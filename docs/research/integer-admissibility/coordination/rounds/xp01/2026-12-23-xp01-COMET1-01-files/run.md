@@ -213,3 +213,14 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** COMET1/06, object (ii): a census panel for $x^n-2x^{n-1}-2x+2$ at $n=17,18,19$ (18 has only mixed places; 17 and 19 have a place where both branches contract). Map on $\mathbb Z[B]$: $x\mapsto x/B$ for $x$ even, $x\mapsto x-(x-1)/B$ for $x$ odd. The same 3,000 seeded starts with coefficients in $\{-1,0,1\}$ at each $n$, at most 20,000 steps each, escape at coefficient size $10^{12}$. Also the fair-parity drift at each place other than the tiling one. Script [run21.py](run21.py).
 - **Predictions (fixed in advance; guesses).** (1) The aggregate drift outside the tiling place is positive and below $10^{-8}$ at all three degrees (from $b_n\approx2+2^{2-n}$). (2) At 17 and 19, a positive share of starts escape. (3) At 18 also a positive share escape, and the share lies between those at 17 and 19.
 - **Command.** `python3 run21.py > run21.out`. **Limits.** 30 minutes, 8 GB. Run 21 (second of wave 5).
+
+**Run 21 result (2026-12-29).**
+- *Predictions (2) and (3):* held. At $n=17,18,19$ all 3,000 starts escaped (coefficients above $10^{12}$): no cycle reached, nothing open. So (3) held only in a degenerate way, with equal shares of 1.
+- *Prediction (1): not tested, because of a defect in the script.* It rounds each place's drift to four decimals before summing, so the printed aggregates ($4\cdot10^{-4}$, $-2\cdot10^{-4}$, $2\cdot10^{-4}$) are rounding noise. The per-place drifts are unaffected: at 18 they run from $-1.065$ (the real place $r\approx0.903$) to $+0.332$, with one pair near neutral ($+0.0065$).
+- Output [run21.out](run21.out).
+
+## Run 22 — prerecorded 2026-12-29, pushed with the entry that announces it and before execution
+
+- **Purpose.** COMET1/06, object (ii), GALENA1's question whether two places can do what one cannot, **for the linear parts only**. For $3\le n\le30$: the vectors $(\log e_p,\log o_p)$ at the places other than the tiling one; whether one place has both slopes above 1, or both below; and whether nonnegative weights on two places give both weighted sums positive, or both negative. Decided exactly on the vectors by the two-dimensional cone test. Script [run22.py](run22.py).
+- **Predictions (fixed in advance).** (1) Single contracting places exactly at $n=7,8$, $13\le n\le17$, $19\le n\le30$, reproducing GALENA1/07 §2.1. (2) No single place expands on both branches at any $n$ (GALENA1 proved this). (3) A two-place **expanding** potential exists at $n=18$. No prediction at the other degrees.
+- **Command.** `python3 run22.py > run22.out`. **Limits.** 30 minutes, 8 GB. Run 22 (third of wave 5).
