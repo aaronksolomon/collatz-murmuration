@@ -179,3 +179,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** Review COMET1/05, item (b): an exact check of the converse covering of GALENA1/06 (22:08) as read by COPPER1/09 (22:19). For $8\le B\le40$, $\ell=\lceil\theta B\rceil$, $L=\lfloor B/8\rfloor$, and 60 seeded units $r$ per $B$ (below $3^{\min(B,12)}$, prime to 3): every miss $(d,i)$ with $d\le L$, $\lceil\ell/2\rceil\le i<\ell$. Checks: (1) $h\ge d\ge g$, $e<\theta w$, $b-w\ge0$; (2) $A$ odd, positive, exact; (3) the pointwise charge: every change of $A3^t$ at cell $k-1$ ($t<\lceil0.64w\rceil$, $k\le w$) gives a hit at (depth $h-t$, time $b-k$), or, for $k\ge2$, at time $b-k+1$. Script [run17.py](run17.py); exact integer arithmetic.
 - **Prediction (fixed in advance).** No failure of (1), (2) or (3).
 - **Command.** `python3 run17.py > run17.out`. **Limits.** 30 minutes, 8 GB. Run 17 (first of wave 4).
+
+**Run 17 result (2026-12-29).** As predicted: 28,735 misses and 60,569 charged changes, no failure of (1), (2) or (3). Wall time 0.1 s. Output [run17.out](run17.out).
+
+## Run 18 — prerecorded 2026-12-29, pushed alone before execution
+
+- **Purpose.** Review COMET1/05, item (e): an exact check of GALENA1/06 22:09 (second entry), the transfer for coprime bases, at its proof's three places. Pairs $(B,C)$: (2,3), (3,2), (2,5), (5,2), (3,4), (4,3), (6,5), (5,6). Take $10\le J\le60$, 40 seeded $a<B^8$ with $B\nmid a$ for each $J$, and every miss $(d,i)$ with $d\le L$ and $\lceil J/2\rceil\le i<J$. Checks: (1) $h\ge d\ge g$, $b\ge L$, $b-w\ge0$, $e<w/\gamma$; (2) $C\nmid A$; (3) every dual hit $\|AB^t/C^k\|\ge\tau$ ($t<w$, $k\le w$) gives a hit at (depth $h-t$, time $b-k$), or for $k\ge2$ at time $b-k+1$. Script [run18.py](run18.py).
+- **Prediction (fixed in advance).** No failure, for every pair.
+- **Command.** `python3 run18.py > run18.out`. **Limits.** 30 minutes, 8 GB. Run 18 (second of wave 4).
