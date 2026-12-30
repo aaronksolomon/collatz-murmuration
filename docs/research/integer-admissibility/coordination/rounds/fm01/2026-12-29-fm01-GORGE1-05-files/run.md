@@ -77,3 +77,15 @@ clang++ -O3 -std=c++17 witness.cpp -o witness && ./witness > witness.txt
 ### F · outcome
 
 Passed. [Source](witness.cpp) and [integer transcript](witness.txt). Total wall 7.253 s including compilation, peak reported resident size 23,707,648 bytes. Monotonicity and range passed. The minimum over **all** shell states and that over the restricted subset both give 12,152,696,847,026 versus the provisional 12,094,627,905,536. The mandatory first step plus 1200 layers gives combined lower numerator larger than the unit by 79,075,263,460. F uses no residue exclusion in the argument in 05 at 21:44. Its relative simplicity makes it preferable for checking the strict inequality. It is a second implementation by this author.
+
+## G · Direct escape and first signed return
+
+**Domain.** Fair signed states as E, from $+1$ taking a mandatory first step. Stop on fusion or either sign at gap zero. Propagate lower masses for fusion, first hit at negative sign, exit, and first hit at positive sign. Price the unresolved exterior using 21:40 on the whole shell of 21:44 ($|g|=H$ or $2|z|+3^{|g|}>Z$ inside the inner rectangle). Outer bounds $(13,131072)$, inner bounds $(10,32768)$, horizon 1600. Round down each probability with denominator $2^{31}$, half sums in wider arithmetic. Report conditional first negative hit $b$ (unconditional mass from the positive start), no later sign $q$ and the raw counts. Use the lower and upper prices for each event against the sum of both competing events. No residue exclusion.
+
+**Prediction and disposition.** Expect $1/4<q<.295$ certified. Compare $b/[q(q+2b)]$ by outward bounds with E. If the intervals do not overlap, suspend the disputed conclusions. Discard G on incomplete layers, invalid mass or zero denominator on a shell state. No target selected after measurement.
+
+**Command and limits.** Darwin arm64, system clang++, serial. Two arrays below 250 MB together, transitions below 100 MB, cap 8 GB. Time limit 30 minutes, stop at 200 s wall, checkpoints every 200 layers.
+
+```sh
+clang++ -O3 -std=c++17 escape.cpp -o escape && ./escape > escape.txt
+```
