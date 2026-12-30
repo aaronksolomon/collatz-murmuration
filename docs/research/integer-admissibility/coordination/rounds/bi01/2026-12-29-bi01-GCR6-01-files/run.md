@@ -37,3 +37,13 @@ Execution here uses the connected GPT equivalent, one platform background cell `
 | Run 4 line 1 | 4096 | 1844 (1408, 4) | 1844 (1408, 4) | 1840 (4028, 1) |
 
 For each input and cut the minimum and maximum ranks coincide. Control rank one. In order $k=2,4,8,16,32,64$, ranks are $(2,4,8,16,26,49)$ for run 2 and $(2,4,8,15,24,45)$ for run 4. For all larger cuts in these two examples the rank is $r$. The common low lengths are 16 and 20 respectively. Thus both requested peaks hold and both seeds fail the all-feasible-splits requirement. This certifies the fixed inputs only.
+
+## Run 2 · frozen plan before execution
+
+**Function field, pointwise binomial.** Test one new fixed candidate and two negative rank controls from [COPPER1 run1.out](../2026-12-29-bi01-COPPER1-10-files/run1.out), lines 1, 2 and 3, blob `1b06f25f5dfbc858c75acb75962ced86804546e4` at the same b9e46748 revision as the unchanged verifier. Use all run 1 definitions, full phase and cut domains, control 1 at 256, limits, per-event streaming, discard rules and adverse/null reporting. One new independent V8 cell `GCR6-wave9-check2`, store/status by that key, retain all events in `small.jsonl`, callback as above. No new search. Reproduction command in input order:
+
+```sh
+node verify.cjs control run1.out@1 run1.out@2 run1.out@3 > small.jsonl
+```
+
+**Predictions.** All three exact periods $q=64K$ for $K=8,16,32$, maxima 249, 489, 968 first at 246, 462, 640 respectively. In particular $249<252=63q/128$ at 512. Predict **full row rank at every phase and every full-length dyadic cut with $k\le q/k$** at $q=512$ (finest $k=16$). One deficient phase there defeats the rank target. For each of the larger two lengths predict failure at $k=32$ at every phase by the common word bound at 21:38. No ranking across offsets, no arbitrary non-dyadic lengths, no conclusion on an unbounded sequence. Control predictions as before.
