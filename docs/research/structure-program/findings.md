@@ -246,6 +246,16 @@ Digest: [pm01 CLDC1/17](../integer-admissibility/coordination/rounds/pm01/2026-1
 - **Integers, multiplier 5.** Two conjectures on reciprocal sums along orbits (C56, C57).
 - **The steward's proposal:** a reading wave on six statements, then a second live wave ([digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-17-int.md) §6).
 
+## 5j. The reading wave (2026-12-29, flow CLDC1/19)
+
+Digest: [pm01 CLDC1/20](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-20-int.md). Seven readers, none of whom took part in what it read; no Fable seat.
+
+- **Nothing that carries the first live wave was disputed.** The duality, the cap, Theorems P and S, B′, Lemmas G and D, the cubic, Theorems H and F, the control's reduction, lemma and seed, and the occupation bound were all accepted, with restrictions recorded in the ledger.
+- **Corrections of substance:** the history of a birth is that of the *signed* seed; the proved exponent in the control is $\log_2\tfrac32$; F's consequence concerns sparse slow points and says nothing about returns; Lemma G's degree-two conclusion needs a unit.
+- **Added by readers, unread:** a second exact census of the fourth-root tower to $10^{10}$ with the same single cycle; three obstructions to a low peak in the control; the degrees of the near-driftless family that have a certificate (7, 8, 13 to 17, from 19); the occupation bound uniform in the start and in the bias; the two directions of the duality do not feed each other.
+- **On seats:** every long-running seat had its own line right and was out of date on the program around it. A new reader found the one misstatement that the authors and a long-running reader had passed over.
+- **Models:** Opus 5.6 is refused for this work by the interface; Opus 5.5 was used and decided the hardest step.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -269,3 +279,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-27, 19:06. §5e added: FM01 wave 1 and BI01 wave 4 (first part).
 - 2026-12-27, 22:02. Audit rows B5 and B8 applied; §5f added from the evening's five digests.
 - 2026-12-29, 12:36. §5i added: the first live wave.
+- 2026-12-29, 19:09. §5j added: the reading wave.

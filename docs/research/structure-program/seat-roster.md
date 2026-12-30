@@ -35,7 +35,7 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/19](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-19-flow.md) | **The reading wave, ordinary mode, no Fable seat:** COMET1 and CYGNUS1 (Opus, long-running, `xp01`), GROVE1 and GALENA1 (GPT, long-running), and three new readers (GCR6; CCR1 and CCR2 on Opus). | **Ready** |
+| [CLDC1/19](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-19-flow.md) | **The reading wave, ordinary mode, no Fable seat:** COMET1 and CYGNUS1 (Opus, long-running, `xp01`), GROVE1 and GALENA1 (GPT, long-running), and three new readers (GCR6; CCR1 and CCR2 on Opus). | Closed 2026-12-29. Seven sends, seven returns; all Claude seats on Opus 5.5; digest pm01 CLDC1/20 |
 | [CLDC1/18](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-18-flow.md) | **A reading wave, ordinary mode:** seven readings of the statements that carry the first live wave. Long-running seats read across the lines (COBALT1, COPPER1, GROVE1, GALENA1); three new readers (GCR6; CCR1 and CCR2 on Opus). | Superseded before use by CLDC1/19: Claude readers on Opus |
 | [CLDC1/15](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-15-flow.md) | **The first live wave, first turn:** the nine resumes of CLDC1/12 with the checks rewritten after the outside review. | Closed 2026-12-29. Ran 2026-12-28, 22:03 to 22:40: nine sends, nine returns, three joint statements; digest pm01 CLDC1/17 |
 | [CLDC1/16](../integer-admissibility/coordination/rounds/pm01/2026-12-28-pm01-CLDC1-16-flow.md) | A second turn for the same nine seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused: no seat stopped while a partner worked |
@@ -74,6 +74,8 @@ resume GCR1 for it.
 
 **State at 16:02, 2026-12-29.** Flow CLDC1/19 is the only open flow. It replaces CLDC1/18, which was not run: by the maintainer's direction of 16:00 the Claude readers are Opus seats. COBALT1 and COPPER1 are not resumed for reading.
 
+**State at 19:09, 2026-12-29.** No flow is open. The reading wave returned and is digested in pm01 CLDC1/20: nothing load-bearing was disputed. Proposed: the second live wave, four groups and a desk, with CCR1, GCR6 and CCR2 joining as fresh members. Nothing is drafted until the maintainer answers.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -94,7 +96,7 @@ round board for each assignment and its status.
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
 | `xp01` | COMET1, CAIRN1, CYGNUS1 | — |
 | `as01` (retired) | CORAL1 | GLACIER1 |
-| `pm01` independent reviews | CCR1, CCR2 (reserved by flow CLDC1/19) | GCR1, GCR2, GCR3, GCR4, GCR5; GCR6 (reserved by flow CLDC1/19) |
+| `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6 |
 
 CANYON1's reservation in `fm01` was withdrawn before claim. The CINDER1
 takeover in CLDC1/08 preserves the seat ID.
@@ -124,6 +126,10 @@ takeover in CLDC1/08 preserves the seat ID.
 **The first data.** Flow CLDC1/19 gives one list of statements to a long-running seat of another line (COMET1) and to a new seat (GCR6). The steward compares what each finds.
 
 **Models by kind of work (maintainer, 2026-12-29, 16:00).** Where a Claude seat reads or reviews, it is an Opus seat. Fable seats are kept for the hardest exploratory and creative work. Reading also stays out of the lead seats' chats, which keeps them shorter. A step that an Opus reader cannot decide is named and goes to a Fable seat in the next live wave.
+
+**Opus 5.5 for now (maintainer, 2026-12-29, 19:05).** The Claude interface refuses this work on Opus 5.6 under its cryptography safeguard. Until the maintainer has tested 5.6 again, in about a week, **flows name Opus 5.5 for every Opus seat.** The rule "always the latest Opus" resumes when 5.6 can be used.
+
+**What flow CLDC1/19 showed (2026-12-29; [digest](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-20-int.md) §§3, 4).** *Cold checks, four seats:* each had its own line right, with the last correction to its own work, and each was out of date on the program around it. So no seat is stale in its track, and the loss is sideways; the state page at every resume and mixing across lines answer it. *One list, two readers:* the long-running reader of another line checked by machine and found a structural remark; the new reader found the one misstatement that the authors, a partner's check and the long-running reader had passed over. One comparison, with the systems differing as well. *Opus 5.5* decided the step the steward thought it might not.
 
 ## 4. Seats of finished rounds
 
@@ -183,3 +189,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 12:36. Flows CLDC1/15 and CLDC1/16 closed. Digest pm01 CLDC1/17.
 - 2026-12-29, 13:58. Flow CLDC1/18 issued (reading wave); GCR6, CCR1, CCR2 reserved; §3a added (seat age, retirement and mixing).
 - 2026-12-29, 16:02. Flow CLDC1/18 superseded by CLDC1/19 (Claude readers on Opus: COMET1 and CYGNUS1 in place of COBALT1 and COPPER1). §3a: the rule on models by kind of work.
+- 2026-12-29, 19:09. Flow CLDC1/19 closed; digest pm01 CLDC1/20. §3a: Opus 5.5 until 5.6 is retested; what the cold checks and the paired reading showed.
