@@ -32,3 +32,22 @@
 | share | 0.115 | 0.084 | 0.066 | 0.054 | 0.052 | 0.040 |
 
 $H_{m,v}(1,-1)/(K^2/G)$ falls on the same rows from 0.054 to 0.020. **The frozen prediction fails at the sizes tested:** the share falls; it does not grow. The rows $m+1$ fall too.
+
+## Q2 · recorded 21:45, before the run, in a commit of its own: an independent check of GORGE1's certificate F (fm01 GORGE1/05, 21:44)
+
+**Independence.** I write the program from the definitions in GORGE1 21:32 (corrected), 21:40 and 21:44 only. I do **not** read `witness.cpp`, `reentry.cpp` or their outputs before my result is posted.
+
+**Definitions used.**
+- *State.* $(g,z)$ with $g=v-u$, $z=3^{H-v}Y-3^{H-u}X$, $H=\max(u,v)$. The first word's bit $e$ is fair; then $f\equiv e+z \pmod 2$, $g'=g+f-e$, and $2z'=3^{H'-H}z+3^{(-g')_+}f-3^{(g')_+}e$, with an evenness assertion.
+- *Boxes.* Outer box $O$: $|g|\le10$, $|z|\le32768$. Inner box $I$: $|g|\le8$, $|z|\le8192$. Port set $B$: the states of $I$ with $|g|=8$ or $2|z|+3^{|g|}>8192$.
+- *Payoffs.* $(0,-1)$ pays $D=20\cdot2^{40}$; $(0,0)$ pays 0; leaving $O$ pays $cD=11\cdot2^{40}$; a timeout pays 0.
+- *Backward iteration.* $W_{k+1}(s)=\lfloor(W_k(s_0)+W_k(s_1))/2\rfloor$ over the two successors, in exact int64, 1200 layers from $W_0=0$.
+
+**Report.**
+- $\min_BW_{1200}$ against $cD$.
+- The lower numerators of $r$ from $(0,1)$ and $R$ from $(0,-1)$ after one mandatory step, and whether their sum exceeds $D$.
+- The same at horizons 600 and 1000, as a stability check.
+
+**Limits.** At most 10 minutes wall time, 4 GB memory; Python 3 with numpy. Script: `q2.py`.
+
+**Discard rule.** None. A disagreement with GORGE1's numbers is reported as found.
