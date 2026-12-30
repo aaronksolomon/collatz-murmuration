@@ -330,3 +330,87 @@ maxrss 127123456
 ```
 
 REJECT this output despite exit 0. At B=5 the witness 922 exceeds Q=243. At B=12 the target witness 538921 exceeds Q=531441. Several decimal outputs have impossible leading zeros. The printed stream contradicts the source, which uses residues strictly below Q and an unpadded decimal conversion. Cause unknown. Agreement with run 1 cannot validate either table. Quarantine run 1 too. I will repeat from scratch in a separate arithmetic runtime and use only independently checked results.
+
+## Run 3 · V8 integer verification
+
+Repeat B=1 to 48 without the shell or either executable. Balanced signed lists, modular interval by binary search. Direct set equality through 12 with the enlarged budget, full minima there from a separate direct loop, all witnesses checked from the binary quotient and from doubling. Print direct B size minimum, then target B size restricted minimum or dash, violations, witness (0 if empty). Predict no failure of C52. Check discrepancies against both quarantined streams. Any assertion failure invalidates this run. Expected below 1 GiB, 180 s check at each depth.
+
+Save the following as the expression fn in JavaScript (V8, single thread).
+
+```javascript
+const fn=(loB,hiB,print)=>{
+const start=Date.now()
+function check(t){if(!t)throw Error("failed check")}
+for(let B=loB;B<=hiB;B++){
+ const Q=3n**BigInt(B),s=2*B,D=2n**BigInt(s+1),mask=D-1n
+ const k=Math.floor((B-1)/8), test=B<=12?Math.min(s,4):k
+ const candidates=new Set(), small=[]
+ function tally(v,n){
+   let h=0
+   for(let i=0;i<n;i++){if(4n*v>Q&&4n*v<3n*Q)h++;v=2n*v%Q}
+   return h
+ }
+ function back(v,n){while(n-->0)v=(v%2n?v+Q:v)/2n;return v}
+ function parts(t,firstSign,fn){
+   function rec(i,n,total,sign,first){
+     if(!n)return fn(total&mask,first,i-1)
+     for(let a=i;a<=s-n;a++)rec(a+1,n-1,total+sign*(Q<<BigInt(s-a)),-sign,first<0?a:first)
+   }
+   rec(0,t,0n,firstSign,-1)
+ }
+ for(let j=1;j<=test;j++){
+   let p=j>>1,Y=[]
+   parts(j-p,p%2?1n:-1n,(y,f)=>Y.push({y,f}))
+   Y.sort((a,b)=>a.y<b.y?-1:a.y>b.y?1:0)
+   parts(p,-1n,(x,_,last)=>{
+     const a=(-x-(j%2?Q:0n))&mask
+     function visit(lo){
+       let l=0,r=Y.length
+       while(l<r){let m=(l+r)>>1;if(Y[m].y<=lo)l=m+1;else r=m}
+       let hi=lo+Q
+       for(;l<Y.length&&Y[l].y<hi;l++){
+         if(last>=Y[l].f)continue
+         let c=Y[l].y-lo
+         if(c%3n===0n)continue
+         let v=back(c,s+1)
+         check(0n<c&&c<Q&&0n<v&&2n*v<Q&&v%3n&&D*v%Q===c&&tally(v,s)===j&&!candidates.has(v))
+         candidates.add(v)
+         if(j<=k)small.push(v)
+       }
+     }
+     visit(a)
+     if(a+Q>D)visit(a-D)
+   })
+ }
+ if(B<=12){
+   let n=0,best=4*B
+   for(let v=1;2*v<Number(Q);v++)if(v%3){
+     let a=v,h=0
+     for(let i=0;i<2*s;i++){
+       if(4*a>Number(Q)&&4*a<3*Number(Q))h++
+       a=(2*a)%Number(Q)
+       if(i+1===s){
+         check((h<=test)===candidates.has(BigInt(v)))
+         if(h<=test)n++
+       }
+     }
+     best=Math.min(best,h)
+   }
+   check(n===candidates.size)
+   print("direct "+[B,n,best].join(" "))
+ }
+ let m=Infinity,w=0n,bad=0
+ for(let v of small)for(let r of [v,back(v,s)]){
+   let h=tally(r,2*s)
+   let bits=(r*(1n<<BigInt(2*s+1))/Q).toString(2).padStart(2*s+1,"0")
+   check(0n<r&&r<Q&&r%3n&&bits.length===2*s+1&&h===bits.split("").filter((x,i)=>i&&x!==bits[i-1]).length)
+   if(h<m){m=h;w=r}
+   if(4*h<B){bad++;print("failure "+B+" "+r)}
+ }
+ print("target "+[B,small.length,w?m:"-",bad,w].join(" "))
+ if(Date.now()-start>180000)throw Error("time")
+}
+}
+```
+
+Invoke `fn(1,48,console.log)`.
