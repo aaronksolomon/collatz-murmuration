@@ -127,3 +127,136 @@ maxrss 10928128
 ```
 
 Both checks passed. Through 12 the complete small sets agree. Through 32 no bad full word survives the necessary poor-half test. The restricted minimum is not a global minimum. There are seven reflected half candidates at 32, none giving a count below 29 on either side.
+
+## Run 2 · C52 sorted modular join
+
+Test B=1 to 48. Rebuild every candidate set of run 1 using an even left length and sorted right list, an increasing pointer with reset on wrap, 192-bit modular arithmetic. Check complete sets against direct enumeration through depth 12 with enlarged budget. Predict the target counts and restricted minima agree with run 1 through 32, and no violation through 48. Print label, depth, number of reflected half candidates, least full count over both placements or dash, number of violations counting placements and a full starting numerator realizing that least count (0 if absent). Stop and inspect before extending on disagreement, failed assertion or violation. One process, expected under 1 GiB, limit 300 s.
+
+Command (save the Python block to the named path)
+
+`timeout 300 python3 /tmp/galena1_bi01_w9_r2.py 1 48`
+
+```python
+import os,sys,subprocess,tempfile,resource
+src=r"""
+#include <algorithm>
+#include <cassert>
+#include <cstdint>
+#include <iostream>
+#include <set>
+#include <string>
+#include <vector>
+using namespace std;
+using U=unsigned __int128;
+using W=uint64_t;
+struct Key { U l; W h; int first,last; };
+bool operator<(Key a,Key b){return a.h!=b.h ? a.h<b.h : a.l<b.l;}
+U Q,LM;
+W HM;
+int s;
+Key zero{},q{},term[145];
+Key add(Key a,Key b){
+    U l=a.l+b.l;
+    return {l&LM,(a.h+b.h+(l<a.l))&HM,0,0};
+}
+Key sub(Key a,Key b){
+    return {(a.l-b.l)&LM,(a.h-b.h-(a.l<b.l))&HM,0,0};
+}
+vector<Key> table[5];
+void gen(int n,int d,int f,int i,Key a){
+    if(n==d){a.first=f;a.last=i-1;table[n].push_back(a);return;}
+    for(int b=i;b<=s-(n-d);++b)
+        gen(n,d+1,d?f:b,b+1,d%2?sub(a,term[b]):add(a,term[b]));
+}
+void build(int n){
+    if(table[n].size())return;
+    size_t count=1;
+    for(int i=1;i<=n;i++)count=count*(s+1-i)/i;
+    table[n].reserve(count);
+    gen(n,0,s,0,zero);
+    assert(table[n].size()==count);
+    sort(table[n].begin(),table[n].end());
+}
+U back(U r,int n){
+    while(n--)r=(r+(r%2?Q:0))>>1;
+    return r;
+}
+int hits(U v,int n){
+    int m=0;
+    while(n--){m+=(Q<4*v && 4*v<3*Q); v*=2;if(v>=Q)v-=Q;}
+    return m;
+}
+string dec(U v){
+    string a;
+    do{a=char('0'+int(v%10))+a;v/=10;}while(v);
+    reverse(a.begin(),a.end());return a;
+}
+void solve(int B,int budget,bool direct){
+    s=2*B;
+    Q=1;for(int i=0;i<B;i++)Q*=3;
+    q={Q,0,0,0};
+    LM=s+1>=128?~U(0):(U(1)<<(s+1))-1;
+    HM=s+1<=128?0:(W(1)<<(s+1-128))-1;
+    Key t=q;
+    for(int i=s-1;i>=0;i--){t=add(t,t);term[i]=sub(zero,t);}
+    set<U> A;
+    for(int j=1;j<=budget;j++){
+        int n=(j/4)*2+(j%4==3?2:0);
+        assert(n%2==0 && n<=4 && j-n<=4);
+        build(n);build(j-n);
+        auto& X=table[n];auto& Y=table[j-n];
+        size_t pos=0;
+        Key prev=zero;
+        for(auto it=X.rbegin();it!=X.rend();++it){
+            Key x=*it,lo=sub(sub(zero,x),j%2?q:zero),hi=add(lo,q);
+            if(lo<prev)pos=0;
+            prev=lo;
+            while(pos<Y.size() && !(lo<Y[pos]))pos++;
+            auto accept=[&](Key y){
+                if(x.last>=y.first)return;
+                Key c=sub(y,lo);
+                assert(!c.h && c.l && c.l<Q);
+                if(c.l%3==0)return;
+                U v=back(c.l,s+1);
+                assert(2*v<Q && hits(v,s)==j && v%3);
+                assert(A.insert(v).second);
+            };
+            if(hi<lo){
+                for(size_t a=pos;a<Y.size();a++)accept(Y[a]);
+                for(size_t a=0;a<Y.size() && Y[a]<hi;a++)accept(Y[a]);
+            }else for(size_t a=pos;a<Y.size() && Y[a]<hi;a++)accept(Y[a]);
+        }
+    }
+    if(direct){
+        set<U> ref;
+        for(U v=1;2*v<Q;v++)if(v%3 && hits(v,s)<=budget)ref.insert(v);
+        assert(ref==A);
+    }
+    int best=999,bad=0; U witness=0;
+    for(U v:A)for(U r:{v,back(v,s)}){
+        int m=hits(r,2*s);
+        if(m<best){best=m;witness=r;}
+        if(4*m<B){++bad;cout<<"failure "<<B<<" "<<dec(r)<<endl;}
+    }
+    cout<<(direct?"cross ":"target ")<<B<<" "<<A.size()<<" "<<(A.empty()?"-":to_string(best))<<" "<<bad<<" "<<dec(witness)<<endl;
+    for(auto& a:table)vector<Key>().swap(a);
+}
+int main(int argc,char** argv){
+    assert(argc==3);
+    int l=stoi(argv[1]),h=stoi(argv[2]);
+    assert(1<=l && l<=h && h<=72);
+    for(int B=l;B<=h;B++){
+        if(B<=12)solve(B,min(4,2*B),true);
+        solve(B,(B-1)/8,false);
+    }
+}
+"""
+with tempfile.TemporaryDirectory() as d:
+    code=os.path.join(d,'a.cpp')
+    exe=os.path.join(d,'a')
+    with open(code,'w') as f:
+        f.write(src)
+    subprocess.run(['clang++','-std=c++17','-O3',code,'-o',exe],check=True)
+    subprocess.run([exe,*sys.argv[1:]],check=True)
+    print('maxrss',resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+```
