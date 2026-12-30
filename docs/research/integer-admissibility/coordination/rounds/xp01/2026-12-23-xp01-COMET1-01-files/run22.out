@@ -1,0 +1,28 @@
+n= 3: single expanding 0, single contracting 0; two-place expanding: pair r=-1.1701, r'=0.6889, weight ratio 0.5993; two-place contracting: none
+n= 4: single expanding 0, single contracting 0; two-place expanding: pair r=(-0.4826+0.9894j), r'=(0.7426+0j), weight ratio 0.3888; two-place contracting: none
+n= 5: single expanding 0, single contracting 0; two-place expanding: pair r=(-1.078+0j), r'=(0.7771+0j), weight ratio 0.4116; two-place contracting: pair r=(0.7771+0j), r'=(0.0945+1.0591j), weight ratio 4.3637
+n= 6: single expanding 0, single contracting 0; two-place expanding: pair r=(-0.8434+0.6424j), r'=(0.8016+0j), weight ratio 0.3507; two-place contracting: pair r=(0.8016+0j), r'=(0.4139+0.9527j), weight ratio 12.3400
+n= 7: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0506+0j), r'=(0.8203+0j), weight ratio 0.3447; two-place contracting: single place r=(0.5937+0.8305j)
+n= 8: single expanding 0, single contracting 1; two-place expanding: pair r=(-0.9342+0.4629j), r'=(0.8351+0j), weight ratio 0.3148; two-place contracting: single place r=(0.7006+0.724j)
+n= 9: single expanding 0, single contracting 0; two-place expanding: pair r=(-1.0374+0j), r'=(0.8471+0j), weight ratio 0.3078; two-place contracting: pair r=(0.7675+0.6366j), r'=(-1.0374+0j), weight ratio 0.3255
+n=10: single expanding 0, single contracting 0; two-place expanding: pair r=(-0.9682+0.3598j), r'=(0.8572+0j), weight ratio 0.2895; two-place contracting: pair r=(0.8114+0.5656j), r'=(-0.9682+0.3598j), weight ratio 0.5525
+n=11: single expanding 0, single contracting 0; two-place expanding: pair r=(-1.0297+0j), r'=(0.8658+0j), weight ratio 0.2835; two-place contracting: pair r=(0.8416+0.5077j), r'=(-1.0297+0j), weight ratio 0.7486
+n=12: single expanding 0, single contracting 0; two-place expanding: pair r=(-0.9839+0.2937j), r'=(0.8732+0j), weight ratio 0.2710; two-place contracting: pair r=(0.863+0.46j), r'=(-0.9839+0.2937j), weight ratio 0.9529
+n=13: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0246+0j), r'=(0.8797+0j), weight ratio 0.2660; two-place contracting: single place r=(0.5453+0.8518j)
+n=14: single expanding 0, single contracting 1; two-place expanding: pair r=(-0.9921+0.2479j), r'=(0.8854+0j), weight ratio 0.2568; two-place contracting: single place r=(0.6101+0.8027j)
+n=15: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.021+0j), r'=(0.9003+0.358j), weight ratio 0.6856; two-place contracting: single place r=(0.6619+0.7568j)
+n=16: single expanding 0, single contracting 1; two-place expanding: pair r=(-0.9968+0.2143j), r'=(0.9079+0.3333j), weight ratio 0.6192; two-place contracting: single place r=(0.7039+0.7144j)
+n=17: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0183+0j), r'=(0.914+0.3119j), weight ratio 0.5735; two-place contracting: single place r=(0.7383+0.6756j)
+n=18: single expanding 0, single contracting 0; two-place expanding: pair r=(-0.9995+0.1888j), r'=(0.9191+0.293j), weight ratio 0.5319; two-place contracting: pair r=(0.7668+0.64j), r'=(-0.9995+0.1888j), weight ratio 0.3151
+n=19: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0163+0j), r'=(0.9234+0.2763j), weight ratio 0.5020; two-place contracting: single place r=(0.5299+0.8572j)
+n=20: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0013+0.1686j), r'=(0.9272+0.2615j), weight ratio 0.4734; two-place contracting: single place r=(0.5755+0.8256j)
+n=21: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0146+0j), r'=(0.9304+0.2482j), weight ratio 0.4521; two-place contracting: single place r=(0.6148+0.7951j)
+n=22: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0024+0.1523j), r'=(0.9332+0.2362j), weight ratio 0.4311; two-place contracting: single place r=(0.649+0.7659j)
+n=23: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0133+0j), r'=(0.9357+0.2253j), weight ratio 0.4151; two-place contracting: single place r=(0.6788+0.7381j)
+n=24: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0031+0.1389j), r'=(0.9379+0.2154j), weight ratio 0.3990; two-place contracting: single place r=(0.705+0.7118j)
+n=25: single expanding 0, single contracting 2; two-place expanding: pair r=(-1.0121+0j), r'=(0.94+0.2064j), weight ratio 0.3865; two-place contracting: single place r=(0.5223+0.8596j)
+n=26: single expanding 0, single contracting 2; two-place expanding: pair r=(-1.0036+0.1276j), r'=(0.9418+0.1981j), weight ratio 0.3737; two-place contracting: single place r=(0.5574+0.8364j)
+n=27: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0112+0j), r'=(0.9435+0.1905j), weight ratio 0.3636; two-place contracting: single place r=(0.5888+0.8136j)
+n=28: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0039+0.1181j), r'=(0.945+0.1834j), weight ratio 0.3531; two-place contracting: single place r=(0.6171+0.7915j)
+n=29: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.0104+0j), r'=(0.9464+0.1769j), weight ratio 0.3447; two-place contracting: single place r=(0.6426+0.7701j)
+n=30: single expanding 0, single contracting 1; two-place expanding: pair r=(-1.004+0.1098j), r'=(0.9477+0.1708j), weight ratio 0.3360; two-place contracting: single place r=(0.6656+0.7495j)

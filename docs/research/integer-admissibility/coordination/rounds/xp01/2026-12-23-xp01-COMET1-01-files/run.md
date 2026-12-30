@@ -224,3 +224,8 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** COMET1/06, object (ii), GALENA1's question whether two places can do what one cannot, **for the linear parts only**. For $3\le n\le30$: the vectors $(\log e_p,\log o_p)$ at the places other than the tiling one; whether one place has both slopes above 1, or both below; and whether nonnegative weights on two places give both weighted sums positive, or both negative. Decided exactly on the vectors by the two-dimensional cone test. Script [run22.py](run22.py).
 - **Predictions (fixed in advance).** (1) Single contracting places exactly at $n=7,8$, $13\le n\le17$, $19\le n\le30$, reproducing GALENA1/07 §2.1. (2) No single place expands on both branches at any $n$ (GALENA1 proved this). (3) A two-place **expanding** potential exists at $n=18$. No prediction at the other degrees.
 - **Command.** `python3 run22.py > run22.out`. **Limits.** 30 minutes, 8 GB. Run 22 (third of wave 5).
+
+**Run 22 result (2026-12-29).**
+- All three predictions held. (1) Single contracting places exactly at $n=7,8$, $13\le n\le17$, $19\le n\le30$, with two such places at $n=25,26$. (2) No single expanding place at any $n$. (3) A two-place expanding potential at $n=18$.
+- Beyond the predictions, for the linear parts: a **two-place expanding potential exists at every $3\le n\le30$**. A **two-place contracting potential exists at $n=5,6$, $9\le n\le12$ and $n=18$, and at no $n$ in $\{3,4\}$.**
+- Output [run22.out](run22.out). Wave 5 has used three runs (20, 21, 22).
