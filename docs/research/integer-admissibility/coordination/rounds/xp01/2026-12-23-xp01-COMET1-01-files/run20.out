@@ -1,0 +1,8 @@
+f=1+x q=2: min S=3 (3^a=3), minimizers=2, equal to orbit of 1: True (orbit size 2), min peak=2
+f=1+x q=4: min S=9 (3^a=9), minimizers=4, equal to orbit of 1: True (orbit size 4), min peak=3
+f=1+x q=8: min S=27 (3^a=27), minimizers=8, equal to orbit of 1: True (orbit size 8), min peak=6
+f=1+x q=16: min S=81 (3^a=81), minimizers=16, equal to orbit of 1: True (orbit size 16), min peak=10
+f=1+x+x^2 q=2: min S=3 (3^a=3), minimizers=2, equal to orbit of 1: True (orbit size 2), min peak=2
+f=1+x+x^2 q=4: min S=9 (3^a=9), minimizers=4, equal to orbit of 1: True (orbit size 4), min peak=3
+f=1+x+x^2 q=8: min S=29 (3^a=27), minimizers=8, equal to orbit of 1: True (orbit size 8), min peak=5
+f=1+x+x^2 q=16: min S=93 (3^a=81), minimizers=16, equal to orbit of 1: True (orbit size 16), min peak=9

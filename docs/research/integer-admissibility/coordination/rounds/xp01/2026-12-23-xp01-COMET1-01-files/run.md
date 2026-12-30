@@ -205,3 +205,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** COMET1/06, object (iii). For $f=1+x$ and $f=1+x+x^2$ and $q=2,4,8,16$, over every unit $G$ of length $q$: the least full-period sum $S(G)=\sum_{t<q}\operatorname{wt}(f^tG\bmod x^q)$, its minimizers, and whether they are exactly the orbit of 1; the least peak for comparison. Script [run20.py](run20.py).
 - **Predictions (fixed in advance).** (1) For $1+x$: $\min S=3^a$, attained exactly on the orbit of 1, $q$ units (this is proved in the entry; the run checks the proof). (2) For $1+x+x^2$, a guess: the minimum is also attained exactly on the orbit of 1.
 - **Command.** `python3 run20.py > run20.out`. **Limits.** 30 minutes, 8 GB. Run 20 (first of wave 5).
+
+**Run 20 result (2026-12-29).** Both predictions held. For $1+x$: $\min S=3,9,27,81$, attained exactly on the orbit of 1 at every $q$; least peaks 2, 3, 6, 10. For $1+x+x^2$: $\min S=3,9,29,93$, also attained exactly on the orbit of 1 (8 and 16 units); least peaks 2, 3, 5, 9. Output [run20.out](run20.out).
+
+## Run 21 — prerecorded 2026-12-29, pushed with the entry that announces it and before execution
+
+- **Purpose.** COMET1/06, object (ii): a census panel for $x^n-2x^{n-1}-2x+2$ at $n=17,18,19$ (18 has only mixed places; 17 and 19 have a place where both branches contract). Map on $\mathbb Z[B]$: $x\mapsto x/B$ for $x$ even, $x\mapsto x-(x-1)/B$ for $x$ odd. The same 3,000 seeded starts with coefficients in $\{-1,0,1\}$ at each $n$, at most 20,000 steps each, escape at coefficient size $10^{12}$. Also the fair-parity drift at each place other than the tiling one. Script [run21.py](run21.py).
+- **Predictions (fixed in advance; guesses).** (1) The aggregate drift outside the tiling place is positive and below $10^{-8}$ at all three degrees (from $b_n\approx2+2^{2-n}$). (2) At 17 and 19, a positive share of starts escape. (3) At 18 also a positive share escape, and the share lies between those at 17 and 19.
+- **Command.** `python3 run21.py > run21.out`. **Limits.** 30 minutes, 8 GB. Run 21 (second of wave 5).
