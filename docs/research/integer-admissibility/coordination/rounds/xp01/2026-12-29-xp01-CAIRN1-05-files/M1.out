@@ -1,0 +1,38 @@
+  n=1 Phi_n=0.000000 eqshare=0.000000
+  n=2 Phi_n=0.000000 eqshare=0.250000
+  n=3 Phi_n=0.125000 eqshare=0.125000
+  n=4 Phi_n=0.187500 eqshare=0.250000
+  n=5 Phi_n=0.250000 eqshare=0.281250
+  n=6 Phi_n=0.281250 eqshare=0.328125
+  n=7 Phi_n=0.304688 eqshare=0.367188
+  n=8 Phi_n=0.320312 eqshare=0.382812
+  n=9 Phi_n=0.332031 eqshare=0.390625
+  n=10 Phi_n=0.342773 eqshare=0.403320
+  n=11 Phi_n=0.352051 eqshare=0.409668
+  n=12 Phi_n=0.360352 eqshare=0.417969
+  n=13 Phi_n=0.367676 eqshare=0.423828
+  n=14 Phi_n=0.374146 eqshare=0.429138
+  n=15 Phi_n=0.379944 eqshare=0.433044
+  n=16 Phi_n=0.385147 eqshare=0.436874
+  n=17 Phi_n=0.389900 eqshare=0.440475
+  n=18 Phi_n=0.394279 eqshare=0.443703
+  n=19 Phi_n=0.398331 eqshare=0.446589
+  n=20 Phi_n=0.402110 eqshare=0.449297
+  n=21 Phi_n=0.405663 eqshare=0.451828
+  n=22 Phi_n=0.409018 eqshare=0.454197
+  n=23 Phi_n=0.412201 eqshare=0.456406
+  n=24 Phi_n=0.415235 eqshare=0.458525
+  n=25 Phi_n=0.418138 eqshare=0.460554
+  n=26 Phi_n=0.420921 eqshare=0.462493
+a=+1 N=26 S_minus=0.193926 S_plus=0.523126 Phi=0.420921 bound_minus=4.826560
+a=-1 N=22 S_minus=0.505093 S_plus=0.174137 Phi=0.409018 bound_minus=5.232949
+a=+2 N=22 S_minus=0.180579 S_plus=1.035154 Phi=0.289380 bound_minus=5.865537
+a=-2 N=22 S_minus=1.035154 S_plus=0.180579 Phi=0.289380 bound_minus=6.720112
+a=+3 N=22 S_minus=0.200975 S_plus=0.578474 Phi=0.178625 bound_minus=6.771978
+a=-3 N=22 S_minus=0.578474 S_plus=0.200975 Phi=0.178625 bound_minus=7.149477
+a=+5 N=22 S_minus=0.153514 S_plus=0.370103 Phi=0.192527 bound_minus=6.613296
+a=-5 N=22 S_minus=0.370103 S_plus=0.153514 Phi=0.192527 bound_minus=6.829885
+a=+7 N=22 S_minus=0.132382 S_plus=0.302150 Phi=0.121306 bound_minus=7.161933
+a=-7 N=22 S_minus=0.302150 S_plus=0.132382 Phi=0.121306 bound_minus=7.331700
+a=+15 N=22 S_minus=0.078039 S_plus=0.220348 Phi=0.084425 bound_minus=7.402635
+a=-15 N=22 S_minus=0.220348 S_plus=0.078039 Phi=0.084425 bound_minus=7.544944
