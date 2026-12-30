@@ -375,3 +375,28 @@ with tempfile.TemporaryDirectory(prefix="galena8_") as tmp:
         subprocess.run([exe,x],stdin=None if i==0 else subprocess.DEVNULL,check=True)
     print("child maxrss",resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
 ```
+
+### Run 3 result
+
+Registration 63d8dd89b26e, exit 0.
+
+```text
+using U=unsigned __int128;
+constexpr U P1=(U(85691403519881554ULL)<<64)|16036573105641784813ULL;
+constexpr U P2=(U(101904826760412361ULL)<<64)|626839358907520381ULL;
+constexpr U P3=(U(121185945036602069ULL)<<64)|16749816202232093311ULL;
+
+replays tested 1587 steps 268228 cycle 0 cone 0 below 0 tube 1587 open 0 longest 270
+X 100 d=0..15
+return 1 1 1 1 period 5
+complete tested 16 steps 223 cycle 1 cone 1 below 2 tube 12 open 0 longest 29
+X 3000 d=0..446
+return 1 1 1 1 period 5
+complete tested 484 steps 7941 cycle 1 cone 1 below 82 tube 400 open 0 longest 79
+X 10000000 d=0..1486509
+return 1 1 1 1 period 5
+complete tested 1629007 steps 27805325 cycle 1 cone 1 below 256747 tube 1372258 open 0 longest 178
+child maxrss 85655552
+```
+
+The executable reported all 1,587 replays rejected by the transverse bound, no unresolved walk and only the five-cycle at each cutoff. The larger count is compatible with the deliberately wider filters. I will audit the printed constants and a small complete range separately before relying on this output. The combined compile and checks took under two seconds according to the execution tool.
