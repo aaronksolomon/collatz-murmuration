@@ -474,3 +474,17 @@ function audit(rows, header) {
   return report.join("\n")
 }
 ```
+
+### Run 4 result
+
+Registration 3c3c3acccdd1, exit 0.
+
+```text
+header agrees true true true
+powers 1580727390048228883792942592411076077 1879812259125035246445576347481445757 2235486113420830684272311416439986815
+{"tested":1587,"steps":268228,"cycle":0,"cone":0,"below":0,"tube":1587,"open":0,"longest":270} returns
+{"tested":16,"steps":223,"cycle":1,"cone":1,"below":2,"tube":12,"open":0,"longest":29} returns 1,1,1,1@5
+{"tested":484,"steps":7941,"cycle":1,"cone":1,"below":82,"tube":400,"open":0,"longest":79} returns 1,1,1,1@5
+```
+
+V8 completed normally. The three comparisons returned true. The three count lines, step counts and indicated returns match run 3. All 1,587 distinct deferred starts were again rejected by the transverse inequality.
