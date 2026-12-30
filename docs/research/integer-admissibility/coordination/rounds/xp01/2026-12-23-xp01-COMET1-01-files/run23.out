@@ -1,0 +1,10 @@
+## tower mu=+conj(tau)
+  shell R=1: starts 80, periodic 80, escaped 0, undecided 0, new cycles 7, cumulative 7
+  shell R=2: starts 544, periodic 533, escaped 11, undecided 0, new cycles 9, cumulative 16
+  shell R=3: starts 1776, periodic 1743, escaped 32, undecided 1, new cycles 48, cumulative 64
+  shell R=4: starts 4160, periodic 4066, escaped 93, undecided 1, new cycles 47, cumulative 111
+## tower mu=-conj(tau)
+  shell R=1: starts 80, periodic 75, escaped 5, undecided 0, new cycles 10, cumulative 10
+  shell R=2: starts 544, periodic 501, escaped 43, undecided 0, new cycles 7, cumulative 17
+  shell R=3: starts 1776, periodic 1636, escaped 140, undecided 0, new cycles 17, cumulative 34
+  shell R=4: starts 4160, periodic 3828, escaped 330, undecided 2, new cycles 11, cumulative 45
