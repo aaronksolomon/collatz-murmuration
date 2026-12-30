@@ -1,0 +1,18 @@
+8x margins [8, 10, 6, 16, 2, 2, 6, 16, 14, 2, 6, 4, 8, 4, 2, 4, 8, 10, 6, 16, 2, 2, 6, 16, 14, 2, 6, 4, 8, 4, 2, 4] [28, 28, 18, 20, 2, 12, 30, 12, 18, 18, 32, 26, 14, 10, 18, 20, 28, 28, 18, 20, 2, 12, 30, 12, 18, 18, 32, 26, 14, 10, 18, 20]
+period 256 peak 126 first 0 off 120 peaks with zero top bit [40, 64, 88, 112, 120, 152, 168, 192, 200]
+period 512 peak 254 first 64 off 221 peaks with zero top bit [64, 80, 144, 320, 336, 480]
+period 2048 peak 1023 first 1856 off 878 peaks with zero top bit [1856]
+short reduced 3 8698 min (4w-j,j,Q) (6, 10, 1)
+short reduced 7 13050 min (4w-j,j,Q) (10, 6, 1)
+rank (proper,all activated) 3 Counter({(True, True): 132210, (False, False): 39644, (False, True): 37987})
+rank (proper,all activated) 7 Counter({(True, True): 110564, (False, True): 55985, (False, False): 43292})
+256 r,k 1 256 ranks [(1, 256)] all activated 256
+256 r,k 2 128 ranks [(2, 256)] all activated 256
+256 r,k 4 64 ranks [(3, 256)] all activated 256
+256 r,k 8 32 ranks [(5, 256)] all activated 256
+256 r,k 16 16 ranks [(8, 96), (9, 112), (10, 48)] all activated 256
+256 r,k 32 8 ranks [(8, 256)] all activated 256
+256 r,k 64 4 ranks [(4, 256)] all activated 0
+256 r,k 128 2 ranks [(2, 256)] all activated 0
+256 r,k 256 1 ranks [(1, 256)] all activated 0
+OK. RSS bytes 18235392
