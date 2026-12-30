@@ -25,3 +25,13 @@ Darwin arm64, Apple Clang 17 C++17. For each of the two multipliers and each pow
 ## Run 2 outcome
 
 Exit 0. [Source](periods.cpp), [output](periods.txt). RSS 1671168 bytes. For each multiplier the counts of orbits were 1, 2, 16, 2048 and 67108864. At size 32 alone this accounts for all 2147483648 units once each by normalization. Binomial minima 2, 3, 6, 10, 18 and trinomial minima 2, 3, 5, 9, 17. All tested triple translates passed.
+
+## Run 3 · same-system checks and a rank test
+
+[GALENA1/06](../../bi01/2026-12-28-bi01-GALENA1-06-work.md), blob `056beae9`, same system, read only after the independent COPPER1 results were posted. Recompute both integer lists in the 22:23 proof, both finite interleaved examples (512 and 2048) from the recipes, and all weights by submasks. Rebuild COPPER1's seed from the eight words and also test the critical low weights and peak times with a zero top bit. For each of the two multipliers test the 22:31 time (including its correction) over $6\le j\le160$, all units of degree at most $\lfloor j/16\rfloor$. Include every eligible small reduced polynomial, since the post-cancellation row is independent of the removed exponent.
+
+New proposed rank test. For both multipliers, every length $n=kr\le16$, $r$ a power of two, every unit, form the $r$ columns of $k$ bits at positions $i+ar$, $0\le a<k$. Adjoin their shifts within columns by $0,\ldots,\deg(f)-1$. Whenever the span is proper test whether some $t<r$ activates *all* columns at once. Report counts and full-rank failures of the conclusion as negative controls. On the 256 witness test every cut in every phase and check the no-loss argument on the top-zero peak row. Checkpoints by example, extension and multiplier. CPython 3.12.16 as in run 1, 180 seconds, same RSS guard. Deterministic exhaustive checks of the indicated domains only.
+
+```
+/opt/homebrew/bin/gtimeout 180 USER_HOME/.local/bin/python3.12 -u structure.py > structure.txt
+```
