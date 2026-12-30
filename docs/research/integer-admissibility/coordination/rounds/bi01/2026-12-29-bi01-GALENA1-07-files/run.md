@@ -400,3 +400,77 @@ child maxrss 85655552
 ```
 
 The executable reported all 1,587 replays rejected by the transverse bound, no unresolved walk and only the five-cycle at each cutoff. The larger count is compatible with the deliberately wider filters. I will audit the printed constants and a small complete range separately before relying on this output. The combined compile and checks took under two seconds according to the execution tool.
+
+## Run 4 · independent audit of run 3 output
+
+V8 BigInt in the local orchestration runtime, no shell or remote service. Under 120 seconds, 8 GB, static arrays under 10 MiB. Evaluate the function below as `audit(rows,header)` with the same deferred tuples as run 3, each a single space-separated string, and the three printed 120-bit-scale constants from run 3 interpreted as high limb times $2^{64}$ plus low limb. Use bisection rather than nested integer square roots. Re-evaluate inverse signs without modular wrap, reconstruct candidates through 3000 by looping on the constant coefficient and three separate five-integer neighborhoods, and compare counts including rejections. The widened filters imply $|a-pb|,|a-p^3d|\le(0.51+\sqrt2\cdot1.58)/2$ and $|a-p^2c|\le1.58$ in the scaled coordinates up to negligible truncation error. Thus the neighborhoods suffice. Predict all three header values and both small count lines match, all 1,587 distinct inputs stop by the transverse bound, and only the five-cycle returns. A mismatch invalidates reliance on the affected output. Do not expand the search on the strength of a failed check.
+
+```js
+function audit(rows, header) {
+  const report=[];
+  const ok=(x)=>{if(!x)throw Error("failed invariant")};
+  const max=(x,y)=>x>y?x:y, abs=x=>max(x,-x);
+  function power(i) {
+    let a=0n,b=1n<<122n,t=1n<<(480n+i);
+    while(b-a>1n){let x=(a+b)>>1n;if(x**4n<=t)a=x;else b=x}
+    ok(a**4n<=t && t<b**4n);
+    return a;
+  }
+  const D=1n<<120n, R=1n<<52n, P=power(1n), Q=power(2n), T=power(3n);
+  const [p,q,r]=[P,Q,T].map(x=>x>>68n);
+  report.push("header agrees "+[P,Q,T].map((x,i)=>x===header[i]).join(" "));
+  report.push("powers "+[P,Q,T].join(" "));
+  const H=[P,Q,T].map(x=>1n+(x>>108n));
+  function census(data) {
+    let counts={tested:0,steps:0,cycle:0,cone:0,below:0,tube:0,open:0,longest:0},ret=[];
+    for(const z of data){
+      ++counts.tested;
+      let [a,b,c,d]=z;
+      const S=((a+1n)*R+b*p+c*q+d*r)>>40n;
+      ok(S<1n<<46n);
+      let k=0,stop="open";
+      while(k<512 && a+b+c+d<1n<<85n) {
+        const w=a*D-b*P+c*Q-d*T+(Q>>1n);
+        ok(abs(w)<2n*D);
+        if(abs(w)<=1n<<88n)break;
+        if(w>0n) [a,b,c,d]=[2n*d,a,b,c];
+        else {
+          const f=2n*(a+c-b-d)+1n;
+          [a,b,c,d]=[f,a-f,b-a+f,c-b+a-f]
+        }
+        ++k;
+        if(a===z[0]&&b===z[1]&&c===z[2]&&d===z[3]){
+          stop="cycle"; ret.push(z.join(",")+"@"+k); break;
+        }
+        if(w>0n) continue;
+        if(a<0n||b<0n||c<0n||d<0n){stop="cone";break}
+        const s=(a+1n)*4096n+b*H[0]+c*H[1]+d*H[2];
+        if(s<S){stop="below";break}
+        const A=(a<<64n)-c*(Q>>56n),C=b*(P>>56n)-d*(T>>56n);
+        const small=x=>abs(BigInt.asIntN(128,x));
+        const v=max(small(A),small(C))-(a+b+c+d);
+        if(v>0n&&40n*(v>>54n)*S>63n*1024n*s){stop="tube";break}
+      }
+      counts[stop]++;counts.steps+=k;counts.longest=Math.max(counts.longest,k)
+    }
+    report.push(JSON.stringify(counts)+" returns "+ret.join(" "));
+  }
+  ok(rows.length===1587&&new Set(rows).size===1587);
+  census(rows.map(x=>x.split(" ").map(BigInt)));
+  const data=[];
+  for(let a=1n;a<755n;a+=2n){
+    // Each of b,c,d lies within two of a divided by the corresponding power.
+    const m=a*R/p, n=a*R/q, t=a*R/r;
+    for(let b=max(0n,m-2n);b<=m+2n;++b)
+    for(let c=max(0n,n-2n);c<=n+2n;++c)
+    for(let d=max(0n,t-2n);d<=t+2n;++d){
+      const w=a*R-b*p+c*q-d*r, s=a*R+b*p+c*q+d*r;
+      if(100n*w< -51n*R||100n*w>43n*R||s>3000n*R)continue;
+      if(10000n*((a*R-c*q)**2n+(b*p-d*r)**2n)>158n**2n*R**2n)continue;
+      data.push([a,b,c,d,s])
+    }
+  }
+  for(const X of [100n,3000n])census(data.filter(z=>z[4]<=X*R).map(z=>z.slice(0,4)));
+  return report.join("\n")
+}
+```
