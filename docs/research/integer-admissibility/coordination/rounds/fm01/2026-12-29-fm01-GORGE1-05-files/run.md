@@ -89,3 +89,7 @@ Passed. [Source](witness.cpp) and [integer transcript](witness.txt). Total wall 
 ```sh
 clang++ -O3 -std=c++17 escape.cpp -o escape && ./escape > escape.txt
 ```
+
+### G · outcome
+
+Passed. [Source](escape.cpp) and [integer transcript](escape.txt). Total wall 15.284 seconds, peak reported resident size 284,884,992 bytes. All masses fit, all shell denominator tests passed. In units of $2^{-31}$ the unconditional bounds for $q$ are 577807405 to 586485670, so the predeclared strict interval holds. For $b$ the bounds in those units are 471773243 to 571412683. The implied interval $(1.129,1.235)$ is inside E's. Run G computes $b$ as the unconditional mass of a first return of negative sign. The bin column is the range for starts outside the outer box. No independent check of this narrower interval reported at this entry.
