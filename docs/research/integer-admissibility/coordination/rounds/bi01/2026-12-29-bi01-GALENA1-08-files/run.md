@@ -741,3 +741,11 @@ control 72 1 2 40 43
 ```
 
 V8, 0.68 s. The full candidate sets agree at all four enlarged-budget depths. Both eight-position branches give positives at every one. The predicted controls hold. In the dependent case the strict count excludes a terminating endpoint. This supports treating the completed depths through 71 from run 5 as computed evidence.
+
+## Run 7 · V8 integer verification
+
+Complete the omitted depth 72 only, run 4 method and fields. Expect zero failures, retain every event. One worker, 180 s checked after depth, expected below 256 MiB. If an assertion or time check fails do not claim this extension.
+
+Reuse fn from run 4.
+
+Invoke `fn(72,72,console.log)`.
