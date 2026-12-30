@@ -642,3 +642,11 @@ target 56 87 54 0 125774005434889662566179
 ```
 
 V8, 2.24 s. Counts, restricted minima and violation counts agree on all 48 common depths with run 3. Tied witnesses need not be the same (this time the smallest is taken). Through 56 no violation. The eight-position branch has not yet been used.
+
+## Run 5 · V8 integer verification
+
+B=57 through 72, run 4's exact predicate, now also using the eight-position branch for 65 to 72. Same outputs and limits (180 s checked at depth boundaries, one worker, expected below 256 MiB). Predict zero failures. Retain any failed check or timeout as such. Require a separate check of the eight-position branch before relying on its counts.
+
+Reuse fn from run 4.
+
+Invoke `fn(57,72,console.log)`.
