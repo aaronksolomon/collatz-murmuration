@@ -414,3 +414,72 @@ for(let B=loB;B<=hiB;B++){
 ```
 
 Invoke `fn(1,48,console.log)`.
+
+### Run 3 result
+
+Registration a72915be1822, exit 0.
+
+```text
+direct 1 1 4
+target 1 0 - 0 0
+direct 2 3 2
+target 2 0 - 0 0
+direct 3 8 5
+target 3 0 - 0 0
+direct 4 15 5
+target 4 0 - 0 0
+direct 5 30 7
+target 5 0 - 0 0
+direct 6 55 6
+target 6 0 - 0 0
+direct 7 56 8
+target 7 0 - 0 0
+direct 8 90 8
+target 8 0 - 0 0
+direct 9 88 10
+target 9 0 - 0 0
+direct 10 131 7
+target 10 0 - 0 0
+direct 11 119 8
+target 11 0 - 0 0
+direct 12 141 9
+target 12 1 13 0 129835
+target 13 0 - 0 0
+target 14 0 - 0 0
+target 15 0 - 0 0
+target 16 0 - 0 0
+target 17 0 - 0 0
+target 18 0 - 0 0
+target 19 0 - 0 0
+target 20 0 - 0 0
+target 21 0 - 0 0
+target 22 0 - 0 0
+target 23 0 - 0 0
+target 24 5 21 0 137905043
+target 25 8 23 0 101796324332
+target 26 1 26 0 1568489442233
+target 27 0 - 0 0
+target 28 6 32 0 88664326892
+target 29 0 - 0 0
+target 30 4 31 0 51508046280485
+target 31 0 - 0 0
+target 32 7 29 0 41418229
+target 33 11 32 0 2091626505393433
+target 34 6 33 0 15531821
+target 35 13 36 0 19827505933753337
+target 36 14 32 0 37083756764200415
+target 37 13 37 0 26838602731
+target 38 8 38 0 1978806825069241
+target 39 5 31 0 3253154790490667324
+target 40 7 38 0 1415333138
+target 41 40 35 0 8834186648150890054
+target 42 50 36 0 13147702419895423
+target 43 71 35 0 36152863
+target 44 44 38 0 495028922816514869486
+target 45 32 41 0 1649980377084382917890
+target 46 36 43 0 65905062246325
+target 47 34 40 0 3163442978968106
+target 48 13 47 0 934767756936095282918
+```
+
+V8, 2.954 s. Direct sets agree through 12 and there are no failures through 48. The counts and minima agree with the first streams on common depths, the witnesses in run 2 are unreliable. Only the recomputed data here are used. For example B=12 gives 129835 and B=32 gives 41418229. The target minima are on the subset with a qualifying half, except that a violation would always be in that subset.
