@@ -1,0 +1,4 @@
+n=3: places other than b_n: 2; single both-contract 0, single both-expand 0; pair both-contract False; pair both-expand True
+n=4: places other than b_n: 3; single both-contract 0, single both-expand 0; pair both-contract False; pair both-expand True
+n=5: places other than b_n: 4; single both-contract 0, single both-expand 0; pair both-contract True; pair both-expand True
+n=18: places other than b_n: 17; single both-contract 0, single both-expand 0; pair both-contract True; pair both-expand True
