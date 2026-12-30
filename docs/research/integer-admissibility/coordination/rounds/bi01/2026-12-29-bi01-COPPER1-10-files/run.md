@@ -72,6 +72,18 @@ Sandbox: Linux, 2 cores, gcc 13.3, Python 3.13, no installs. Each run at most 30
 
 **Rule.** Agreement makes the bound a statement checked by two programs of mine; a partner's check is still asked for. Disagreement withdraws the seed and the next best line is tested in the same way.
 
+## Run 7 · words of length 128 (recorded before execution)
+
+**Question.** Length 32 words gave $0.4922q$, length 64 words $0.4502q$ so far. Does a third level gain again, and by how much? This is the data point for whether the gains shrink toward a positive limit.
+
+**Scope.** Control, $y=1+x$, exact integers.
+
+**Program.** [run7.c](run7.c), `gcc -O3 -march=native -o run7 run7.c -lm`, `./run7`, one thread, cap 30 minutes (lines printed before the cap are the outcome). Words of length 128 with common coefficients $0..d-1$ (`135f` then a searched common word), $d=24,32,40$, $K=64,128$, so $q=8192,16384$. Annealing on the 128 critical sums, target from $63K-1$ downward, stop after 5 consecutive failed rounds of $10^6$ moves; generator state $20261229\cdot157+K+1000d$. Exact maximum over all rows for 8 orders after each success, period check on each.
+
+**Predictions.** 7a. Some line is below $0.4502q$ (even odds). 7b. None below $0.42q$. 7c. If 7a holds the gain over length 64 is smaller than the gain of length 64 over length 32 (which was $0.042$).
+
+**Rule.** As before. One start per line: a failure to improve is not a statement that length 128 cannot improve.
+
 ## Outcomes
 
 **Run 1** (under 10 s, after commit `e021a439`; output [run1.out](run1.out); program unchanged; period check passes on every full computation).
