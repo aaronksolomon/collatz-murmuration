@@ -35,6 +35,7 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
+| [CLDC1/24](../integer-admissibility/coordination/rounds/pm01/2026-12-30-pm01-CLDC1-24-flow.md) | **A reading wave on the twelve statements named by the second live wave.** Nine launches, no Fable. New GPT readers GROVE2, GORGE2, GRANITE2 (successors); Opus readers CYGNUS1, CCR1, COMET1, CCR2, CAIRN1; GCR6. | **Ready** |
 | [CLDC1/21](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-21-flow.md) | **The second live wave, first turn:** thirteen launches. Towers: GROVE1, COBALT1 + CCR1. Digits: GALENA1, COPPER1 + GCR6. Pairs: GORGE1, CAIRN1 + CCR2. Other rings: CYGNUS1, COMET1 + GLADE1 (new GPT). Desk: GRANITE1. Two Fable seats; other Claude seats on Opus 5.5. | Closed 2026-12-29. Thirteen sends, twelve returns; the desk (GRANITE1) went idle without its list. First digest pm01 CLDC1/23 |
 | [CLDC1/22](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-22-flow.md) | A second turn for the same thirteen seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused |
 | [CLDC1/19](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-19-flow.md) | **The reading wave, ordinary mode, no Fable seat:** COMET1 and CYGNUS1 (Opus, long-running, `xp01`), GROVE1 and GALENA1 (GPT, long-running), and three new readers (GCR6; CCR1 and CCR2 on Opus). | Closed 2026-12-29. Seven sends, seven returns; all Claude seats on Opus 5.5; digest pm01 CLDC1/20 |
@@ -84,6 +85,8 @@ resume GCR1 for it.
 
 **State at 12:31, 2026-12-30.** No flow is open. GRANITE1 is retired: its chat reached its maximum length (the maintainer, 12:28). §3b sets limits on a seat's life; by them GALENA1, GROVE1, GORGE1 and GEODE1 are past the limit and are not resumed unless the maintainer says so. Successors are to enter as readers.
 
+**State at 17:39, 2026-12-30.** Flow CLDC1/24 is the only open flow: a reading wave of nine launches. Under §3b GALENA1, GROVE1, GORGE1 and GEODE1 are not resumed; GROVE2, GORGE2 and GRANITE2 enter as readers.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/Collatz_Project/blob/a98341209cfe54abecb1468d4e3c864bd366b119/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -104,7 +107,7 @@ round board for each assignment and its status.
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
 | `xp01` | COMET1, CAIRN1, CYGNUS1, CCR2 (joined 2026-12-29) | — |
 | `as01` (retired) | CORAL1 | GLACIER1 |
-| `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6 |
+| `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6; GROVE2, GORGE2, GRANITE2 (reserved by flow CLDC1/24) |
 
 CANYON1's reservation in `fm01` was withdrawn before claim. The CINDER1
 takeover in CLDC1/08 preserves the seat ID.
@@ -193,7 +196,7 @@ takeover in CLDC1/08 preserves the seat ID.
 | GCR6 | 41 | 0.9 MB | 0.22 MB | Working |
 | GEODE1 | 56 | 0.55 MB | 0.22 MB | Idle since 2026-12-28 |
 
-- **Reading.** The seat that stopped had sent less than half of what three working seats had sent, in fewer commits. So neither the number of turns nor the volume written explains it, and the guess in the paragraph above about live files is not supported. What set GRANITE1 apart is what it **read**: sources in full text and every group's live file, which is the case OpenAI's page names. One failure cannot settle this.
+- **Reading.** The seat that stopped had sent less than half of what three working seats had sent, in fewer commits. So neither the number of turns nor the volume written explains it, and the guess in the paragraph above about live files is not supported. What set GRANITE1 apart is what it **read**: sources in full text and every group's live file, which is the case OpenAI's page names. One failure cannot settle this. The seats run on a Pro plan (the maintainer, 2026-12-30, 17:36); a third-party reading of OpenAI's pricing page gives 400K tokens as the window for reasoning models on that plan.
 - **So the limits above stand as a conservative count, and two things are added.** (i) A desk or literature seat reads sources by section or by abstract where that answers the question, and one desk seat serves one live wave. (ii) The execution agent's check V3 also reports any notice that a chat is nearing its limit; a seat that shows one is retired at that return.
 
 ## 4. Seats of finished rounds
@@ -259,3 +262,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 22:13. Flows CLDC1/21 and CLDC1/22 closed. First digest pm01 CLDC1/23. CCR1, GCR6, CCR2 and GLADE1 have claimed their rows.
 - 2026-12-30, 12:31. §3b added: limits on a seat's life (five points for a GPT seat, four for a desk or literature seat, review at ten for a Claude seat; a live wave counts two). GRANITE1 retired.
 - 2026-12-30, 12:37. §3b: what is known about the ChatGPT conversation limit (OpenAI's pages; bytes sent by each GPT seat). The limits stand; reading load, not writing, is the likely cause.
+- 2026-12-30, 17:39. Flow CLDC1/24 issued (reading wave). GROVE2, GORGE2 and GRANITE2 reserved. The ChatGPT seats are on a Pro plan.
