@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Created on Sun Aug 15 17:00 2021
 Python code for the 3x+1 problem and sequencing
 
-MIT License. See License file
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 
 @author: Aaron Solomon phapman
 """

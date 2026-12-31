@@ -1,5 +1,7 @@
 # Empirical Result Index
 
+> **Reading edition.** Local run records and some checkers are unavailable. Inspect the remaining evidence before treating an observation as reproducible. [Evidence and availability](../release/availability.md)
+
 Date: 2026-09-04
 Status: active index of reviewed computational evidence
 
@@ -303,7 +305,7 @@ assessment.
   [`../../data/rho_high_epoch_gcd_panel_20260712.csv`](../../data/rho_high_epoch_gcd_panel_20260712.csv)
 - promotion/reconstruction tool: `tools/promote_rho_explainer_data.py`
 - public explanation:
-  [`../explanations/integer-admissibility-explainer.md`](../explanations/integer-admissibility-explainer.md)
+  [Unavailable in this edition](../release/availability.md) · [Retained tables](../../data/README.md)
 - large-run summaries: `working_data/rho_divisibility/*summary.md`
 - boundary: these are finite exact rows and finite samples, not an
   equidistribution theorem.  The high-epoch gcd panels test factor absorption

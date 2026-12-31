@@ -68,8 +68,7 @@ has become program direction.
 
 ## Manuscript and storage
 
-[Manuscript V5](../manuscript-v5/navigation/README.md) owns the manuscript source
-and release metadata. Its release version is independent of research direction
+[Boundary manuscript deposit](../../../release/edition-note.md) identifies the published edition. Its release version is independent of research direction
 and packet numbering.
 
 Research-group roots contain specialist workspaces and purpose-specific

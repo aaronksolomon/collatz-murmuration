@@ -1,5 +1,7 @@
 # Research navigation
 
+> **Reading edition.** The indexes describe work at the time it was recorded. Some supporting material is unavailable. [Evidence and availability](../release/availability.md)
+
 For current work, choose the authority you need and read only its relevant scope:
 
 | Need | Entry |
@@ -170,9 +172,7 @@ Topic subfolders (each has its own `README.md`):
   a ranked list of algebra and probe directions for theorem-capable AB/Green
   floor-loss machinery, focused on an exact AB-centered cocycle/Green spike on
   row $(317,200)$ using retained supplied frontier words.
-- `ab-minimax/h2-algebraic-formalization-program.md` records the algebraic formulation
-  program behind the H2 mechanics: cyclic word modules, AB necklaces, Green
-  kernels, defect transport, and structural word-algebra literature directions.
+- An earlier algebraic formulation of the H2 program is [unavailable in this edition](../release/availability.md).
 - `integer-supply/supplied-floor-bound-scenarios.md` records the first best-case cycle-bound
   implications of the observed integer-supplied AB-floor trend, including
   constant-ceiling sensitivity, exponential-floor scenarios, and the active
@@ -202,9 +202,7 @@ Topic subfolders (each has its own `README.md`):
   `integer-admissibility/integer-admissibility-proof-outline-v3.md` are
   successive cleaner theorem-facing records of the predecessor L1/L5 branch
   architecture.
-- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md` is
-  the frozen predecessor v4 status snapshot with L1B branch map, D1/D3
-  routing, L5B local lemma, and the then-open L5-main hard core.
+- The historical v4 proof outline is [unavailable in this edition](../release/availability.md).
 - `integer-admissibility/integer-admissibility-exact-lemmas.md` collects the stable exact algebra
   used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
   suffix residue, affine suffix, global shadow with the integer-cycle lift

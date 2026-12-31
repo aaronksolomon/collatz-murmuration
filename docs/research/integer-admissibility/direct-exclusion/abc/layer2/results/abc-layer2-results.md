@@ -54,7 +54,7 @@ support, and proof debts / planning — is collected in the **Commentary**
 section at the very end.  Results no longer used in the proof chain as
 expressed are marked **Superseded**, with the superseding result named.
 Status tags follow the taxonomy of the timestamped safeguard note
-[`safeguard-note-2026-07-05.md`](../../../../archive/safeguard-note-2026-07-05.md)
+`safeguard-note-2026-07-05.md` ([unavailable](../../../../../../release/availability.md))
 (Proved / Certified / Data-supported / Open / Falsified / Superseded).
 
 The setting throughout is:

@@ -24,98 +24,98 @@ development history.
 - [FS-1 preregistration](../preregistrations/2026-08-30-EIS-fs1-01.md) — pinned
   first-onset translation orbit, binary/Gray/centered-zigzag phase charts,
   proper-CRT controls, alias criteria, and stop rules.
-- [FS-1 compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-30-EIS-fs1-01.md) — exact
+- FS-1 compute return ([unavailable](../../../../../release/availability.md)) — exact
   deletion-minimality totals, independent full-phase replay, hashes, and
   finite carrier-class boundary.
 - [FS-2 registration](../preregistrations/2026-08-30-EIS-fs2-01.md) — frozen
   ten-block target-fiber lattice, provenance boundary, classifications,
   controls, and exact cell-preservation contract.
-- [FS-2 compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-30-EIS-fs2-01.md) — complete
+- FS-2 compute return ([unavailable](../../../../../release/availability.md)) — complete
   lattice classifications, minimal finite separators, independent replay,
   hashes, and single-row boundary.
 - [AP-2a preregistration](../preregistrations/2026-08-31-EIS-ap2a-01.md) —
   complete $(27,17,10)$ zero-occupancy image, standard phase-chart coordinate
   deletions, exact gates, and witness-preservation contract.
-- [AP-2a compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-31-EIS-ap2a-01.md) — all
+- AP-2a compute return ([unavailable](../../../../../release/availability.md)) — all
   $69$ one-bit deletions aliased, closing every proper coordinate
   subprojection of the three declared charts on the frozen translation orbit.
 - [AP-2b preregistration](../preregistrations/2026-08-31-EIS-ap2b-01.md) —
   canonical-anchor-preserving affine unit action, isolated-zero criterion,
   complete singleton domain, and exact stop rules.
-- [AP-2b compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-31-EIS-ap2b-01.md) — exact
+- AP-2b compute return ([unavailable](../../../../../release/availability.md)) — exact
   shifted-gcd spectrum and $236{,}943$ anchored affine isolated-zero controls
   on the complete $(27,17,10)$ endpoint image.
 - [AP-2c preregistration](../preregistrations/2026-08-31-EIS-ap2c-01.md) —
   one-cell-family deletions from the exact anchored Hasse-difference field,
   component shifts, and isolated-zero witness contract.
-- [AP-2c compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-31-EIS-ap2c-01.md) — all
+- AP-2c compute return ([unavailable](../../../../../release/availability.md)) — all
   $72$ deletions aliased, including deletion of one terminal Hasse edge from
   the otherwise complete $1{,}730{,}520$-edge reconstruction field.
 - [Local directions](../directions/endpoint-image-directions.md) — stable pointer to the
   frozen final EIS covariant-boundary strategy epoch.
 - [Cyclic atlas preregistration](../preregistrations/2026-08-21-EIS-atlas-01.md)
   — exact Phase-01 domain, coordinates, gates, and artifact contract.
-- [Cyclic atlas compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-21-EIS-atlas-01.md)
+- Cyclic atlas compute return ([unavailable](../../../../../release/availability.md))
   — factual two-pass totals, row statistics, divisor occupancy, and selected
   exact cases from the completed baseline.
 - [Hard-survivor preregistration](../preregistrations/2026-08-22-EIS-frontier-01.md)
   — exact Phase-02 coordinates, dominance relation, strata, and verification
   gates.
-- [Hard-survivor compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-22-EIS-frontier-01.md)
+- Hard-survivor compute return ([unavailable](../../../../../release/availability.md))
   — factual nondominated class counts and global coordinate extrema from the
   completed frontier.
 - [Replica synchronization preregistration](../preregistrations/2026-08-22-EIS-replica-01.md)
   — exact Phase-03 population, complete-fiber recovery, reuse classes, and
   pair/triple signature gates.
-- [Replica synchronization compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-22-EIS-replica-01.md)
+- Replica synchronization compute return ([unavailable](../../../../../release/availability.md))
   — factual fiber, pair, triple, critical-reuse, and difference-period counts
   from the completed lift.
 - [Anchored projection preregistration](../preregistrations/2026-08-22-EIS-anchor-01.md)
   — exact Phase-04 determinant-anchored pair, signed-carry, reciprocal-jet,
   and primitive-core specification.
-- [Anchored projection compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-22-EIS-anchor-01.md)
+- Anchored projection compute return ([unavailable](../../../../../release/availability.md))
   — exact Phase-04 sign, core-repetition, and depth-$4$ jet census with
   unavailable zero/legal coordinates typed explicitly.
 - [Valuation-topology preregistration](../preregistrations/2026-08-23-EIS-valtop-01.md)
   — exact Phase-02 nonzero-control population, ultrametric trees, adversarial
   relabeling controls, gates, and artifact contract.
-- [Valuation-topology compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-23-EIS-valtop-01.md)
+- Valuation-topology compute return ([unavailable](../../../../../release/availability.md))
   — exact joint close-pair, cyclic-arc, complement-identity, and control-tail
   statistics on the completed $54$-triple panel.
 - [Dyadic–arc preregistration](../preregistrations/2026-08-23-EIS-v2arc-01.md)
   — exact capped-prefix identity, residual coordinates, binary-geometry
   controls, gates, and artifact contract.
-- [Dyadic–arc compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-23-EIS-v2arc-01.md)
+- Dyadic–arc compute return ([unavailable](../../../../../release/availability.md))
   — exact absorption of the raw arc deviation after prefix/edge adjustment
   and the finite Hamming-support association.
 - [Conditional-information preregistration](../preregistrations/2026-08-23-EIS-condinfo-01.md)
   — pinned predecessor joins, dependency blocks, all-order comparison,
   shifted-block controls, and complete-cell output contract.
-- [Conditional-information compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-23-EIS-condinfo-01.md)
+- Conditional-information compute return ([unavailable](../../../../../release/availability.md))
   — exact order sensitivity, collision/entropy control reversals, primitive-
   core saturation audit, and terminal conditional-fiber counts.
 - [Relative-polynomial preregistration](../preregistrations/2026-08-24-EIS-relpoly-01.md)
   — signed HNF/SNF calibration on certified wraps and same-evaluation
   adversarial controls.
-- [Relative-polynomial compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-24-EIS-relpoly-01.md)
+- Relative-polynomial compute return ([unavailable](../../../../../release/availability.md))
   — exact row-lattice identity, four free functionals, and $40$ signed
   nonmembership certificates; no rooted source.
 - [Row-transition preregistration](../preregistrations/2026-08-24-EIS-rowtrans-01.md)
   — exact full-$D$ rooted fibers, target gaps, and lossless temporal-channel
   audit on the complete pinned profile census.
-- [Row-transition compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-24-EIS-rowtrans-01.md)
+- Row-transition compute return ([unavailable](../../../../../release/availability.md))
   — exact finite multiplicity thresholds, locally normalized target gaps,
   AP-run fragmentation, and false-relaxation counts on all $22$ rows.
 - [Full-$D$ small-ball preregistration](../preregistrations/2026-08-24-EIS-smallball-01.md)
   — exact-uniform row genealogy, translated controls, canonical/rooted
   metrics, discovery gate, and held-out contract.
-- [Full-$D$ small-ball compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-24-EIS-smallball-01.md)
+- Full-$D$ small-ball compute return ([unavailable](../../../../../release/availability.md))
   — six-row target/control ranks, rooted mass versus profile-union counts,
   audit-derived conditional multiplicities, and the unmet held-out gate.
 - [Rooted-overlap preregistration](../preregistrations/2026-08-24-EIS-overlap-01.md)
   — stored-profile fixed/covariant target comparison, multiplicity topology,
   rotation-offset spectra, and exact disposition gates.
-- [Rooted-overlap compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-24-EIS-overlap-01.md)
+- Rooted-overlap compute return ([unavailable](../../../../../release/availability.md))
   — covariant-control profile unions, multiplicity and cyclic-run
   decompositions, adjacent-offset spectra, and target-orbit sizes.
 - [Theory-return audit](../archive/audits/IA11-return-audit.md) — claim disposition, proof
@@ -140,29 +140,29 @@ development history.
   backward-block results and the terminal rank-$\ge23$ containment boundary.
 - [Small-panel preregistration](../preregistrations/IA11-panel-prereg.md) — exact direct
   `EIS-R2`, legacy-normalization, and CRT-coverage audit domains.
-- [Compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-17-IA11-sync-compute.md) — factual
+- Compute return ([unavailable](../../../../../release/availability.md)) — factual
   collision-circuit, coordinate, and minimal-nonface statistics.
 - [Adversarial interval preregistration](../preregistrations/2026-08-17-EIS-adv-prereg.md)
   — fixed multiscale rows, exact uniform controls, legal mutation chain, and
   circuit-retention rules.
-- [Adversarial interval compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-17-EIS-adv-compute.md)
+- Adversarial interval compute return ([unavailable](../../../../../release/availability.md))
   — factual high-row interval, circuit, and proper-divisor coverage counters.
 - [Direction-12 exact-audit preregistration](../preregistrations/2026-08-18-EIS-D12-prereg.md)
   — pinned inputs, exact definitions, streamed outputs, stop rules, and the
   pre-launch four-stage design.
-- [Direction-12 exact-audit compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-18-EIS-D12-compute.md)
+- Direction-12 exact-audit compute return ([unavailable](../../../../../release/availability.md))
   — factual positive-mass, local-closure, component-alias, and CRT-baseline
   counters from the completed four-stage audit.
 - [High-row closure pilot preregistration](../preregistrations/2026-08-18-EIS-hirow-prereg.md)
   — exact-uniform controls and maximal-chain discovery at $n=127,1023$.
 - [High-row full-panel preregistration](../preregistrations/2026-08-18-EIS-hirow-full-prereg.md)
   — fixed 24-row expansion through $n=2047$ after the pilot gate.
-- [High-row compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-18-EIS-hirow-compute.md) —
+- High-row compute return ([unavailable](../../../../../release/availability.md)) —
   factual uniform-target, meet/join, and exact chain-witness counters from both
   runs.
 - [Witness-signature preregistration](../preregistrations/2026-08-18-EIS-witsig-prereg.md)
   — pinned exact replay and zero-sum block grouping rules.
-- [Witness-signature compute return](../../../../../../working_data/endpoint-image-tractability/compute-returns/2026-08-18-EIS-witsig-compute.md)
+- Witness-signature compute return ([unavailable](../../../../../release/availability.md))
   — factual first-return block and cross-scale signature statistics for all
   retained high-row chain witnesses.
 - [Prior requested compute handoff](../prompts/2026-08-17-EIS-compute-return.md)

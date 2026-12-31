@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Collatz Plotting Module (plot.py)
 
@@ -11,7 +12,7 @@ Available functions:
 
 @author: Aaron Solomon
 Created: Fri Aug 4 20:10:47 2023
-License: MIT (see LICENSE.txt for details)
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 """
 
 import matplotlib.pyplot as plt

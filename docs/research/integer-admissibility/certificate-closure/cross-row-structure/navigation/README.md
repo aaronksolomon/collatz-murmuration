@@ -35,18 +35,18 @@ old modulus survives.
   and scope record for `XRS-R19` and its `IA12-CDIR-02` Phase-03 boundary.
 - [Attainable-defect preregistration](../preregistrations/2026-08-24-XRS-attdef-01.md)
   — two exact temporal Farey seams and the exact/box/hull relaxation ladder.
-- [Attainable-defect compute return](../../../../../../working_data/cross-row-structure/compute-returns/2026-08-24-XRS-attdef-01.md)
+- Attainable-defect compute return ([unavailable](../../../../../release/availability.md))
   — finite false-zero certificates for real hulls and one height-preserving
   integer-box relaxation.
 - [Arithmetic-progression-hull preregistration](../preregistrations/2026-08-24-XRS-aphull-01.md)
   — exact one-coset hull gate and conditional small temporal-cut panel.
-- [Arithmetic-progression-hull compute return](../../../../../../working_data/cross-row-structure/compute-returns/2026-08-24-XRS-aphull-01.md)
+- Arithmetic-progression-hull compute return ([unavailable](../../../../../release/availability.md))
   — gate survival and two exact missing-defect certificates at the earlier
   $(8,5)$ temporal cut.
 - [IA-14 HC-0 preregistration](../preregistrations/2026-08-25-XRS-hc0-01.md)
   — exact finite prefix--suffix incidence and affine-response audit through
   $n=20$.
-- [IA-14 HC-0 compute return](../../../../../../working_data/cross-row-structure/compute-returns/2026-08-25-XRS-hc0-01.md)
+- IA-14 HC-0 compute return ([unavailable](../../../../../release/availability.md))
   — completed $23{,}091$-word, $410{,}770$-incidence reference audit with an
   empty failure stream; no HC-1 analysis.
 - [Group B arithmetic audit](../archive/audits/XRS-arithmetic-audit.md) — determinant/order,

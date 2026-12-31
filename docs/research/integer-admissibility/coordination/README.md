@@ -1,5 +1,7 @@
 # IA cross-agent coordination
 
+> **Reading edition.** Some role and prior-work links are historical only. The initial contribution for MICA3 and parts of the LR03 reading list are unavailable. Do not infer a current assignment from an old board. [Evidence and availability](../../../release/availability.md)
+
 Status: adopted process, 2026-09-21. Maintainer and GPT jointly lead theory;
 Codex owns canonical integration and execution. This channel records contracts,
 consequential decisions and returns; mathematics remains in results/proofs,

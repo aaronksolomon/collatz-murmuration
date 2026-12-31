@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Created on Sat Jul 22 09:45:44 2023
 
-MIT License. See license file.
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 
 @author: Aaron Solomon
 

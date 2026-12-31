@@ -1,5 +1,7 @@
 # Release Program
 
+> **Reading edition.** Use the [versioned citation](edition-note.md) and [paper index](../../papers/README.md). Planning notes below describe earlier stages. [Evidence and availability](availability.md)
+
 Status: active cross-project release coordination
 
 This folder coordinates the outward release of the Collatz boundary work. It

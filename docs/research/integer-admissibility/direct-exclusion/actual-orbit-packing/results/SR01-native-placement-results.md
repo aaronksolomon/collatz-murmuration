@@ -1,5 +1,7 @@
 # SR01 Native Integer Placement
 
+> **Reading edition.** Several verification scripts for SRNP-R1 through R3 and R8 are absent. The combined checker cannot be run in full. [Evidence and availability](../../../../../release/availability.md)
+
 Date: 2026-10-28.
 Status: **Canonical; adopted 2026-10-28 after independent destination review
 and reproduction of the promotion-critical certificates.**
@@ -161,7 +163,7 @@ $K$ odds, its odd positions satisfy $p_t\le f_t$. Hence its numerator lies in
 $[3^K-2^K,F_K]$, since $p_t\ge t$ and
 $\sum_t3^{K-1-t}2^t=3^K-2^K$. This applies to both actual blocks. ∎
 
-**Compute Support.** None required for the general determinant-budget proof. The fixed-row count list uses exact integer-power comparisons in the [independent E64 checker](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py); its domain is only the stated row and count rectangle.
+**Compute Support.** None required for the general determinant-budget proof. The fixed-row count list uses exact integer-power comparisons in the independent E64 checker ([unavailable](../../../../../release/availability.md)); its domain is only the stated row and count rectangle.
 
 <a id="srnp-r2"></a>
 ## SRNP-R2 — Basin-free native root caps
@@ -237,7 +239,7 @@ These scalar predicates are explicitly checked by the independently authored
 E64 verifier linked below, along with all short floor comparisons needed for
 the canonical history. No trajectory census is used to derive these caps. ∎
 
-**Compute Support.** Fixed-row numerator, head-address and root/gap scalars are checked by the [independent E64 checker](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py) and [R6 scalar review](../../../coordination/rounds/sr01/2026-10-24-sr01-TOPAZ1-05-rev.md), §7. These are arithmetic predicates, not an ambient-root trajectory census.
+**Compute Support.** Fixed-row numerator, head-address and root/gap scalars are checked by the independent E64 checker ([unavailable](../../../../../release/availability.md)) and [R6 scalar review](../../../coordination/rounds/sr01/2026-10-24-sr01-TOPAZ1-05-rev.md), §7. These are arithmetic predicates, not an ambient-root trajectory census.
 
 <a id="srnp-r3"></a>
 ## SRNP-R3 — Complete finite native-separation certificate E64
@@ -296,7 +298,7 @@ These finite predicates and coverage checks, with the linked complete
 algorithms/evidence, are the computer-assisted part of the proof. They are
 not replaced by model agreement or by an unverified list of 70 roots. ∎
 
-**Compute Support.** Complete interval/residue domain [605,68052], horizon 64: [independent verifier](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py), [receipt](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json). Complete 70-set static ratio comparison: [independent ratio checker](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-04-files/verify_ratio.py), [receipt](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-04-files/ratio-receipt.json).
+**Compute Support.** Complete interval/residue domain [605,68052], horizon 64: independent verifier ([unavailable](../../../../../release/availability.md)), [receipt](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json). Complete 70-set static ratio comparison: independent ratio checker ([unavailable](../../../../../release/availability.md)), [receipt](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-04-files/ratio-receipt.json).
 
 <a id="srnp-r4"></a>
 ## SRNP-R4 — Earliest branch exclusion and the low-minimum proper-hit exclusion
@@ -621,7 +623,7 @@ are additional information and distinguish the choices by CRT. Neither
 $y_i=T^{6809}(m)$ nor any exact distant return is asserted. This is no lower
 bound for unrestricted algorithms and no pair of integer cycles. ∎
 
-**Compute Support.** Fixed common-row width and precisely three local integer controls at 614395, 614399, 614911: [independently authored checker](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/verify_o9.py), [receipt](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-receipt.json). Conditional seam-width arithmetic is reviewed in [late composition §5](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/late-composition-review.md). No long connector or return is checked by these local controls.
+**Compute Support.** Fixed common-row width and precisely three local integer controls at 614395, 614399, 614911: independently authored checker ([unavailable](../../../../../release/availability.md)), [receipt](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-receipt.json). Conditional seam-width arithmetic is reviewed in [late composition §5](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/late-composition-review.md). No long connector or return is checked by these local controls.
 
 ## Proof and evidence provenance
 
@@ -638,10 +640,10 @@ canonical integration check is recorded in CPR1/05.
 |---|---|
 | R1 | [ONYX O6.5/O6.6](../../../coordination/rounds/sr01/2026-10-24-sr01-ONYX1-06-files/analytic-addendum.md); [QUARTZ/03](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-03-rev.md). |
 | R2 | [AGATE/04 §§6–7,11](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-04-work.md); [TOPAZ/05 §7](../../../coordination/rounds/sr01/2026-10-24-sr01-TOPAZ1-05-rev.md); fixed scalars also checked by the E64 independent verifier. |
-| R3–R4 | [ONYX/06](../../../coordination/rounds/sr01/2026-10-24-sr01-ONYX1-06-work.md); [independent E64 proof/reconstruction](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md), [independent checker](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/verify_gap_independent.py), [receipt](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json); [R07 handoff](../../../coordination/rounds/sr01/2026-10-26-sr01-AGATE1-07-files/final-handoff.md); [independent full-ratio review](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-04-rev.md). |
+| R3–R4 | [ONYX/06](../../../coordination/rounds/sr01/2026-10-24-sr01-ONYX1-06-work.md); [independent E64 proof/reconstruction](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-review.md), independent checker ([unavailable](../../../../../release/availability.md)), [receipt](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-06-files/peer-gap-receipt.json); [R07 handoff](../../../coordination/rounds/sr01/2026-10-26-sr01-AGATE1-07-files/final-handoff.md); [independent full-ratio review](../../../coordination/rounds/sr01/2026-10-26-sr01-QUARTZ1-04-rev.md). |
 | R5 | [AGATE/05 §§3–5](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-05-work.md), [self-contained certificate checker](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-05-files/verify_h1.py), [certificate receipt](../../../coordination/rounds/sr01/2026-10-24-sr01-AGATE1-05-files/h1-receipt.json); [TOPAZ/07 scoped coverage and replay](../../../coordination/rounds/sr01/2026-10-24-sr01-TOPAZ1-07-rev.md). |
 | R6–R7 | [QUARTZ/05 §§2–3](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-work.md); independent [AGATE seam assembly](../../../coordination/rounds/sr01/2026-10-27-sr01-AGATE1-08-files/seam-packing-addendum.md), [ONYX seam review](../../../coordination/rounds/sr01/2026-10-27-sr01-ONYX1-09-files/late-seam-review.md), and [new-composition review](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/late-composition-review.md). |
-| R8 | [ONYX/09 §§1–4](../../../coordination/rounds/sr01/2026-10-27-sr01-ONYX1-09-work.md); [independent width/four-hull review](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-review.md), [independent checker](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/verify_o9.py), [receipt](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-receipt.json); conditional seam-width review above. |
+| R8 | [ONYX/09 §§1–4](../../../coordination/rounds/sr01/2026-10-27-sr01-ONYX1-09-work.md); [independent width/four-hull review](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-review.md), independent checker ([unavailable](../../../../../release/availability.md)), [receipt](../../../coordination/rounds/sr01/2026-10-27-sr01-QUARTZ1-05-files/peer-o9-receipt.json); conditional seam-width review above. |
 
 The E64 absolute-gap and ratio consequences reuse the same finite set. The
 H1 exclusion is a distinct finite language certificate. The optional detailed

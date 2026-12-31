@@ -174,7 +174,7 @@ uv run python tools/promote_shadow_ab_displacement_data.py \
 ```
 
 - public explanation:
-  [`../../../explanations/integer-admissibility-explainer.md#section-8`](../../../../../explanations/integer-admissibility-explainer.md#section-8)
+  historical explainer ([unavailable](../../../../../release/availability.md))
 - boundary: six exact finite cap panels under one canonical root and declared
   truncated suffixes; no asymptotic, cross-root, or cycle-word claim.
 
@@ -310,7 +310,7 @@ some control panels lie outside theorem scale, and adversarial generation can
 reach formal-hard records even when broad enumeration cannot.
 
 - frozen synthesis:
-  [`proof-outline-v4.md`](../proofs/proof-outline-v4.md)
+  historical v4 outline ([unavailable](../../../../../release/availability.md))
 - crux ledger:
   [`lemma5-work/lemma5-crux-ledger.md`](../lemma5-work/work/lemma5-crux-ledger.md)
 - centered-corridor summary:

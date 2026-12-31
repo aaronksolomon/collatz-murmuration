@@ -17,9 +17,7 @@ its Hamming-2 neighborhood extensions.
 - `ab-h2-large-row-deficit-proof.md` — concise proof-facing note for the
   row-scaled Hamming-2 candidate-minimum deficit: large-row template envelope,
   finite small-block audit boundary, and Green-kernel / AB-well coordinates.
-- `h2-algebraic-formalization-program.md` — algebraic formulation program
-  behind the H2 mechanics: cyclic word modules, AB necklaces, Green kernels,
-  and defect transport.
+- An earlier algebraic formulation of the H2 program is [unavailable in this edition](../../release/availability.md).
 - `ab-minimax-integer-obstruction-direction-note.md` — scoped direction note
   preserving the AB minimax theorem, empirical floor-loss/supply-separation
   evidence, rho cascade context, and rho local-ladder bridge targets after the

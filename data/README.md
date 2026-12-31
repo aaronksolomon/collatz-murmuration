@@ -1,5 +1,7 @@
 # Data
 
+> **Reading edition.** The primitive cycle CSV is available. Interactive maps, some inputs and some historical explanations are omitted. [Evidence and availability](../docs/release/availability.md)
+
 Tracked, curated research outputs that are small enough and stable enough to
 ship with the repository.
 

@@ -32,14 +32,14 @@ and it does not promote a finite probe outcome to a cycle statement.
 
 ## Principal Inputs
 
-- [Manuscript v5](../../../manuscript-v5/source/manuscript-review.md) — boundary
+- [Boundary manuscript deposit](../../../../../release/edition-note.md) — boundary
   polynomial, plateau support identity, height and mass bounds, finite
   plateau inequality, and open extremal questions.
 - [Canonical IA symbol glossary](../../../reference/ia-canonical-symbol-glossary.md) — current
   bridge, residue-order, profile, boundary, support, and carrier notation.
-- [Existing exact bridge-atlas summary](../../../../../../working_data/space-scale-rigidity/ssr_qf01_n18_20260809_summary.md)
+- Existing exact bridge-atlas summary ([unavailable](../../../../../release/availability.md))
   — reusable canonical legal enumeration through $n=18$.
-- [Current carrier-atlas compute return](../../../../../../working_data/cross-row-structure/compute-returns/2026-08-28-XRS-ar0b-01.md)
+- Current carrier-atlas compute return ([unavailable](../../../../../release/availability.md))
   — first declared join target for carrier-fiber attrition.
 
 ## Scope Boundary

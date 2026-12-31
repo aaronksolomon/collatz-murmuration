@@ -506,7 +506,7 @@ were the principal open debts of the frozen architecture.
 
 | Canonical results | Principal historical sources |
 |---|---|
-| SP-R1--SP-R8 | [`integer-admissibility-exact-lemmas.md`](../../../archive/integer-admissibility-exact-lemmas.md), [`proof-outline-v4.md`](../proofs/proof-outline-v4.md) |
-| SP-R9 | [`proof-outline-v4.md`](../proofs/proof-outline-v4.md) §4 |
+| SP-R1--SP-R8 | [`integer-admissibility-exact-lemmas.md`](../../../archive/integer-admissibility-exact-lemmas.md), historical v4 outline ([unavailable](../../../../../release/availability.md)) |
+| SP-R9 | historical v4 outline ([unavailable](../../../../../release/availability.md)) §4 |
 | SP-R10--SP-R11 | [`l1b-work.md`](../lemma1-work/work/l1b-work.md) |
 | SP-R12 | [`lemma1b-low-entry-damage-spike.md`](../lemma1-work/reference/lemma1b-low-entry-damage-spike.md), [`lemma5b-final-scale-proof.md`](../lemma5-work/proofs/lemma5b-final-scale-proof.md) |

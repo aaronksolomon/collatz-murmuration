@@ -1,5 +1,7 @@
 # Lean library scaffold
 
+> **Reading edition.** Some historical pins require translation. The checks described below have not been rerun for this edition. [Evidence and availability](../docs/release/availability.md)
+
 This directory prepares the repository for the
 [Lean integration strategy](../docs/research/planning/lean-integration-strategy.md).
 Words and the generic Incoming consumer are adopted under `Collatz/` at the

@@ -68,7 +68,7 @@ The IA root retains governance and common publication/proof infrastructure:
 
 - [Canonical consolidation](../canonical-results-consolidation/navigation/README.md)
 - [State packets](../state-packets/navigation/README.md)
-- [Manuscript V5](../manuscript-v5/navigation/README.md)
+- [Boundary manuscript deposit](../../../release/edition-note.md)
 - [Program navigation](README.md)
 
 `results/`, `reference/`, `directions/`, `compute-directions/`, `planning/`, `audits/`, `snapshots/`, `prompts/` and `archive/` retain their program-level roles. Operational data stays under its existing `working_data/` owner.

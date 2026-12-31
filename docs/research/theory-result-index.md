@@ -1,5 +1,7 @@
 # Theory Result Index
 
+> **Reading edition.** Some proof trails are incomplete, including native alignment and profile transport. Check the stated limits before relying on the historical status of a result. [Evidence and availability](../release/availability.md)
+
 Externally readable index of theorem-level results proved in, or imported by,
 the repository. Standalone entries state their hypotheses and conclusions;
 named supporting results in a larger chain are recorded at minimum by canonical
@@ -1394,7 +1396,7 @@ Source:
   $m=1$ and $\ell=3$; the analytic bound
   excludes $u\ge495$, while the exact scan of $u=8,\ldots,494$ checks $487$
   profiles and finds zero full-$D$ hits. The certificate is recorded in
-  [`low_area_full_d_u488_family494_20260802_summary.md`](../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md)
+  the historical run summary ([unavailable](../release/availability.md))
   and
   [`probe_sdp_low_area_full_d.py`](../../tools/probe_sdp_low_area_full_d.py).
 
@@ -8088,7 +8090,7 @@ L_0=L_u=0.
 
   Source: [`constrained-rho-families-results.md`](integer-admissibility/direct-exclusion/constrained-rho-families/results/constrained-rho-families-results.md), CRF-F7.1.
   The manuscript's
-  [`formal-derivation-exclusion.md`](integer-admissibility/archive/manuscripts/manuscript/low-rank-extensions/formal-derivation-exclusion.md)
+  earlier source ([unavailable](../release/availability.md))
   retains an alternative boundary-character derivation under the canonical
   theorem label.
 
@@ -8935,7 +8937,7 @@ L_0=L_u=0.
   coprime positive rows through $u=488$: $30{,}112$ rows and $7{,}741{,}675$
   legal singleton profiles give zero full-$D$ hits. The certificate and
   reproducibility command are recorded in
-  [`low_area_full_d_u488_family494_20260802_summary.md`](../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md)
+  the historical run summary ([unavailable](../release/availability.md))
   and
   [`probe_sdp_low_area_full_d.py`](../../tools/probe_sdp_low_area_full_d.py).
   The earlier dual-resultant comparison above $n=3423$ plus the
@@ -10000,7 +10002,7 @@ Canonical source:
 Canonical source:
 [`selector-phase-results.md`](integer-admissibility/direct-exclusion/selector-phase/results/selector-phase-results.md).
 Historical derivation source:
-[`proof-outline-v4.md`](integer-admissibility/direct-exclusion/selector-phase/proofs/proof-outline-v4.md).
+historical v4 outline ([unavailable](../release/availability.md)).
 
 Let $R=\sum_{t=0}^{n-1}\ell_t2^t$ be the least parity-cylinder residue of a
 rooted word $w$, let $R^{<t}=\sum_{j<t}\ell_j2^j$, and put

@@ -10,7 +10,7 @@ three-root synchronization without treating those objects as interchangeable.
 - [Compute companion](../compute-directions/TRA05-CDIR-05.md)
 - [Cut games and adversaries](../results/tra-results.md)
 - [Root observations and hidden connections](../results/tra-sync-results.md)
-- [Finite supporting outcomes](../../../../../../working_data/tractable-row-atlas/compute-returns/TRA-finite-01.md)
+- Finite supporting outcomes ([unavailable](../../../../../release/availability.md))
 
 This workspace is a finite discovery and calibration laboratory.  It is not
 an IA epoch, changes no program-level strategy, and authorizes no computation.

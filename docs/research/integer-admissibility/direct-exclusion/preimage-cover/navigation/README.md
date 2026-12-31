@@ -19,7 +19,7 @@ multi-branch thrust container.
 - [Factor connector proof](../proofs/DX-factor-connector.md)
 - [Pilot theory selection](../state-packets/DX-pilot-01.md)
 - [Local laboratory sequence](../planning/DX-family-lab-01.md)
-- [Operational manifests](../../../../../../working_data/direct_exclusion/notes/)
+- Operational manifests ([unavailable](../../../../../release/availability.md))
 
 The branch's present boundary is explicit: ancestry/source counts do not rule
 out a common analytic certificate rejecting many mandatory sources, while

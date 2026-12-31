@@ -52,7 +52,7 @@ open statements.
   — formal disposition, scope corrections, and promotion decision.
 - [`cap-tower-wall-assessment-proof-audit.md`](../archive/audits/cap-tower-wall-assessment-proof-audit.md)
   — second-return wall, prefix-locking, adjacent-minimum, and dependency audit.
-- [`ctf_r5_rigidity_theory_audit_20260728.md`](../../../../../../working_data/cap_tower_first_return/ctf_r5_rigidity_theory_audit_20260728.md)
+- `ctf_r5_rigidity_theory_audit_20260728.md` ([unavailable](../../../../../release/availability.md))
   — canonical-depth collapse, received-return audit, and adaptive-scale repair.
 - [`ctf-geometry-mechanics-proposal-2026-07-28.md`](../reference/ctf-geometry-mechanics-proposal-2026-07-28.md)
   — standalone mechanism-first program and staged work order.

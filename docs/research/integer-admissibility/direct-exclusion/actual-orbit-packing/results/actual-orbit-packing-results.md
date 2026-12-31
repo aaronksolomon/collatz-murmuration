@@ -86,7 +86,7 @@ $r_{\mathrm{def}}(L)$.
    ```
 
    The source and parameter specialization are verified in
-   [`manuscript/low-rank-extensions/source-verification.md`](../../../archive/manuscripts/manuscript/low-rank-extensions/source-verification.md).
+   source verification record ([unavailable](../../../../../release/availability.md)).
 
 ## AOP-R1. Positive-Gap Rank Equals Local-Minimum Count
 

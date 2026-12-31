@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Collatz Coset Module (coset.py)
 
@@ -21,7 +22,7 @@ Available functions:
         
 @author: Aaron Solomon / phapman
 Created: Sunday 28 January 2024 17:20
-License: MIT (see LICENSE.txt for details)
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 """
 
 

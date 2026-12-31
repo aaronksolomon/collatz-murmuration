@@ -8,7 +8,7 @@ Related files:
 
 - [`carry-lemma-f-explore.md`](../layer2/floor-phase-work/reference/carry-lemma-f-explore.md)
 - [`floor-phase-selector-work.md`](../layer2/floor-phase-work/work/floor-phase-selector-work.md)
-- [`proof-outline-v4.md`](../../selector-phase/proofs/proof-outline-v4.md)
+- historical v4 outline ([unavailable](../../../../../release/availability.md))
 - [`ab-layer0-work.md`](../layer0/work/ab-layer0-work.md)
 - [`cycle-length-bound-standalone.md`](../../../../cycle-bounds/cycle-length-bound-standalone.md)
 

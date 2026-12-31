@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Collatz Output Module (output.py)
 
@@ -10,7 +11,7 @@ Available functions:
 
 @author: Aaron Solomon / phapman
 Created: Thursday January 18, 2024 8:48pm PST
-License: MIT (see LICENSE.txt for details)
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 """
 
 from collatz.coll_utils import lmap

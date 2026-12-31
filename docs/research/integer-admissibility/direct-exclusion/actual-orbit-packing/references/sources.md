@@ -106,7 +106,7 @@ Determinants II,” *Acta Arithmetica* **133** (2008), no. 4, 325--348.
   $D_K=1$, $\log A_1=\log3$, and $\log A_2=1$.
 - logical import: the eventual conclusion of `AOP-R23` only.
 - verification: the full hypothesis and parameter check is preserved in
-  [`manuscript/low-rank-extensions/source-verification.md`](../../../archive/manuscripts/manuscript/low-rank-extensions/source-verification.md),
+  source verification record ([unavailable](../../../../../release/availability.md)),
   verified against the primary source on 2026-07-24 and reused without
   alteration here.
 

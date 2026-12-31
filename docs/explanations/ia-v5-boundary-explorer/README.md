@@ -154,7 +154,7 @@ outside the plot area.
 The companion derives definitions, hypotheses, notation, and proved
 restrictions from one source:
 
-- [manuscript v5](../../research/integer-admissibility/manuscript-v5/source/manuscript-review.md);
+- [Boundary manuscript deposit](../../release/edition-note.md);
 
 The [canonical IA symbol glossary](../../research/integer-admissibility/reference/ia-canonical-symbol-glossary.md)
 may be consulted only to prepare the final notation-difference endnote. No

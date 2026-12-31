@@ -1,125 +1,30 @@
-# Collatz Project
+# Collatz Murmuration
 
-Research code and notebooks for exploring Collatz and generalized Collatz dynamics.
+> **Reading edition.** Some historical proofs, checkers, data and interactive plots are missing. See the limits on verification before citing a result. [Evidence and availability](docs/release/availability.md)
 
-This repository is being modernized from a notebook-heavy experimental workspace into a simple
-`uv` managed Python project with reusable modules, focused tests, and cleaner notebooks. The
-repository no longer maintains a global TODO; concrete implementation plans are task-local.
+A collaborative research record for the Collatz problem and generalized Collatz dynamics. It includes proofs in progress, computational experiments, objections, unsuccessful approaches and corrections. This project makes no claim to have solved the Collatz conjecture.
 
-## Current Layout
+## Where to start
 
-- `collatz/`: importable package.
-- `tests/`: pytest regression tests extracted from stable low-level behavior.
-- `notebooks/`: exploratory and research notebooks.
-- `tools/`: small maintenance tools for inventory and cleanup.
-- `docs/`: notes, references, and archived research material.
-- `GraphViewer/`: legacy visualization experiment pending triage.
+- [Research guide](docs/research/README.md) and [thread map](docs/research/thread-map.md) connect results with their original questions.
+- [Theory index](docs/research/theory-result-index.md) and [empirical index](docs/research/empirical-result-index.md) separate statements from observations. Check the stated hypotheses and the evidence available for each entry.
+- [Data guide](data/README.md) describes the smaller reference tables. [Lean notes](lean/README.md) describe the scope of the formal work.
+- [Research exchanges](docs/research/integer-admissibility/coordination/README.md) document proposals, critiques and revisions. Historical prompts and board entries carry no current assignment or permission to act.
 
-See [repository materials](docs/repository-materials.md) for how library code, experiments,
-references, generated artifacts, and archived material are separated.
-See [module boundaries](docs/module-boundaries.md) for the current package-boundary map and split
-targets.
+## Papers and citations
 
-The outward manuscript, Zenodo, Lean, Palomar, and outreach sequence is
-coordinated from `docs/release/README.md`.
+The [versioned Zenodo record](https://doi.org/10.5281/zenodo.22220730) identifies the deposited boundary manuscript. The [paper companion](https://github.com/aaronksolomon/collatz-boundary) is maintained separately. See the [paper index](papers/README.md) for versioned articles and clearly marked unsubmitted drafts. Cite the edition you used. For software or research notes, include the public commit and file path.
 
-## Setup
+## How to read the history
 
-Use Python 3.12.16 or later in the 3.12 series and `uv` 0.13.6 or later.
-These minimums include protections for the
-[emSign certificate incident](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576).
-The project also requires `certifi>=2026.10.19`; updating the lockfile alone
-does not update existing environments. Install dependencies with `uv`:
+Collatz Murmuration continues work previously developed as `Collatz_Project`. Older names, paths and commit IDs describe the original research environment. Some content was withheld or edited for privacy and redistribution rights. Commit identifiers changed. Read historical statements in their dated context and consult the current results for subsequent corrections.
 
-```bash
-uv sync --dev
-```
+Aaron Solomon worked with AI systems including ChatGPT, Claude and Codex on questions, conjectures, code, checks, criticism and documentation. Named research roles preserve that collaboration. Agreement among agents alone cannot establish a proof.
 
-Notebook, display and plotting extras are available (see `pyproject.toml` for
-the actual dependency split):
+## Reproduction status
 
-```bash
-uv sync --dev --extra notebooks --extra display --extra viz
-```
+This first edition is for reading and inspection. Historical environments include unresolved dependency alerts. Installation and execution are unsupported while dependency and input checks continue. Some notebooks rely on local data. Interactive Bokeh outputs have been omitted. Saved outputs may record failed experiments. Check the source record for parameters, inputs and limitations.
 
-Agents run affected test files only; the full suite requires an explicit user
-request. For that requested full run:
+## Rights
 
-```bash
-uv run pytest
-```
-
-Run focused linting for the modernized files:
-
-```bash
-uv run ruff check tests tools collatz/cycles.py collatz/maps.py
-```
-
-Format modernized Python files:
-
-```bash
-uv run ruff format tests tools collatz/cycles.py collatz/maps.py
-```
-
-## Notebook Inventory
-
-Generate a read-only notebook migration report:
-
-```bash
-uv run python tools/notebook_inventory.py
-```
-
-CSV output is available for sorting or spreadsheet review:
-
-```bash
-uv run python tools/notebook_inventory.py --format csv
-```
-
-The current reviewed summary is committed at `docs/notebook-inventory.md`.
-
-## Research entry points
-
-- [Agent contract](AGENTS.md): short task router and preservation/authority rules.
-- [Research navigation](docs/research/README.md): discovery, not a duplicate strategy.
-- [IA program](docs/research/integer-admissibility/navigation/README.md) and
-  [stable direction pointer](docs/research/integer-admissibility/directions/integer-admissibility-directions.md):
-  current program selection; local directions may contain later accepted work.
-- [Coordination](docs/research/integer-admissibility/coordination/README.md):
-  maintainer/GPT/Codex decisions, source baselines and current exchanges.
-- [Theory index](docs/research/theory-result-index.md): search by result ID;
-  read the referenced source instead of loading the entire catalog.
-- [AB minimax](docs/research/ab-minimax/ab-minimax-proof.md) and
-  [cycle-bound source](docs/research/cycle-bounds/cycle-bounds-results.md):
-  established source libraries with their own exact scope.
-
-Local raw data and logs in `working_data/` do not travel with Git. Tracked
-mathematical statements identify their evidence boundaries and certificate sources.
-
-## Explainers
-
-`docs/explanations/` contains standalone explainer documents with supporting figures:
-
-- `docs/explanations/cycle-bound-explainer.md` — accessible explanation of the
-  cycle-bound program: AB minimax, lift-zero identity, shadow coordinates, and
-  proof roadmap (with Bokeh figures in `docs/explanations/cycle_bound_explainer/`).
-- `docs/explanations/d1-d3-routing-explainer.md` — D1/D3 routing and the
-  harmful-middle selector condition explained step by step.
-
-## Workflow
-
-Use lightweight direct-to-main integration under the [coordination protocol](docs/research/integer-admissibility/coordination/README.md);
-no PR ceremony is required. Manuscript/publication work follows the separate
-[release rules](docs/release/README.md) and manuscript submission gate.
-Simple `x.y` version numbers may be used as reference labels for research milestones.
-
-Before large rewrites:
-
-- Preserve or intentionally triage existing uncommitted work.
-- Add focused tests for behavior that should survive the rewrite.
-- Keep notebooks readable and reproducible, but move reusable logic into package modules.
-- Do not strip, move, or archive notebooks until their useful code and examples have been inventoried.
-- Keep copyrighted PDFs local and untracked.
-
-## License
-
-See `LICENSE.txt`.
+Eligible project work uses [GNU GPL version 3 or later](COPYING). Manuscripts, abstracts, publication figures, captions and associated exposition retain their reserved rights. See [copyright and permissions](COPYRIGHT.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

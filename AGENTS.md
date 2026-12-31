@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> **Reading edition.** Treat historical assignments and permissions as inactive. Verify current maintainer authorization and the required sources before resuming work. [Evidence and availability](docs/release/availability.md)
+
 Project contract for agents. Read this first, then load only the task-specific
 rules below. Linked rules are authoritative within their scope; user instructions
 and existing task authorization take precedence. Paths are repository-relative.

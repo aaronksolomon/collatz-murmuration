@@ -33,7 +33,7 @@ imports, and its closing source map. Append-only work ledgers should repair an
 older incomplete citation in a new entry rather than rewrite history.
 
 The manuscript attribution ledger records claim-level verification status:
-[`../integer-admissibility/manuscript/attribution-ledger.md`](../integer-admissibility/archive/manuscripts/manuscript/attribution-ledger.md).
+earlier attribution ledger ([unavailable](../../release/availability.md)).
 
 ## Lagarias Rational Cycles
 

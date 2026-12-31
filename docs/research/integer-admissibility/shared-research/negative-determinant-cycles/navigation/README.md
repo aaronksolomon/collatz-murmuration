@@ -23,7 +23,7 @@ direction.
   — standalone proved/imported NDC-R1--NDC-R10c results.
 - [`negative-determinant-ctf-sign-audit.md`](../archive/audits/negative-determinant-ctf-sign-audit.md)
   — hypothesis-exact audit through the structural CTF-R15--CTF-R17 layer.
-- [`brox_direct_n20_20260731_summary.md`](../../../../../../working_data/negative_determinant_cycles/brox_direct_n20_20260731_summary.md)
+- `brox_direct_n20_20260731_summary.md` ([unavailable](../../../../../release/availability.md))
   — exact finite size-versus-residue census with raw-data and log links.
 - [`negative-direct-obstruction-snapshot-2026-07-31.md`](../prompts/negative-direct-obstruction-snapshot-2026-07-31.md)
   — compact self-contained theory-agent handoff; prepared, not submitted.

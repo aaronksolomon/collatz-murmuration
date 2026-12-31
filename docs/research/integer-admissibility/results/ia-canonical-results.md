@@ -7210,7 +7210,7 @@ decoded carry $(-1,1)$, and intercept oscillation
 
 Hence none has constant intercept.
 
-The dynamic program retains the exact maximum partial loss for every terminal height in $\{0,1,2\}$ after each phase. At $(23,14)$ independent exhaustive enumeration checks every legal transition, hashes every code pair in the decoder range, and applies the exact carry/intercept test. The raw certificate and command are recorded in [`rt_legal_loss_wall_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_legal_loss_wall_20260722_summary.md). Nothing beyond the stated finite row range or height cap is claimed.
+The dynamic program retains the exact maximum partial loss for every terminal height in $\{0,1,2\}$ after each phase. At $(23,14)$ independent exhaustive enumeration checks every legal transition, hashes every code pair in the decoder range, and applies the exact carry/intercept test. The raw certificate and command are recorded in `rt_legal_loss_wall_20260722_summary.md` ([unavailable](../../../release/availability.md)). Nothing beyond the stated finite row range or height cap is claimed.
 
 ### IA-R3.42 — Positive Top-Layer Peel
 
@@ -12688,7 +12688,7 @@ for every nontrivial positive integer cycle.
 
 reaches $\{1,2\}$.
 
-The exact source locators and convention checks are recorded in the reviewed [literature matrix](../archive/manuscripts/manuscript-v2/literature-matrix.md).
+The exact source locators and convention checks are recorded in the reviewed literature matrix ([unavailable](../../../release/availability.md)).
 
 ### IA-R9.0 — Hercher–Bařina Positive-Cycle Length Bound
 

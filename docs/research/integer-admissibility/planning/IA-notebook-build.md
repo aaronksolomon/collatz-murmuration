@@ -6,7 +6,7 @@ research-round launch. Implements the [storyboard](IA-structure-notebook-plan.md
 with the maintainer's subsequent preference for whole-document coverage and
 editable fields instead of widgets.
 
-Reader artifact: [ia-closure-geometry.ipynb](../../../../notebooks/nb%20explainers/ia-closure-geometry.ipynb).
+Reader artifact: closure-geometry notebook ([unavailable](../../../release/availability.md)).
 The notebook is the sole explanatory deliverable; no standalone HTML version.
 Existing notebooks and their outputs were not changed.
 

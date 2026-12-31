@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Collatz Constants Module (constants.py)
 
@@ -10,7 +11,7 @@ Available constants:
 
 @author: Aaron Solomon / phapman
 Created: Tuesday January 16, 2024 9:50 AM
-License: MIT (see LICENSE.txt for details)
+License: GPL-3.0-or-later. See COPYING and COPYRIGHT.md.
 """
 
 from collatz.math_utils import log3

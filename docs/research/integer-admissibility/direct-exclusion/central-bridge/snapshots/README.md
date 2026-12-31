@@ -1,13 +1,15 @@
 # Central Bridge Theory Snapshots
 
+> **Reading edition.** The historical inventory below includes unavailable snapshots. Its digests document the earlier collection. [Evidence and availability](../../../../../release/availability.md)
+
 Status: provenance index
 
 This directory preserves complete dated GPT theory returns before they are
 condensed into the active work ledger.  Snapshot inclusion means only that the
 return was received and retained.  Proved claims belong in
-[`../central-bridge-results.md`](../central-bridge-results.md), while audit
+[`../central-bridge-results.md`](../results/central-bridge-results.md), while audit
 disposition and handoff summaries belong in
-[`../central-bridge-work.md`](../central-bridge-work.md).
+[`../central-bridge-work.md`](../work/central-bridge-work.md).
 
 ## Snapshot Register
 
@@ -23,7 +25,7 @@ disposition and handoff summaries belong in
   mechanical-grammar/span-locality consequences repaired and promoted as
   CBR-R18--CBR-R19; pin-window-to-reciprocal-cut closure retained as open
 - compact ledger handoff:
-  [`Entry 18`](../central-bridge-work.md#entry-18-closestrow-theory-return-and-audit)
+  [`Entry 18`](../work/central-bridge-work.md#entry-18-closestrow-theory-return-and-audit)
 
 The `.txt` file intentionally retains the attachment's original delimiter and
 copy-rendering artifacts.  No formatting repair or mathematical correction
@@ -42,7 +44,7 @@ has been applied to that historical object.
   determination repaired and promoted as CBR-R16--CBR-R17; proposed closure
   theorem and requested computation retained as open
 - compact ledger handoff:
-  [`Entry 17`](../central-bridge-work.md#entry-17-pinlift-theory-return-and-audit)
+  [`Entry 17`](../work/central-bridge-work.md#entry-17-pinlift-theory-return-and-audit)
 
 The `.txt` file intentionally retains the attachment's original delimiter and
 copy-rendering artifacts.  No formatting repair or mathematical correction
@@ -51,7 +53,7 @@ has been applied to that historical object.
 ### Span–pin closure theory return — 2026-07-20
 
 - full byte-exact attachment:
-  [`central-bridge-span-pin-theory-return-2026-07-20.txt`](./central-bridge-span-pin-theory-return-2026-07-20.txt)
+  `central-bridge-span-pin-theory-return-2026-07-20.txt` ([unavailable](../../../../../release/availability.md))
 - SHA-256:
   `57342e88bd59bdbf52f62b2d229096af6b95c7cad379dc290bd4034ef16512da`
 - received status: proposed synthesis after the structural and multi-chord runs
@@ -60,7 +62,7 @@ has been applied to that historical object.
   and chord-order/coset criteria repaired and promoted as CBR-R12--CBR-R15;
   four-chord localization and span–pin closure retained as open
 - compact ledger handoff:
-  [`Entry 15`](../central-bridge-work.md#entry-15-spanpin-closure-theory-return-and-audit)
+  [`Entry 15`](../work/central-bridge-work.md#entry-15-spanpin-closure-theory-return-and-audit)
 
 The `.txt` file intentionally retains the attachment's original delimiter and
 copy-rendering artifacts.  No formatting repair or mathematical correction
@@ -77,7 +79,7 @@ has been applied to that historical object.
   closure, chord resonance, chord-block, and octave-discrepancy claims repaired
   and promoted as CBR-R9--CBR-R11; proposed exclusion lemmas retained as open
 - compact ledger handoff:
-  [`Entry 12`](../central-bridge-work.md#entry-12-low-height-rigidity-theory-return-and-audit)
+  [`Entry 12`](../work/central-bridge-work.md#entry-12-low-height-rigidity-theory-return-and-audit)
 
 The `.txt` file intentionally retains the attachment's original delimiter and
 copy-rendering artifacts.  No formatting repair or mathematical correction
@@ -93,7 +95,7 @@ has been applied to that historical object.
 - audit disposition: main exact chain repaired and promoted as CBR-R2--CBR-R7;
   proposed follow-on directions retained without strategic promotion
 - compact ledger handoff:
-  [`Entry 6`](../central-bridge-work.md#entry-6-algebraic-reduction-theory-return-and-audit)
+  [`Entry 6`](../work/central-bridge-work.md#entry-6-algebraic-reduction-theory-return-and-audit)
 
 The `.txt` file intentionally retains the attachment's original delimiter and
 copy-rendering artifacts.  No formatting repair or mathematical correction

@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "Computational experiments and reusable tools for Collatz and generalized Collatz dynamics."
 readme = "README.md"
 requires-python = ">=3.12.16,<3.13"
-license = { file = "LICENSE.txt" }
+license = "GPL-3.0-or-later"
+license-files = ["COPYING", "COPYRIGHT.md", "LICENSE.txt", "LICENSES/MIT.txt", "THIRD_PARTY_NOTICES.md"]
 authors = [
     { name = "Aaron Solomon" },
 ]
@@ -66,7 +67,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

@@ -7,7 +7,7 @@ authorized; not an active IA strategy epoch
 
 Theorem and notation basis:
 [RLL results v3](../../../../rho-local-ladder/rho-local-ladder-results-v3.md),
-[Fernández--Ibáñez/RLL comparison](../../../../rho-local-ladder/fernandez-ibanez-cmin-comparison.md),
+Fernández--Ibáñez/RLL comparison ([unavailable](../../../../../release/availability.md)),
 [canonical IA symbols](../../../reference/ia-canonical-symbol-glossary.md),
 [`EIS-R35`--`EIS-R36`](../../../certificate-closure/endpoint-image-tractability/results/endpoint-image-results.md),
 and
