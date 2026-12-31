@@ -25,6 +25,8 @@ Aaron Solomon worked with AI systems including ChatGPT, Claude and Codex on ques
 
 This first edition is for reading and inspection. Historical environments include unresolved dependency alerts. Installation and execution are unsupported while dependency and input checks continue. Some notebooks rely on local data. Interactive Bokeh outputs have been omitted. Saved outputs may record failed experiments. Check the source record for parameters, inputs and limitations.
 
+The visualization and explainer extras require Pillow 13 or later. Use only trusted local inputs. [One known Pillow issue](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) affects certain image arithmetic operations. The [v2 package setup](archive/version-2.0-snapshot/notebooks/setup.py.md) and [v2 dependency list](archive/version-2.0-snapshot/notebooks/collatz/requirements.txt.md) are preserved as historical documents.
+
 ## Rights
 
 Eligible project work uses [GNU GPL version 3 or later](COPYING). Manuscripts, abstracts, publication figures, captions and associated exposition retain their reserved rights. See [copyright and permissions](COPYRIGHT.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

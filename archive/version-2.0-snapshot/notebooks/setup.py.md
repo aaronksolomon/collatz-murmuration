@@ -1,3 +1,8 @@
+# Archived setup.py
+
+Historical record of the version 2.0 notebook environment. Do not install these dependencies. The recorded environment predates the Pillow security updates.
+
+~~~python
 from setuptools import setup, find_packages
 
 setup(
@@ -18,3 +23,4 @@ setup(
         'sympy'
     ]
 )
+~~~

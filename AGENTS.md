@@ -6,6 +6,12 @@ Project contract for agents. Read this first, then load only the task-specific
 rules below. Linked rules are authoritative within their scope; user instructions
 and existing task authorization take precedence. Paths are repository-relative.
 
+## Public content
+
+Treat every file and commit as public, including while this repository is private. Work only in the maintainer-authorized repository `aaronksolomon/collatz-murmuration`. The old repository is archived. Use a fresh clone after a history change and verify the remote, current main and assignment before writing.
+
+Use repository-relative paths, original exposition and bibliographic links. Exclude local paths, personal contacts, credentials, account identifiers, private conversations, session links and logs. Do not upload outside text, papers, screenshots, figures, code or data. Never restore withheld material. Check the staged diff, attachments, generated outputs, approved public author and committer identities, and the final commit message including automatic trailers before pushing. Keep research attribution without session links. Withhold anything uncertain and flag it privately. Pass this rule on in every assignment, review and handoff.
+
 ## Start with the task
 
 - Treat dirty/untracked work as user work. Inspect status before editing;

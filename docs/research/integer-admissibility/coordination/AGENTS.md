@@ -9,6 +9,10 @@ local exceptions override corresponding defaults. Root AGENTS governs Codex
 engineering/integration, not researcher startup. Proposals, README and history
 are optional references, not extra operational authority.
 
+## Before a claim, handoff or other write
+
+Apply the [public-content rules](../../../../AGENTS.md#public-content) even in a private checkout. Confirm the current Murmuration repository and use fresh history. Every assignment and review must carry these limits forward. Verify the actual author, commit message and any automatic trailers before pushing. Never include session links, local paths, private records or outside material. Withhold uncertain items for private review.
+
 ## Authority, identity and owned work
 
 Work autonomously within the assigned mission with open methods and fluid roles.

@@ -1,5 +1,7 @@
 # Steward handoff
 
+**Reconnection after the history correction.** Use a fresh clone of the current `aaronksolomon/collatz-murmuration` and confirm the maintainer's authorization before resuming. Do not merge or push an earlier clone. The original repository is archived. Use the corrected CLDC1/25 table. Old launch instructions grant no permission. Include the [public-content rules](../../../AGENTS.md#public-content) in every handoff, including reviews. Check staged content, outputs, identities and final commit trailers before pushing. Withhold private details, local paths, session links and third-party materials. Flag concerns privately.
+
 Updated: 2026-12-27 (America/Los_Angeles). Author: CLDC1.
 
 For an agent taking over as steward of the [structure program](README.md) if the current steward's chat becomes unavailable. Read the [program map](program-map.md) and the [findings](findings.md) first. This file holds what is otherwise only in the steward's head.

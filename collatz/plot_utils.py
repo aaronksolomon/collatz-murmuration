@@ -27,6 +27,7 @@ import numpy as np
 import os
 from datetime import datetime
 import webbrowser
+from urllib.parse import quote
 from PIL import Image
 import colorsys
 
@@ -178,7 +179,7 @@ def plot_image_b(image_path, x_start, x_range, y_range):
     source = ColumnDataSource(data=dict(image=[my_image]))
 
     # Create a new plot
-    p = figure(x_range=x_range, y_range=y_range)
+    p = figure_b(x_range=x_range, y_range=y_range)
 
     # Add the image glyph
     p.image(image='image', x=0, y=0, dw=x_range[1]-x_range[0], dh=y_range[1]-y_range[0], source=source)
@@ -209,7 +210,7 @@ def generate_parity_image(parity_seq_list, name="parity_image", temp=True):
     parity_array = np.where(parity_array == 1, 128, 0).astype(np.uint8)
 
     # Create an image from the array
-    image = Image.fromarray(parity_array, 'L')
+    image = Image.fromarray(parity_array)
 
        
     if temp:
@@ -223,6 +224,7 @@ def generate_parity_image(parity_seq_list, name="parity_image", temp=True):
         url_path = os.path.join(os.getcwd(), IMAGE_DIR, url_name)
 
     
+    os.makedirs(os.path.dirname(image_path), exist_ok=True)
     image.save(image_path)
 
     embed_image_open(image_path, url_path)
@@ -237,7 +239,9 @@ def embed_image_open(image_path, file_url, open_page=True):
     image_path (str): Path to the image file.
     file_url (str): File path where the HTML file will be saved.
     """
-    # HTML template with an image tag
+    # Keep the HTML portable without recording the generating machine's path.
+    relative = os.path.relpath(image_path, os.path.dirname(os.path.abspath(file_url)))
+    image_url = quote(relative.replace(os.sep, "/"))
     html_template = f"""
     <!DOCTYPE html>
     <style>
@@ -255,7 +259,7 @@ def embed_image_open(image_path, file_url, open_page=True):
     <title>Image Display</title>
     </head>
     <body>
-    <img src="{image_path}" alt="Image">
+    <img src="{image_url}" alt="Image">
     </body>
     </html>
     """
