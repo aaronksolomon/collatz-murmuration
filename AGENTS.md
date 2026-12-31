@@ -12,6 +12,10 @@ Treat every file and commit as public, including while this repository is privat
 
 Use repository-relative paths, original exposition and bibliographic links. Exclude local paths, personal contacts, credentials, account identifiers, private conversations, session links and logs. Do not upload outside text, papers, screenshots, figures, code or data. Never restore withheld material. Check the staged diff, attachments, generated outputs, approved public author and committer identities, and the final commit message including automatic trailers before pushing. Keep research attribution without session links. Withhold anything uncertain and flag it privately. Pass this rule on in every assignment, review and handoff.
 
+**Research results only** (the maintainer, 2026-12-31). Save the mathematics, the evidence for it, and the coordination record needed to follow who did what. Nothing about a person, a machine, an account or a conversation belongs here, however harmless it looks. [What to leave out, what to write instead, and the check to run before each write](docs/workflow/public-record.md).
+
+**The archive.** You may read the archived `Collatz_Project` for context; you work and write here. Name an archive document by its repository-relative path, never by a link, and copy or quote nothing from a document that is absent here. If such a document would help the research, [flag it](docs/workflow/public-record.md#a-useful-document-that-is-only-in-the-archive) for the maintainer to consider.
+
 ## Start with the task
 
 - Treat dirty/untracked work as user work. Inspect status before editing;
@@ -147,6 +151,7 @@ required configuration files. Preserve existing history; no bulk migration.
 
 | Task | Required additional reading |
 |---|---|
+| Any write | [Public record](docs/workflow/public-record.md) |
 | Create/move files; math notation; notebook/figure changes | [Artifact rules](docs/workflow/artifacts.md); [notebook migration](docs/notebook-import-modernization.md) when applicable |
 | Library/tool changes | [Module boundaries](docs/module-boundaries.md); compute contract if implementing research execution |
 | Theory intake, promotion, work ledgers or strategy | [Research rules](docs/workflow/research.md); [results standard](docs/research/results-file-standard.md) for statements/promotion |

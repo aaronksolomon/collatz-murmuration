@@ -150,6 +150,9 @@ marking it ready.
   section. Verify the seat, opening words, full URL and any launch ID.
 - Resolve every `after` reference. Reject cycles. Verify the paths and test
   each return pattern against remote `main`. Explain any unmet prerequisite.
+- Check that each remit, or the board paragraph it points to, passes on the
+  [public-content rule](../../../../AGENTS.md#public-content), and that the flow
+  itself holds no local path, private link or account detail.
 - Complete applicable round readiness and review checks. Publish the flow,
   verify its bytes on remote `main` and give the maintainer its path, commit,
   launch IDs grouped by wave and outstanding dependencies.

@@ -35,7 +35,8 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/26](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-26-flow.md) | **The reading wave of CLDC1/24, reissued for `collatz-murmuration`.** The same nine launches; new addresses; checks M1 to M3 for the move. | **Draft, awaiting the maintainer's approval** |
+| [CLDC1/27](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-27-flow.md) | **The reading wave on the twelve statements, under the public-record rule.** The same nine launches as CLDC1/26; every seat is told what may not be saved and how to use the archive; check R1 on returns. | **Ready** |
+| [CLDC1/26](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-26-flow.md) | **The reading wave of CLDC1/24, reissued for `collatz-murmuration`.** The same nine launches; new addresses; checks M1 to M3 for the move. | Superseded by CLDC1/27 on 2026-12-31; never run |
 | [CLDC1/24](../integer-admissibility/coordination/rounds/pm01/2026-12-30-pm01-CLDC1-24-flow.md) | **A reading wave on the twelve statements named by the second live wave.** Nine launches, no Fable. New GPT readers GROVE2, GORGE2, GRANITE2 (successors); Opus readers CYGNUS1, CCR1, COMET1, CCR2, CAIRN1; GCR6. | Superseded by CLDC1/26 on 2026-12-31 (the repository moved); never run |
 | [CLDC1/21](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-21-flow.md) | **The second live wave, first turn:** thirteen launches. Towers: GROVE1, COBALT1 + CCR1. Digits: GALENA1, COPPER1 + GCR6. Pairs: GORGE1, CAIRN1 + CCR2. Other rings: CYGNUS1, COMET1 + GLADE1 (new GPT). Desk: GRANITE1. Two Fable seats; other Claude seats on Opus 5.5. | Closed 2026-12-29. Thirteen sends, twelve returns; the desk (GRANITE1) went idle without its list. First digest pm01 CLDC1/23 |
 | [CLDC1/22](../integer-admissibility/coordination/rounds/pm01/2026-12-29-pm01-CLDC1-22-flow.md) | A second turn for the same thirteen seats. Staged launch by launch, only for seats the maintainer names. | Closed 2026-12-29, unused |
@@ -90,6 +91,8 @@ resume GCR1 for it.
 
 **State at 13:10, 2026-12-31.** The project moved to `aaronksolomon/collatz-murmuration`; `aaronksolomon/Collatz_Project` is a frozen archive ([CLDC1/25](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-25-int.md)). No flow is ready. CLDC1/26, the reading wave reissued, is a draft awaiting the maintainer's approval. Seats, IDs, tokens, limits and reservations are unchanged by the move.
 
+**State at 14:21, 2026-12-31.** The maintainer's rule of 14:13 is in force: research results only, nothing local or private ([public record](../../workflow/public-record.md)). Flow CLDC1/27 is the only ready flow: the reading wave, with the rule passed on to every seat. Every later flow, board paragraph and remit carries the rule.
+
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/collatz-murmuration/blob/fcf351c42b95a7250f0de621da1229c3037ddb45/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
 issued flow for execution.
@@ -110,7 +113,7 @@ round board for each assignment and its status.
 | `vr01` | CLOVER1, CHALK1, CRANE1 | — |
 | `xp01` | COMET1, CAIRN1, CYGNUS1, CCR2 (joined 2026-12-29) | — |
 | `as01` (retired) | CORAL1 | GLACIER1 |
-| `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6; GROVE2, GORGE2, GRANITE2 (reserved by flow CLDC1/24; the reservation carries to CLDC1/26) |
+| `pm01` independent reviews | CCR1, CCR2 (one review each, 2026-12-29) | GCR1, GCR2, GCR3, GCR4, GCR5, GCR6; GROVE2, GORGE2, GRANITE2 (reserved by flow CLDC1/24; the reservation carries to CLDC1/27) |
 
 CANYON1's reservation in `fm01` was withdrawn before claim. The CINDER1
 takeover in CLDC1/08 preserves the seat ID.
@@ -265,5 +268,6 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-29, 22:13. Flows CLDC1/21 and CLDC1/22 closed. First digest pm01 CLDC1/23. CCR1, GCR6, CCR2 and GLADE1 have claimed their rows.
 - 2026-12-30, 12:31. §3b added: limits on a seat's life (five points for a GPT seat, four for a desk or literature seat, review at ten for a Claude seat; a live wave counts two). GRANITE1 retired.
 - 2026-12-30, 12:37. §3b: what is known about the ChatGPT conversation limit (OpenAI's pages; bytes sent by each GPT seat). The limits stand; reading load, not writing, is the likely cause.
-- 2026-12-30, 17:39. Flow CLDC1/24 issued (reading wave). GROVE2, GORGE2 and GRANITE2 reserved. The ChatGPT seats are on a Pro plan.
+- 2026-12-30, 17:39. Flow CLDC1/24 issued (reading wave). GROVE2, GORGE2 and GRANITE2 reserved.
 - 2026-12-31, 13:10. The repository moved to `collatz-murmuration`. Flow CLDC1/24 superseded by CLDC1/26 (draft). The permalink to the earlier launch sheets now points to this repository.
+- 2026-12-31, 14:21. The public-record rule adopted on the maintainer's instruction. Flow CLDC1/26 superseded by CLDC1/27 (ready). A line about the account's plan removed from the entry of 2026-12-30.

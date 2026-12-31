@@ -13,6 +13,8 @@ are optional references, not extra operational authority.
 
 Apply the [public-content rules](../../../../AGENTS.md#public-content) even in a private checkout. Confirm the current Murmuration repository and use fresh history. Every assignment and review must carry these limits forward. Verify the actual author, commit message and any automatic trailers before pushing. Never include session links, local paths, private records or outside material. Withhold uncertain items for private review.
 
+The [public record page](../../../workflow/public-record.md) lists what to leave out, what to write instead and the check to run before each write. A run record gives its commands with repository-relative paths and bare program names. You may read the archived `Collatz_Project` for context and you work here. A useful document that exists only in the archive is flagged in your own return under `## Archive documents to consider`; bring nothing across.
+
 ## Authority, identity and owned work
 
 Work autonomously within the assigned mission with open methods and fluid roles.

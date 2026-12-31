@@ -55,7 +55,7 @@ and resolve the assigned execution route before code runs.
 Replace only `ID` with one of the five reserved LEAN01 identities:
 
 ```text
-You are agent ID; begin work in https://github.com/aaronksolomon/Collatz_Project/tree/main/docs/research/integer-admissibility/coordination/rounds/lean01, and read and follow that folder’s AGENTS.md and linked intake files.
+You are agent ID; begin work in https://github.com/aaronksolomon/collatz-murmuration/tree/main/docs/research/integer-admissibility/coordination/rounds/lean01, and read and follow that folder’s AGENTS.md and linked intake files.
 ```
 
 The round's local intake owns its worktree, execution allowance and readiness
