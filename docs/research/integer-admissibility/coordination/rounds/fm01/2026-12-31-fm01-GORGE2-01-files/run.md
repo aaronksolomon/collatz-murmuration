@@ -56,3 +56,5 @@ clang++ -std=c++17 -O3 quotients.cpp -o quotients && timeout 320 ./quotients > q
 set -o pipefail
 clang++ -std=c++17 -O3 bias.cpp -o bias && timeout 120 ./bias | timeout 120 python3 check.py > bias.csv
 ```
+
+**Outcome.** Status 0, no diagnostic. Direct comparison through 10 and mass checks through 60 passed. [All 280 cells](bias.csv) complete. At direction $-1$ exactly indices 54 through 139 pass. At $+1$ exactly 53 through 139 pass. The forecast holds. In the last failing and first passing cells the margins, floored in millionths, are respectively $-1831,186$ on the left and $-991,1251$ on the right. Failing cells remain undecided. Unlike an estimate at grid points the test covers the entire closed cell.
