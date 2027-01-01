@@ -45,3 +45,13 @@ Registered 5c418fd23b4d, [code](windows.py) 8d32a841ae03, [all rows](windows.csv
 ## Run 3 · 2027-01-01 Pacific · repair at 137
 
 **Registered before execution.** One bounded exact background run on the shortcut $5x+1$ with $X=2^{137}$. Check all $x_0=X+27+j2^{117}$, integers $j\ge0$ with $5^{59}x_0<X^2$, counting visits at times 0 to 136. I predict 59 for $j=0$ and at least one 60 for $j>0$. A count above 60 rejects the proof. Retain the complete histogram, the control and the least winning index, no discards. This test cannot certify nonattainment outside that class. From this directory use `python3.12 -u repair.py` after freezing [the code](repair.py). Python 3.12.16, 30 seconds and 1 GB. Fewer than 10,000 starts, constant number of working integers below 500 bits apart from the histogram. Progress every 512 starts. Record any stop and final printed numbers here.
+
+### Run 3 outcome · 2027-01-01 Pacific
+
+Complete with exit zero, within 30 seconds. Registration 72faff99c22d and source f83dc0014a38. Both predictions passed. All 4,547 allowed indices, $0\le j\le4546$. Control 59. The least winning index **in this class** is 2232. Exact terminal histogram, unreviewed.
+
+| Visits | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Starts | 1141 | 881 | 842 | 615 | 495 | 299 | 149 | 77 | 45 | 3 |
+
+The witness alone suffices for the lower bound 60 at $n=137$. The upper bound is the wrap argument in the live file, independent of the search class. No extrapolation to later bands.
