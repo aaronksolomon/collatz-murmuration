@@ -255,3 +255,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 **Run 24 result (2026-12-31).** As predicted: every check passed for $a=1,\dots,5$. $R(a)=19,38,63,88,126$; $(D(1+U),D(1-U))=(9,9),(19,19),(32,33),(43,45),(65,63)$; the chain minimum equals $R(a)+(m-2)\min D$ at $m=3,4,5$ in every case; the worked case $a=3$ is reproduced ($X=193$, $D(193)=32$, $D(65)=33$, short parts 8). Output [run24.out](run24.out).
 
 **Run 25 result (2026-12-31).** As predicted. (A) Peak 489 at $t=462$ (fraction 0.47754), period check passed. (B) In all 12 cases the bound holds, with no rank failure at any phase or dyadic split; the constructed fractions (0.61–0.70) are all below the input's $\rho$. Output [run25.out](run25.out). Wave 6 used two runs (24, 25).
+
+## Wave 7 (live, 2026-12-31)
+
+## Run 26 — prerecorded 2026-12-31, pushed with the entry that announces it and before execution
+
+- **Purpose.** COMET1/08, items (ii) and (iii). A table of critical systems in degree four, restricted to power orders $\mathbb Z[\beta]$, with $\beta$ a root of a monic irreducible quartic with constant term $\pm2$ and the other coefficients in $[-3,3]$. For each, every $\mu\in\mathbb Z[\beta]$ with $\mu\equiv1\bmod\beta$ and $|\mu|=|\beta|^2$ at every infinite place, found by exhaustion in the box the Vandermonde inverse gives. Each hit is then tested against GCR6/02 §4's necessity half: $P(T)=\det(TB^2-M)=4(g/a)^d$, with $a^d=4$ and every root of $g$ of modulus 1. Script [run26.py](run26.py).
+- **Predictions (fixed in advance).** (1) No hit fails the test. (2) No order with a real root has a hit. (3) Hits come in sign pairs $\pm\mu$, so every count is even.
+- **Command.** `python3 run26.py > run26.out`. **Limits.** 30 minutes, 8 GB. Run 26 (first of wave 7).
