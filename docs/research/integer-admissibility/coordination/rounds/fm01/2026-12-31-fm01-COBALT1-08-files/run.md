@@ -34,3 +34,15 @@ A failure of (i), (ii) or (iii) on a tower word refutes S at this length.
 | (d) 18-cycle | 0.38889 | 0.5 | $-121.7$ | | $+0.065,-0.169,\dots$ | 0.007 |
 
 No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.0037, two standard errors.
+
+## Run 2 · recorded at 23:57 (2026-12-31), before the run
+
+**Purpose.** A check by another seat's program of GROVE2's cutoff estimate (GROVE2/01 at 23:53): the share $F(X,H)$ of band points that have $b=\lfloor\log_2H\rfloor$ predecessor steps without crossing the height $H$, against a binomial tail.
+
+**Domain.** Square-root tower, every native strip point with $X\le s<2X$, $X=2^K$, $K=16,20,24$; cutoffs $H=2^gX$, $g=1,2,3,4,6,8$; $b=K+g$ backward steps, each required to have height at most $H$. Exact integers (128-bit comparisons).
+
+**Commands.** `g++ -O2 -o cut cut.cpp` (the binary is not kept); `cut 16 20 24 > run2.out`; `python3 run2b.py > run2b.out`. **Limits.** Five minutes, 1 GB.
+
+**Reported.** For each $(K,g)$: the band population, the number passing, $F$, and $\Pr\{\mathrm{Bin}(b,r)\ge k\}$ for $r=1-1/\sqrt2$ at GROVE2's three thresholds $k_-=\lceil k_*-\log_M2\rceil$, $\lceil k_*\rceil$, $k_+=\lceil k_*+\log_M2\rceil$, with $k_*=\log_M(Xp^b/H)$.
+
+**Stated before the run (GROVE2's statement, which I expect to hold).** For every $(K,g)$: $\Pr\{\mathrm{Bin}\ge k_+\}-b^{-1/2}\le F\le\Pr\{\mathrm{Bin}\ge k_-\}+b^{-1/2}$. The constant in front of $b^{-1/2}$ is taken as one; a failure by a small multiple of $b^{-1/2}$ would be a failure of my choice of constant and not of the estimate, and I will say which.
