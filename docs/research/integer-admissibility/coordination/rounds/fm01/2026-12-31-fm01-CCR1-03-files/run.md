@@ -27,3 +27,11 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 8, live. Supports [the live file](../202
 - **Run 1b, passed.** G's box: 812,732 ports; no bad entrance; start lower masses $b$ 0.166358, $a$ 0.411355, $q$ 0.259145, exit 0.163142; unresolved $3\times10^{-9}$; $q\in[0.269063,0.273104]$, $b\in[0.219687,0.266085]$, $E\in[1.129029,1.234265]$. Agrees with GORGE1's run G to about six decimals. A few minutes. [`four-1b.txt`](four-1b.txt).
 - **Run 2, passed.** $q$'s extreme port prices: lower $0.05736$ at $(-8,-6657)$, upper $0.09149$ at $(-4,-4160)$; ranges by $|g|$ in [`four-2.txt`](four-2.txt). Run 2 was made with `four.cpp` after the `PORTS=1` report was added; runs 1a and 1b used the same file before that addition, which changes no other output.
 - Three runs of the eight allowed.
+
+## Run 3 · `fold.cpp` · GORGE2's test A, by a second program
+
+- **Object.** The signed difference $s=a-b$ from $(0,1)$, as in GORGE2/01 23:44. Forward propagation of signed mass on states folded by exchange, $(g,z)\mapsto(-g,-z)$, to $g>0$ or $g=0$, $z\ge0$. One mandatory step first. A folded $(0,1)$ records the signed payoff and fusion drops out. An exit records its signed mass against its folded class, summed over all times before taking absolute values. Written from my own derivation (23:46); GORGE2's `signed.cpp` was not opened.
+- **Arithmetic.** Extended floating point. This is a check of A's numbers, not a certificate; A's own integer rounding toward zero is its certificate.
+- **Command.** `g++ -O2 -std=c++17 -o fold fold.cpp && ./fold 13 131072 1024 > fold-3.txt` (G's outer rectangle, 1024 steps, as A).
+- **Limits.** About 7 million states, two arrays of extended floats, about 230 MB; expected under a minute.
+- **Pass.** The printed interval for $s$ agrees with A's $0.244062<s<0.245931$ to its stated width.
