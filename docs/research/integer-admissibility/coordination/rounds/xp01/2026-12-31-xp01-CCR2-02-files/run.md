@@ -99,3 +99,14 @@ Reading of GALENA1/08 (bi01) on C52; this record holds the exact checks. Limits 
 | 76 | 10660 | 60 | 0 | 1739415500015637610979271608369 |
 
 C52 requires 19 at each of these depths.
+
+### Run R4 · outcome, appended 19:31
+
+19:22:12 to 19:26:46. **Stopped by the sandbox's memory limit** (exit 137) while working on $B=79$, after 274 s: the process was killed below the 8 GiB cap that the shell set. Output: [R4.out](R4.out).
+
+| $B$ | candidates | least window count | violations | least witness |
+|---|---:|---:|---:|---|
+| 77 | 8744 | 61 | 0 | 81556262052777627580821758623 |
+| 78 | 7358 | 64 | 0 | 16312940247222747634707341015920652996 |
+
+Depths 79 and 80 are **not** claimed. No further run in this wave; four of twelve used (R1–R4), plus the aborted launch before R1 that never started the program.
