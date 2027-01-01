@@ -29,3 +29,19 @@ Use basis $1,z,\beta,z\beta$ with $z^2=sz+t$, $\beta^2=a\beta-b$. Each test chec
 Expect norms 2 and 4, integral $w$ in every displayed basis, but failure of power-basis membership in the middle case only. No claim that the larger order is maximal is needed. The integer comparisons $(2,3)$ and $(2,4)$ are direct scalar checks in the review.
 
 **Decision rule.** Report each discrepancy. A failing binomial minimum or orbit test would challenge the quoted conclusion. A failing gap or quartic prediction challenges that addition only. Reject a calculation with an arithmetic, period or basis error as evidence for that case. Incomplete coverage gives no exhaustive conclusion. No discards, changed parameters or replacement cases.
+
+## Run 1 · outcome
+
+Complete at plan `24e6efb5bc84`, unchanged code. [Twelve checkpoints](evidence.jsonl) at `354406181dce` preserve all 33035 seed and multiplier pairs in aggregate and the three matrix tests. No period errors, arithmetic failures or discards.
+
+| $p$ | Binomial units | Minimum | Minimizers | Minimum outside the orbit | Count there |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 | none | 0 |
+| 2 | 2 | 3 | 2 | none | 0 |
+| 4 | 8 | 9 | 4 | 11 | 4 |
+| 8 | 128 | 27 | 8 | 33 | 16 |
+| 16 | 32768 | 81 | 16 | 95 | 16 |
+
+The binomial tests all passed. The trinomial at 8 has minimum 29 on eight masks, with minimum 31 outside. Seed 1 itself breaks the binomial equality test there as expected.
+
+**One failed prediction.** The first fixture uses $a=0,b=z$, hence $\beta^2=-z$. I predicted the sign for $\beta^2=z$. With the frozen $\mu=z-1$ the actual ratio is $(1-z)/z$ and the polynomial is $(2T^2+3T+2)^2$, exactly as returned. That fixture does **not** test the positive square-root relation of CYGNUS1/03. The other two polynomials matched. All three norm and membership predictions held, including power-order index 3 and failed membership in the middle case. Keep the original result and check the source tower separately.
