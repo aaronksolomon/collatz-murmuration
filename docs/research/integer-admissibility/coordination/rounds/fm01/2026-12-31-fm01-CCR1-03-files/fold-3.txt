@@ -1,0 +1,5 @@
+box GO 13 ZO 131072 steps 1024 (the first is the mandatory step)
+collected signed payoff 0.244996841934
+unfinished inside, absolute 1.065e-11
+exit mass: gross 0.006379801, net over folded classes 0.000934065, classes 169191
+s in [0.244063, 0.245931]

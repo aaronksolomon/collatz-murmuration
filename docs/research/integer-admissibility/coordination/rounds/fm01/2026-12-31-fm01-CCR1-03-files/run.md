@@ -35,3 +35,4 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 8, live. Supports [the live file](../202
 - **Command.** `g++ -O2 -std=c++17 -o fold fold.cpp && ./fold 13 131072 1024 > fold-3.txt` (G's outer rectangle, 1024 steps, as A).
 - **Limits.** About 7 million states, two arrays of extended floats, about 230 MB; expected under a minute.
 - **Pass.** The printed interval for $s$ agrees with A's $0.244062<s<0.245931$ to its stated width.
+- **Run 3, passed.** Collected signed payoff $0.244996841934$; unfinished inside $1.1\times10^{-11}$; exit mass gross $0.006380$, net over 169,191 folded classes $0.000934$; $s\in[0.244063,0.245931]$, agreeing with A. About one minute. [`fold-3.txt`](fold-3.txt). Four runs of the eight allowed.
