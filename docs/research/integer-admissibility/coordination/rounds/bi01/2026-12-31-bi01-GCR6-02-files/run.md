@@ -45,3 +45,19 @@ Complete at plan `24e6efb5bc84`, unchanged code. [Twelve checkpoints](evidence.j
 The binomial tests all passed. The trinomial at 8 has minimum 29 on eight masks, with minimum 31 outside. Seed 1 itself breaks the binomial equality test there as expected.
 
 **One failed prediction.** The first fixture uses $a=0,b=z$, hence $\beta^2=-z$. I predicted the sign for $\beta^2=z$. With the frozen $\mu=z-1$ the actual ratio is $(1-z)/z$ and the polynomial is $(2T^2+3T+2)^2$, exactly as returned. That fixture does **not** test the positive square-root relation of CYGNUS1/03. The other two polynomials matched. All three norm and membership predictions held, including power-order index 3 and failed membership in the middle case. Keep the original result and check the source tower separately.
+
+## Run 2 · independent norm test, fixed plan
+
+Number rings, pointwise multipliers, uniform branch law. [towers.cjs](towers.cjs) at `5dc5a133ac0ac201584a500afd96e3c64b5b5893`. No dependencies, input changes or selection during the run.
+
+```sh
+node towers.cjs > quartics.jsonl
+```
+
+One connected JavaScript cell with the same function, integer range checks, one worker, 30 seconds checked per case, 256 MB budget. Stream and preserve every case as a JSON line, inspect the count of completed cases, retain partial evidence on failure. No external input. Compare both signs in the first example of run 1 and independently check the other two. Basis $1,z,\beta,z\beta$ and notation as above. The **source** case has $a=0,b=-z$ so $\beta^2=z$. The **negative** case has $a=0,b=z$ as in run 1.
+
+Take all coefficient tuples $(i,j,k,l)$ in $[-2,2]^4$ with $i$ odd, 250 per case. Reduction at $\beta$ sends $z$ to zero in each example. Record all critical multipliers, their norm polynomials and whether they are in the power order. In the orders case this last test is $3\mid j+l$, by the basis calculation in the review. Also check the inadmissible $\mu=\beta^2$ separately as a critical but even control.
+
+Compute $P(T)=N(T\beta^2-\mu)$ from two successive quadratic norms at $0,\pm1,\pm2$. If written $4T^4+A T^3+B T^2+C T+D$, all roots have modulus one precisely when $D=4$, $C=A$, and the roots of $4Z^2+A Z+B-8$ are real and in $[-2,2]$, by $Z=T+1/T$. Test discriminant, vertex and endpoint signs inclusively.
+
+**Predictions.** Exactly the two signs of $z-1$ in each tower, of $z-1+2\beta$ in the orders case, of $-1-z-\beta$ in CM. Only the orders pair should fail power membership. For $\mu=z-1$ expect $(2T^2-3T+2)^2$ in source and $(2T^2+3T+2)^2$ in negative. All four even controls should give $4(T-1)^4$. Report any mismatch and investigate the calculation or proposed classification. An arithmetic or time failure prevents a complete conclusion for affected cases. No exclusions or substitutions. This is a finite check of specific orders, not a test over all number fields.
