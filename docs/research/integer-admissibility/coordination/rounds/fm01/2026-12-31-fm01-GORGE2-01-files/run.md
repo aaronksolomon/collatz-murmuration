@@ -31,3 +31,15 @@ clang++ -std=c++17 -O3 shell.cpp -o shell && timeout 360 ./shell 13 131072 1600 
 ```
 
 **Outcome.** Exit status 0, no diagnostic. The [complete table](shell.csv) records step totals, shell counts (gap $-1$ denotes the total) and the twelve intervals. The start numerators are $556510300,1240628012,350345299$ in fusion, sign, exit order, as required for the two controls. At full height and radius the 1310730 retained states give prices $132161150/D$ through $181697740/D$. The 211967 skipped states include all 174764 ports at gap 13. Empty rows report vacuous endpoints in reverse order and no witness. The full width $8081548/D$ meets the forecast. The intersection gains two further units at the lower end, giving $[578071368,586152914]/D$. See the live file for the stopping proof, dependent on fair almost-sure fusion. No rate of approach from larger boxes is inferred.
+
+## C · Does retaining the integer quotient distinguish the modulus?
+
+**Preregistration.** Live entry 23:53, revision 015bd570f70c. [quotients.cpp](quotients.cpp) splits each word after half its bits, rounded down. List each half by weight. Combine the scaled numerators, partitioning the sum of the two residues by band and carry zero or one. Pack each full residue and its quotient, sort in the band and count each distinct equal-residue pair in both orders by absolute quotient difference. All arithmetic unsigned 64-bit. The largest word count is 354817320, full numerators are below $2^{46}$ and packed keys below $2^{52}$. Recheck total words on each pass. Report counts through $m$, below 16, even and even above $m$, plus maximum.
+
+**Test and decision.** Weights 14 through 21 with nearest lengths 22,24,25,27,29,30,32,33. Compare $G=2^m+3^v$ with $G+2$. Predict at weight 21 an absolute difference under .02 between the shares through $m$, and ordered counts in $[.8,1.25]K^2/G$ for $G$ as in C43. Either miss rejects that forecast. Independently check C70 at every nearest row by the exact inequality ten times the small count at least nine times the total. A single failure refutes it. Require at weight 14 for $G$ the counts below 16 and totals $(11774,12140)$ at length 22 and $(39116,41148)$ at length 23. Discard on any failed check, missing row or abnormal exit.
+
+**Limits.** Same environment as A, serial, 320 seconds and 8 GB ceiling. At most 24 million packed values at once, working arrays under 250 MiB. Checkpoints at least every eight bands and every row. No input files.
+
+```sh
+clang++ -std=c++17 -O3 quotients.cpp -o quotients && timeout 320 ./quotients > quotients.csv
+```
