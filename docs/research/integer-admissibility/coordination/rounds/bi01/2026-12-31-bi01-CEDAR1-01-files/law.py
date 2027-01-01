@@ -312,5 +312,51 @@ def run_R3() -> None:
     sys.stdout.flush()
 
 
+def run_R4() -> None:
+    """CEDAR-1: variance of J-row window sums of D_j along 3^t mod 2^j; and
+    GALENA2's step function (2,0,1,0,-2,0,-1,0) on eighths along 3^t."""
+    print("# R4a: var of J-row sums of D_j(3^t mod 2^j), t0 over all offsets < T,")
+    print("# divided by J (j-1)/4; C73 predicts 1/2; CEDAR-1 predicts (1/2)(1 - log2 J / j)")
+    T = 1 << 23
+    for j in (32, 48, 64):
+        mask = (1 << j) - 1
+        v = np.empty(T)
+        x = 1
+        for t in range(T):
+            v[t] = Dj(x, j)
+            x = (3 * x) & mask
+        v -= v.mean()
+        c = np.concatenate(([0.0], np.cumsum(v)))
+        for e in (6, 10, 14, 18):
+            J = 1 << e
+            sums = c[J:] - c[:-J]
+            ratio = np.mean(sums ** 2) / (J * (j - 1) / 4)
+            pred = 0.5 * (1 - e / j)
+            print(f"j={j:3d} J=2^{e:<2d} ratio {ratio:.4f}  CEDAR-1 {pred:.4f}  "
+                  f"(+2/j form {0.5 * (1 - (e + 2) / j):.4f})  indep blocks {T // J}")
+    sys.stdout.flush()
+    print("\n# R4b: GALENA2 23:23 step function along 3^t (K=4 windows, top 3 bits)")
+    vals8 = [2, 0, 1, 0, -2, 0, -1, 0]
+    w = np.array([float(vals8[c >> 1]) for c in range(2 ** K)])
+    A = fourier_A(w, 20001)
+    mu, var = coin_moments(w)
+    pred = [predicted_corr(A, 3, k) for k in (1, 2, 3)]
+    Tr = 20000
+    cnt, Ls = [], []
+    x = 1
+    for t in range(Tr):
+        if t >= 300:
+            cnt.append(np.bincount(window_codes(x), minlength=2 ** K))
+            Ls.append(x.bit_length())
+        x *= 3
+    r = np.array(cnt, dtype=float) @ w - mu * (np.array(Ls) + K)
+    r -= r.mean()
+    z = r / np.sqrt(var * (np.array(Ls) + K))
+    print(f"coin var/pos {var:.6f} sum|A|^2 {sum(abs(a) ** 2 for a in A.values()):.6f}")
+    print("pred " + " ".join(f"{p.real:+.4f}" for p in pred)
+          + " | meas " + " ".join(f"{lag_corr(z, k).real:+.4f}" for k in (1, 2, 3))
+          + f" | var {np.mean(z ** 2):.3f} rows {len(z)}")
+
+
 if __name__ == "__main__":
-    {"R1": run_R1, "R2": run_R2, "R3": run_R3}[sys.argv[1]]()
+    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4}[sys.argv[1]]()

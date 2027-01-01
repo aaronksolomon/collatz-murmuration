@@ -13,3 +13,8 @@ Program: [law.py](law.py), own code, written for this wave. Exact integer arithm
 *Correction to the heading above:* the predictions were written at 23:25 by the clock, not 23:31, and committed at `0a55948` before any run started (23:25:49).
 
 - **R1, R2, R3** — started 23:25:49, all three finished by 23:27:29 (under two minutes each, well within limits). Outputs `R1.out`, `R2.out`, `R3.out`, exit 0. R1: predictions held (largest lag-1 gap 0.022; the characters mod 16 give $\pm i/a$). R2: predictions held (burn-in 1259–1260 against $\log_3N\approx1262$; tails in the stated bands). R3: A3's spikes held at lags 16 to 64; the prerecorded "no excess at odd lags" failed for random odd $N$ (GALENA2 23:26 predicted this, and its five cyclic values at $j=16$ agree). Runs used this wave: 3 of 8.
+
+## R4 — recorded before the run (clock 23:31)
+
+- **Command**, from this directory: `python3 law.py R4 > R4.out`. Limits as above. Domain: (a) $D_j(3^t\bmod2^j)$, $t<2^{23}$, $j=32,48,64$; variance of the sums over every window of $J=2^6,2^{10},2^{14},2^{18}$ consecutive rows, divided by $J(j-1)/4$. (b) GALENA2's step function $(2,0,1,0,-2,0,-1,0)$ on eighths along $3^t$, rows 300 to 19,999.
+- **Predictions.** (a) CEDAR-1: ratio $\tfrac12(1-\log_2J/j)$, within 10% at $J=2^{10}$ and $2^{14}$; at $J=2^{18}$ only 32 independent blocks, so within 25%. **Refutation:** a ratio near $\tfrac12$ at $j=32$, $J=2^{14}$ (where CEDAR-1 gives 0.281). (b) Lag 1 equal to the Fourier value, which GALENA2 states as $7/15=0.4667$, within 0.03.
