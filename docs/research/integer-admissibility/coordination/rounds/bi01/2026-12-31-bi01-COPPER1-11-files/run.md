@@ -38,3 +38,37 @@ Environment in general terms: Linux, two processor cores, gcc 13 with OpenMP, Py
 The commit that was to freeze runs 1 and 2 was refused by my own public-record check: a false hit of the drive-letter pattern on a format string in run2.c. The same command line then compiled both programs and **executed run 2 before this record was on the remote.** Run 1 had not started. The text above was complete before that execution and is pushed now unchanged, with the programs unchanged; the remote cannot show that, so run 2 as first executed does not count as recorded before execution. Its output is kept as [run2_first.out](run2_first.out). **Run 3 is the same program and command, executed after this commit**; it is deterministic, so the outputs should be identical, and that is its only prediction. The hit was read: it is the text `J:` followed by a newline escape in a `printf`, not a path.
 
 ## Outcomes
+
+**Run 1** (about 2 min, after commit `fddee0c`; output [run1.out](run1.out); program unchanged). Exhaustive over the $2^{j-1}$ odd residues.
+
+| $j$ | $D$ | Cells | Mean of $T$ | sd | Least $T$ (share) | at $N$ | $z$ | Greatest $T$ | at $N$ | $z$ | Gaussian extreme | Least $R$: $z$, at $N$ | Greatest $R$: $z$, at $N$ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 6 | 42 | 21.000 | 1.759 | 15 (0.3571) | `1` | 3.41 | 25 | `49` | 2.27 | 2.46 | 3.41, `1` | 2.27, `49` |
+| 10 | 7 | 63 | 31.500 | 2.355 | 21 (0.3333) | `3ff` | 4.46 | 37 | `25d` | 2.34 | 2.91 | 3.16, `13` | 2.53, `25d` |
+| 12 | 8 | 88 | 44.000 | 2.716 | 29 (0.3295) | `1` | 5.52 | 51 | `249` | 2.58 | 3.32 | 3.56, `d` | 2.88, `249` |
+| 14 | 9 | 117 | 58.500 | 3.352 | 36 (0.3077) | `3fff` | 6.71 | 69 | `2db5` | 3.13 | 3.69 | 3.88, `f` | 3.56, `2db5` |
+| 16 | 11 | 165 | 82.500 | 3.977 | 53 (0.3212) | `ffff` | 7.42 | 96 | `9249` | 3.39 | 4.03 | 4.06, `1c61` | 3.94, `9249` |
+| 18 | 12 | 204 | 102.000 | 4.464 | 63 (0.3088) | `1` | 8.74 | 118 | `9249` | 3.58 | 4.34 | 4.75, `fd` | 4.23, `9249` |
+| 20 | 13 | 247 | 123.500 | 5.048 | 69 (0.2794) | `fffff` | 10.80 | 145 | `24925` | 4.26 | 4.63 | 4.93, `ffc3f` | 5.09, `24925` |
+| 22 | 15 | 315 | 157.500 | 5.737 | 90 (0.2857) | `3fffff` | 11.76 | 184 | `249249` | 4.62 | 4.91 | 5.17, `3c07` | 5.59, `249249` |
+| 24 | 16 | 368 | 184.000 | 6.173 | 107 (0.2908) | `1` | 12.47 | 213 | `249249` | 4.70 | 5.18 | 5.28, `3c09` | 5.75, `249249` |
+| 26 | 17 | 425 | 212.500 | 6.766 | 121 (0.2847) | `3ffffff` | 13.52 | 247 | `924925` | 5.10 | 5.43 | 5.66, `13f8f` | 6.24, `924925` |
+| 28 | 18 | 486 | 243.000 | 7.265 | 136 (0.2798) | `1` | 14.73 | 287 | `6db6db7` | 6.06 | 5.67 | 6.11, `1c3f8f` | 7.53, `6db6db7` |
+| 30 | 20 | 580 | 290.000 | 7.940 | 170 (0.2931) | `1` | 15.11 | 335 | `9249249` | 5.67 | 5.90 | 6.09, `f01c3f9` | 7.03, `9249249` |
+| 32 | 21 | 651 | 325.500 | 8.478 | 185 (0.2842) | `ffffffff` | 16.57 | 379 | `49249249` | 6.31 | 6.13 | 6.50, `87e3c07` | 7.88, `49249249` |
+
+The mean of $T$ is exactly half the cells at every $j$. No seed has $T\le\text{cells}/4$ at any $j$. **1a holds:** the least $T$ is at $N=1$ or $N=2^j-1$ at every $j$, at a share falling from $0.36$ to $0.28$, and at $j=32$ it is $16.6$ standard deviations below the mean against a Gaussian extreme of $6.1$. **1b holds** (also at $j=8,\dots,14$). **1c holds:** the least $R$ is between $1.01$ and $1.09$ Gaussian extremes for $10\le j\le32$; the greatest $R$ between $0.87$ and $1.33$, and from $j=20$ on it sits at the seeds `24925`, `249249`, `924925`, `6db6db7`, `9249249`, `49249249`, whose digits repeat with period 3. Unforeseen: that upper tail. By the rule, "a window is poor only through long runs" survives through $j=32$.
+
+**Run 2 as first executed** (before the record was pushed; see the fault): output [run2_first.out](run2_first.out).
+
+**Run 3** (the same program and command, after commit `fddee0c`; output [run3.out](run3.out)): identical to run2_first.out, byte for byte. Part A: largest error $9.1\cdot10^{-14}$ over all $x$ and $2\le i\le12$. Part B, rows $100\le t<6000$, 28,142,078 cells for each $m$, standard error $0.013$:
+
+| $m$ | Mean of $z$ | $E\lvert z\rvert^2$ | $Ez^2$ | Correlation at lags 1, 2, 3 (largest modulus) | Partial sums over $J/8,J/4,J/2,J$, in root cells |
+|---|---|---|---|---|---|
+| 1 | $-0.015-0.007\mathrm i$ | 0.993 | $-0.004-0.016\mathrm i$ | 0.016 | 0.97, 0.82, 1.05, 1.18 |
+| 5 | $+0.002+0.021\mathrm i$ | 1.000 | $+0.001+0.011\mathrm i$ | 0.021 | 1.24, 1.14, 0.44, 1.44 |
+| 7 | $+0.001-0.000\mathrm i$ | 0.996 | $+0.008+0.006\mathrm i$ | 0.021 | 0.83, 0.89, 0.78, 0.25 |
+| 11 | $-0.007+0.002\mathrm i$ | 1.014 | $+0.007+0.016\mathrm i$ | 0.015 | 0.96, 1.95, 1.41, 0.27 |
+| 13 | $-0.013-0.002\mathrm i$ | 1.017 | $-0.019-0.003\mathrm i$ | 0.013 | 0.93, 0.87, 1.31, 0.86 |
+
+Correlations between different $m$ prime to 3 in the same row: all ten below $0.025$ in modulus. Correlation of $w_3(t)$ with $w_1(t+1)$: $0.99984$. **2a, 2b, 2c, 2d hold.** No wave at these five $m$ is louder than random on this path.

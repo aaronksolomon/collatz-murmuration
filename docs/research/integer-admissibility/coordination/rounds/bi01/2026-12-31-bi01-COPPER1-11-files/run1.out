@@ -1,0 +1,26 @@
+j= 8 D= 6 cells=  42 | T: mean 21.000 (0.5000 of cells) sd 1.759 | min 15 (share 0.3571) at N=1, z=3.41 | max 25 at N=49, z=2.27 | seeds with T<=cells/4: 0
+             | long-run cells: mean 0.000 | R: mean 0.000 sd 3.518 skew -0.827 excess kurtosis 1.241 | min -12 at N=1, z=3.41 | max 8 at N=49, z=2.27 | Gaussian extreme for 2^7 samples: 2.46 | ratios 1.39 0.93
+j=10 D= 7 cells=  63 | T: mean 31.500 (0.5000 of cells) sd 2.355 | min 21 (share 0.3333) at N=3ff, z=4.46 | max 37 at N=25d, z=2.34 | seeds with T<=cells/4: 0
+             | long-run cells: mean 0.342 | R: mean 0.314 sd 4.216 skew -0.374 excess kurtosis 0.318 | min -13 at N=13, z=3.16 | max 11 at N=25d, z=2.53 | Gaussian extreme for 2^9 samples: 2.91 | ratios 1.08 0.87
+j=12 D= 8 cells=  88 | T: mean 44.000 (0.5000 of cells) sd 2.716 | min 29 (share 0.3295) at N=1, z=5.52 | max 51 at N=249, z=2.58 | seeds with T<=cells/4: 0
+             | long-run cells: mean 0.672 | R: mean 0.578 sd 4.656 skew -0.375 excess kurtosis 0.289 | min -16 at N=d, z=3.56 | max 14 at N=249, z=2.88 | Gaussian extreme for 2^11 samples: 3.32 | ratios 1.07 0.87
+j=14 D= 9 cells= 117 | T: mean 58.500 (0.5000 of cells) sd 3.352 | min 36 (share 0.3077) at N=3fff, z=6.71 | max 69 at N=2db5, z=3.13 | seeds with T<=cells/4: 0
+             | long-run cells: mean 1.072 | R: mean 0.896 sd 5.650 skew -0.172 excess kurtosis 0.136 | min -21 at N=f, z=3.88 | max 21 at N=2db5, z=3.56 | Gaussian extreme for 2^13 samples: 3.69 | ratios 1.05 0.96
+j=16 D=11 cells= 165 | T: mean 82.500 (0.5000 of cells) sd 3.977 | min 53 (share 0.3212) at N=ffff, z=7.42 | max 96 at N=9249, z=3.39 | seeds with T<=cells/4: 0
+             | long-run cells: mean 1.697 | R: mean 1.396 sd 6.499 skew -0.116 excess kurtosis 0.051 | min -25 at N=1c61, z=4.06 | max 27 at N=9249, z=3.94 | Gaussian extreme for 2^15 samples: 4.03 | ratios 1.01 0.98
+j=18 D=12 cells= 204 | T: mean 102.000 (0.5000 of cells) sd 4.464 | min 63 (share 0.3088) at N=1, z=8.74 | max 118 at N=9249, z=3.58 | seeds with T<=cells/4: 0
+             | long-run cells: mean 2.273 | R: mean 1.852 sd 7.133 skew -0.137 excess kurtosis -0.003 | min -32 at N=fd, z=4.75 | max 32 at N=9249, z=4.23 | Gaussian extreme for 2^17 samples: 4.34 | ratios 1.09 0.97
+j=20 D=13 cells= 247 | T: mean 123.500 (0.5000 of cells) sd 5.048 | min 69 (share 0.2794) at N=fffff, z=10.80 | max 145 at N=24925, z=4.26 | seeds with T<=cells/4: 0
+             | long-run cells: mean 2.920 | R: mean 2.361 sd 7.982 skew -0.086 excess kurtosis 0.064 | min -37 at N=ffc3f, z=4.93 | max 43 at N=24925, z=5.09 | Gaussian extreme for 2^19 samples: 4.63 | ratios 1.06 1.10
+j=22 D=15 cells= 315 | T: mean 157.500 (0.5000 of cells) sd 5.737 | min 90 (share 0.2857) at N=3fffff, z=11.76 | max 184 at N=249249, z=4.62 | seeds with T<=cells/4: 0
+             | long-run cells: mean 3.896 | R: mean 3.135 sd 8.926 skew -0.072 excess kurtosis 0.050 | min -43 at N=3c07, z=5.17 | max 53 at N=249249, z=5.59 | Gaussian extreme for 2^21 samples: 4.91 | ratios 1.05 1.14
+j=24 D=16 cells= 368 | T: mean 184.000 (0.5000 of cells) sd 6.173 | min 107 (share 0.2908) at N=1, z=12.47 | max 213 at N=249249, z=4.70 | seeds with T<=cells/4: 0
+             | long-run cells: mean 4.719 | R: mean 3.781 sd 9.434 skew -0.070 excess kurtosis 0.026 | min -46 at N=3c09, z=5.28 | max 58 at N=249249, z=5.75 | Gaussian extreme for 2^23 samples: 5.18 | ratios 1.02 1.11
+j=26 D=17 cells= 425 | T: mean 212.500 (0.5000 of cells) sd 6.766 | min 121 (share 0.2847) at N=3ffffff, z=13.52 | max 247 at N=924925, z=5.10 | seeds with T<=cells/4: 0
+             | long-run cells: mean 5.611 | R: mean 4.482 sd 10.335 skew -0.051 excess kurtosis 0.028 | min -54 at N=13f8f, z=5.66 | max 69 at N=924925, z=6.24 | Gaussian extreme for 2^25 samples: 5.43 | ratios 1.04 1.15
+j=28 D=18 cells= 486 | T: mean 243.000 (0.5000 of cells) sd 7.265 | min 136 (share 0.2798) at N=1, z=14.73 | max 287 at N=6db6db7, z=6.06 | seeds with T<=cells/4: 0
+             | long-run cells: mean 6.574 | R: mean 5.238 sd 10.997 skew -0.059 excess kurtosis 0.022 | min -62 at N=1c3f8f, z=6.11 | max 88 at N=6db6db7, z=7.53 | Gaussian extreme for 2^27 samples: 5.67 | ratios 1.08 1.33
+j=30 D=20 cells= 580 | T: mean 290.000 (0.5000 of cells) sd 7.940 | min 170 (share 0.2931) at N=1, z=15.11 | max 335 at N=9249249, z=5.67 | seeds with T<=cells/4: 0
+             | long-run cells: mean 8.008 | R: mean 6.367 sd 11.889 skew -0.045 excess kurtosis 0.023 | min -66 at N=f01c3f9, z=6.09 | max 90 at N=9249249, z=7.03 | Gaussian extreme for 2^29 samples: 5.90 | ratios 1.03 1.19
+j=32 D=21 cells= 651 | T: mean 325.500 (0.5000 of cells) sd 8.478 | min 185 (share 0.2842) at N=ffffffff, z=16.57 | max 379 at N=49249249, z=6.31 | seeds with T<=cells/4: 0
+             | long-run cells: mean 9.146 | R: mean 7.260 sd 12.659 skew -0.031 excess kurtosis 0.025 | min -75 at N=87e3c07, z=6.50 | max 107 at N=49249249, z=7.88 | Gaussian extreme for 2^31 samples: 6.13 | ratios 1.06 1.29
