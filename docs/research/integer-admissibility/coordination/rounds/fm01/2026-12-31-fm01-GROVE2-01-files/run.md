@@ -7,3 +7,17 @@
 **Predictions before execution.** At $(n,k)=(16,22)$ more than half the points will be eligible but fewer than one fifth of eligible points will end a late first-return edge. The largest full component will have more than $n$ visits and be strictly larger than at $k=17$. Each inequality stands separately. Report any failure. If no late edges appear the test of their effect is inconclusive. The other two bands and the short-edge graph are controls. A failed inverse, duplicate target, missing eligibility of a late endpoint or path overflow invalidates the affected result. Record the offending pair or index and stop.
 
 **Execution.** One new exact census, Python 3.12.16 standard library. From this directory use `python3.12 -u census.py > census.csv`. A detached execution streams counters every 512 starts and commits each complete band to the CSV as it finishes. Check completion by the three final band counters and 18 rows. The first-return search stops on exit, return or a guard of $2^{n+7}$ steps per start. Time guard 180 seconds, overall ceiling five minutes and 1 GB. Preserve partial counters and completed bands on a stop. The recorded integer rows are the evidence. No inference about higher cutoffs or one unrestricted orbit.
+
+## Outcome · 2027-01-01 Pacific
+
+**Complete.** [Source](census.py) frozen at cda8e2b53f89 after registration at 2b6ff1010889. [All integer rows](census.csv) at fd2b9bffa391. The initial detachment attempt produced no process counters or output files. The connected background job ran the registered command once to completion with exit zero. The additional shell option for a hard resident-memory limit was unsupported. Memory was bounded by construction (at most 39,554 points, six eligibility sets, two forests, one edge per start, no stored trajectories). Peak memory was not measured. All three bands finished within a minute. No guard tripped, no discarded rows.
+
+| $n$ | Band points processed | Forward steps through first return or exit | Rows |
+|---|---:|---:|---:|
+| 10 | 618 | 3,848 | 6 |
+| 13 | 4,942 | 31,585 | 6 |
+| 16 | 39,554 | 249,982 | 6 |
+
+**Prediction check at $(16,22)$.** Eligible $30{,}757/39{,}554>1/2$ passes. Late among eligible $770/30{,}757<1/5$ passes. Full maximum $54>16$ and $54>21$ at the lower cap comparison both pass. Late edges occur in every row. There were no cycle closures. The two smaller bands at the largest relative cutoff have $15/557$ and $146/4163$ late ends per eligible point. For the same three rows, short-only maxima are 19, 46, 45 and full maxima are 23, 57, 54. The short-edge threshold changes with the cap. Only full connectivity is automatically monotone.
+
+**Scope.** Computed on the native square-root strip. All counts concern the stated finite graphs. No validation of an asymptotic rate, S, C66, or the unrestricted components. Neither code nor data independently reviewed.
