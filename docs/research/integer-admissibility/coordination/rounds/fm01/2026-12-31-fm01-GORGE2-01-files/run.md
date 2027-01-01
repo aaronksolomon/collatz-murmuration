@@ -45,3 +45,14 @@ clang++ -std=c++17 -O3 quotients.cpp -o quotients && timeout 320 ./quotients > q
 ```
 
 **Outcome.** Status 0, no diagnostic. Both reproduction tests, assertions and 17 rows complete in [quotients.csv](quotients.csv). Band checkpoints give weight, length, offset, bands done, bands planned and cumulative words. Both forecasts at 21 pass. The small share differs by less than .00045 and the C43 ratio is between 1.128 and 1.129. No C70 failure on these eight critical rows. The smallest share is at 20. The difference forecast would have failed at 16. Even quotients exceed half at the eight unperturbed nearest rows, also at 18 under perturbation. No extrapolation from eight rows.
+
+## D · Certify full intervals of bias for C64
+
+**Preregistration.** Live entry 23:56 at 8b21165c36a1. [bias.cpp](bias.cpp) propagates counts through 60 digits in the signed box $|g|\le8, |z|\le2048$, stopping at a first positive sign or fusion and killing exits. At most $2^{60}$ prefixes, counters unsigned 64-bit. [check.py](check.py) reads the count stream, compares with direct integer starts through 10 and checks the test in that entry by arbitrary precision integers. No input files. Same host as A, Python 3.9.6. Two stages in a pipeline, each limited to 120 seconds, combined ceiling 8 GB, fixed arrays below 80 MiB. Checkpoints every ten lengths and each bias interval.
+
+**Prediction and decision.** On each side take $t=|2p-1|$ in closed cells $[j,j+1]/1000$ for integers $0\le j<140$. I predict every cell from 90 through 139 will certify $E(p)<1$ on both sides, while both cells at 0 will be undecided. Test every cell, give the start of each uninterrupted run up to 140. Passing means strictly positive exact margin $Q^2-(1-2Q)B$ and never relies on displayed decimals. Columns after the pass flag are floors in millionths, including the margin. Discard for failed mass checks, direct comparison failure, missing cell, timeout or abnormal exit.
+
+```sh
+set -o pipefail
+clang++ -std=c++17 -O3 bias.cpp -o bias && timeout 120 ./bias | timeout 120 python3 check.py > bias.csv
+```
