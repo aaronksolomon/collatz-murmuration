@@ -1,0 +1,7 @@
+# R6: var of J-row sums of D_j(3^t mod 2^j) / (J (j-1)/4); CEDAR-1' (1/2)(1-(log2 J+2)/j)
+j= 96 J=2^6  ratio 0.4691  CEDAR-1' 0.4583  GALENA2 main term 0.5059  indep blocks 131072
+j= 96 J=2^10 ratio 0.4426  CEDAR-1' 0.4375  GALENA2 main term 0.5004  indep blocks 8192
+j= 96 J=2^14 ratio 0.4125  CEDAR-1' 0.4167  GALENA2 main term 0.5000  indep blocks 512
+j=128 J=2^6  ratio 0.4822  CEDAR-1' 0.4688  GALENA2 main term 0.5059  indep blocks 131072
+j=128 J=2^10 ratio 0.4543  CEDAR-1' 0.4531  GALENA2 main term 0.5004  indep blocks 8192
+j=128 J=2^14 ratio 0.4392  CEDAR-1' 0.4375  GALENA2 main term 0.5000  indep blocks 512

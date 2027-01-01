@@ -418,5 +418,36 @@ def run_R6() -> None:
     sys.stdout.flush()
 
 
+def run_R7() -> None:
+    """COPPER1 23:37 item 4 on whole rows: seeds with periodic binary expansions
+    N = (2^(pk) - 1)/b for b = 7 (001), 5 (0011), 9 (000111), 3 (01), 1 (1)."""
+    print("# R7: z_t = (D(3^t N) - (L+1)/2)/sqrt((L-1)/4); mean z over rows 50..log3N-50; tail after 2 log3N")
+    seeds = {
+        "b=1 (2^2100-1)": (2 ** 2100 - 1),
+        "b=3 (4^1050-1)/3": (4 ** 1050 - 1) // 3,
+        "b=5 (16^525-1)/5": (16 ** 525 - 1) // 5,
+        "b=7 (8^700-1)/7": (8 ** 700 - 1) // 7,
+        "b=9 (64^350-1)/9": (64 ** 350 - 1) // 9,
+        "b=21 (64^350-1)/21": (64 ** 350 - 1) // 21,
+    }
+    T = 6000
+    for name, N in seeds.items():
+        x = N
+        z = np.zeros(T)
+        for t in range(T):
+            L = x.bit_length()
+            z[t] = (D(x) - ((L - 1) / 2 + 2)) / math.sqrt((L - 1) / 4)
+            x *= 3
+        h = int(N.bit_length() / math.log2(3))
+        mid = z[50:h - 50]
+        tail = z[2 * h:]
+        share = D(N) / N.bit_length()
+        print(f"{name:20s} bits {N.bit_length()} log3N {h} seed share {share:.3f} | "
+              f"mean z (burn-in) {mid.mean():+.2f} sd {mid.std():.2f} | "
+              f"tail mean {tail.mean():+.3f} var {tail.var():.3f} lag1 "
+              f"{float(np.mean(tail[:-1] * tail[1:]) / np.mean(tail ** 2)):+.3f}")
+    sys.stdout.flush()
+
+
 if __name__ == "__main__":
-    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4, "R5": run_R5, "R6": run_R6}[sys.argv[1]]()
+    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4, "R5": run_R5, "R6": run_R6, "R7": run_R7}[sys.argv[1]]()
