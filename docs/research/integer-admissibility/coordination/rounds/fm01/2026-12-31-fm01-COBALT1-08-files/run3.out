@@ -1,0 +1,4 @@
+n 12 band 2472 | n steps: largest 10 attained by 5, mean 3.551 | 4n steps: largest 24 attained by 5, mean 5.904
+n 16 band 39554 | n steps: largest 13 attained by 9, mean 4.047 | 4n steps: largest 34 attained by 1, mean 6.270
+n 20 band 632873 | n steps: largest 16 attained by 14, mean 4.435 | 4n steps: largest 41 attained by 4, mean 6.550
+n 24 band 10125946 | n steps: largest 20 attained by 2, mean 4.772 | 4n steps: largest 52 attained by 1, mean 6.690

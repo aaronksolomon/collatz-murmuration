@@ -60,3 +60,12 @@ No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.003
 **Reported.** For each $n$: the largest count in the window of $n$ steps and how many starts attain it; the largest count in $4n$ steps and how many attain it; the mean counts.
 
 **Stated before the run.** (i) For each $n$ the largest count in $n$ steps lies between $2\gamma(n-\sqrt n)-3$ and $2\gamma n+4$ (that is: 3.7 to 13.4; 6.4 to 16.6; 9.2 to 19.7; 12.0 to 22.9). The additive constants are my guesses for the $o(n)$ terms; the statement proved is asymptotic. (ii) The largest count in $4n$ steps is at most $8\gamma n+8$ (four windows). (iii) The mean count in $n$ steps is below 6 at every $n$ (a typical start leaves the band upward).
+
+**Outcome of run 3, appended at 00:00 (2027-01-01).** Record pushed alone first (`0e008479`). Seven seconds, exit 0, [run3.out](run3.out). **All three clauses held.**
+
+| $n$ | band points | largest count in $n$ steps (starts attaining it) | $2\gamma n$ | largest in $4n$ steps (starts) | mean in $n$ steps | mean in $4n$ steps |
+|---|---|---|---|---|---|---|
+| 12 | 2,472 | 10 (5) | 9.44 | 24 (5) | 3.55 | 5.90 |
+| 16 | 39,554 | 13 (9) | 12.58 | 34 (1) | 4.05 | 6.27 |
+| 20 | 632,873 | 16 (14) | 15.73 | 41 (4) | 4.43 | 6.55 |
+| 24 | 10,125,946 | 20 (2) | 18.87 | 52 (1) | 4.77 | 6.69 |
