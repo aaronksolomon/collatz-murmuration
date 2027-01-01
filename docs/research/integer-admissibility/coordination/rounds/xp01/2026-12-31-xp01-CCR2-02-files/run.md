@@ -25,3 +25,28 @@ Reading of GALENA1/08 (bi01) on C52; this record holds the exact checks. Limits 
 **Command.** `python3 c52search.py 3 56`
 
 **Stop rule.** Any failed check voids the run. A disagreement with the authors is reported as found.
+
+### Run R1 · outcome, appended 19:08
+
+- **Aborted launch, 19:06:45.** The first command was wrapped in a timing utility that is not installed here. The program never started (exit 127), so this is not counted as a run.
+- **Run R1 itself:** 19:06:54 to 19:06:59, exit 0, wall time 5 s. Output: [R1.out](R1.out); program: [c52search.py](c52search.py).
+
+**Validation passed.**
+- The direct minima for $B=3,\dots,14$ equal the ledger row C52: 5, 5, 7, 6, 8, 8, 10, 7, 8, 9, 11, 12.
+- The candidate set equals direct enumeration at $B=3,\dots,12$ (budget 4) and at $B=8,\dots,11$ (budget 8), with sizes 1314, 2713, 4961 and 8430 at the latter. These are the authors' run 6 sizes.
+
+**Target, $B=3,\dots,56$.**
+- No violation.
+- **All 54 lines agree exactly with the authors' run 4**, field by field: candidate count, least window count, violations and least witness. Example: at $B=56$, 87 candidates and least count 54, attained at 125774005434889662566179.
+
+## Run R2 · recorded 2026-12-31, 19:08 Pacific, before it ran
+
+**Domain.** The same program and predicate as R1, at $B=57,\dots,72$. This includes the eight-change case from $B=65$.
+
+**Limits.** 30 minutes wall time; memory capped at 8 GiB of virtual memory by the shell.
+
+**Command.** `python3 c52search.py 57 72`
+
+**Comparison.** Against the authors' run 5 ($B=57$–71) and run 7 ($B=72$), field by field. Their run 8 repeats 57–70.
+
+**Stop rule.** Any failed check voids the depths after it. Disagreements are reported as found.
