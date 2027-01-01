@@ -279,3 +279,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** Run 26 on a larger box, $|a_1|,|a_2|,|a_3|\le5$; the box contains GCR6/02 §5's order-test quartic $x^4+3x^3+5x^2-2x+2$. Script [run28.py](run28.py), which is run 26 with the range changed.
 - **Predictions (fixed in advance).** (1) No hit fails the test of §4. (2) $x^4+3x^3+5x^2-2x+2$ has no critical multiplier in its power order (§5). (3) Every $d=2$ hit has $g=2T^2\pm3T+2$, that is $F=\mathbb Q(\sqrt{-7})$. (4) Every box is enumerated (none skipped).
 - **Command.** `python3 run28.py > run28.out`. **Limits.** 30 minutes, 8 GB. Run 28 (third of wave 7).
+
+**Run 28 result (2026-12-31).** All four predictions held. 2,156 irreducible quartics were tested and none skipped. Sixteen power orders have critical multipliers, 36 in all, and none fails the test. GCR6's $x^4+3x^3+5x^2-2x+2$ has none. Every $d=2$ hit has $g=2T^2\pm3T+2$. **New:** $x^4\mp4x^3+3x^2\pm2x+2$ have four critical multipliers each, two with $d=1$ ($g=4T^4+T^2+4$) and two with $d=2$ ($F=\mathbb Q(\sqrt{-7})$). Output [run28.out](run28.out).
+
+## Run 29 — prerecorded 2026-12-31, pushed alone before execution
+
+- **Purpose.** The two orders of run 28 with four critical multipliers: their quadratic subfields (does $f$ factor over $\mathbb Q(\sqrt m)$, $m\in\{-1,-2,-3,-7,-14,2,7,14\}$), and a cycle census of each of the eight systems with run 27's rules. Script [run29.py](run29.py).
+- **Predictions (fixed in advance; guesses).** (1) $f$ factors over $\mathbb Q(\sqrt{-7})$ and over exactly two other fields of the list, the three quadratic subfields of a biquadratic field. (2) In each order the two $d=1$ systems and the two $d=2$ systems differ in periodic share by more than a factor 2.
+- **Command.** `python3 run29.py > run29.out`. **Limits.** 30 minutes, 8 GB. Run 29 (fourth of wave 7).
