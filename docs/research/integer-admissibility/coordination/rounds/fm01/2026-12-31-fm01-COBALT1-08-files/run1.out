@@ -1,0 +1,8 @@
+(a) tower forward 7+5pi  | odd share 0.49905 coin 0.50000 | dev at end -1.037 | largest -1.712 at J=117527 | closed False
+   autocorrelations lags 1-6: +0.0005 +0.0017 +0.0001 -0.0006 -0.0037 +0.0025 | block-500 variance ratio 1.082
+(b) tower backward 7+5pi | odd share 0.29203 coin 0.29289 | dev at end -1.043 | largest +2.818 at J=52149 | closed False
+   autocorrelations lags 1-6: -0.0023 +0.0012 +0.0010 +0.0016 -0.0012 +0.0002 | block-500 variance ratio 0.951
+(c) 5x+1 from 7          | odd share 0.49964 coin 0.50000 | dev at end -0.398 | largest -2.217 at J=48074 | closed False
+   autocorrelations lags 1-6: +0.0002 -0.0012 +0.0006 -0.0021 -0.0021 -0.0002 | block-500 variance ratio 0.967
+(d) 18-cycle (control)   | odd share 0.38889 coin 0.50000 | dev at end -121.711 | largest -121.714 at J=299988 | closed True
+   autocorrelations lags 1-6: +0.0649 -0.1688 +0.0649 +0.0649 +0.0649 -0.1688 | block-500 variance ratio 0.007

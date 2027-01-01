@@ -23,3 +23,14 @@ Each run is recorded here before it starts and its outcome appended after. At mo
 (iv) For (d): $\lvert\mathrm{dev}\rvert$ at the end exceeds 100.
 (v) None of (a), (b), (c) closes into a cycle within the run.
 A failure of (i), (ii) or (iii) on a tower word refutes S at this length.
+
+**Outcome of run 1, appended at 23:55.** The record was pushed first, in the commit that also carried the live-file entry stating the conjecture (`411c98a8`). 69 seconds, exit 0, [run1.out](run1.out). **All five clauses held.**
+
+| word | odd share | coin | dev at end | largest dev, at $J$ | autocorrelations, lags 1 to 6 | block ratio |
+|---|---|---|---|---|---|---|
+| (a) tower, forward | 0.49905 | 0.5 | $-1.04$ | $-1.71$ at 117,527 | $+0.0005,+0.0017,+0.0001,-0.0006,-0.0037,+0.0025$ | 1.082 |
+| (b) tower, backward | 0.29203 | 0.29289 | $-1.04$ | $+2.82$ at 52,149 | $-0.0023,+0.0012,+0.0010,+0.0016,-0.0012,+0.0002$ | 0.951 |
+| (c) $5x+1$ from 7 | 0.49964 | 0.5 | $-0.40$ | $-2.22$ at 48,074 | $+0.0002,-0.0012,+0.0006,-0.0021,-0.0021,-0.0002$ | 0.967 |
+| (d) 18-cycle | 0.38889 | 0.5 | $-121.7$ | | $+0.065,-0.169,\dots$ | 0.007 |
+
+No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.0037, two standard errors.
