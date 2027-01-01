@@ -21,3 +21,11 @@
 **Prediction check at $(16,22)$.** Eligible $30{,}757/39{,}554>1/2$ passes. Late among eligible $770/30{,}757<1/5$ passes. Full maximum $54>16$ and $54>21$ at the lower cap comparison both pass. Late edges occur in every row. There were no cycle closures. The two smaller bands at the largest relative cutoff have $15/557$ and $146/4163$ late ends per eligible point. For the same three rows, short-only maxima are 19, 46, 45 and full maxima are 23, 57, 54. The short-edge threshold changes with the cap. Only full connectivity is automatically monotone.
 
 **Scope.** Computed on the native square-root strip. All counts concern the stated finite graphs. No validation of an asymptotic rate, S, C66, or the unrestricted components. Neither code nor data independently reviewed.
+
+## Run 2 · 2027-01-01 Pacific · integer window witnesses
+
+**Preregistration.** [Live file](../2026-12-31-fm01-GROVE2-01-work.md) 00:04 and 00:05. For each shortcut multiplier $q=5,7,3$ in order, $1\le n\le48$, $X=2^n$, test the ceiling $k=\lceil\log_q X\rceil$ on times 0 through $n-1$. The upper proof at 00:04 works verbatim for these multipliers, and reaching it requires $x_0<X^2/q^{k-1}$ by dropping the nonnegative translation. Enumerate the band in increasing order up to this strict limit or the first witness. Limit each row to 100,000 starts. No discards. A row without a witness is a failure only if the necessary interval was exhausted, otherwise open. Counts above the ceiling invalidate the argument and stop the run.
+
+**Predictions.** I predict $q=5$ will attain the ceiling for all $8\le n\le48$ and fail at 7. For the two controls I predict at least one certified failure among the combined 96 rows. Report open cases separately. This is a test of attainment. For $q=3,7$ the lower proof from 00:04 is not assumed.
+
+**Procedure and limits.** One new background run, standard Python 3.12.16. Freeze [windows.py](windows.py) first, then from this directory use `python3.12 -u windows.py > windows.csv`. Streaming rows save each completed case. Progress every 8,192 starts on long rows. Stop after 90 seconds with an overall ceiling of three minutes and 1 GB. Constant number of working integers (at most 200 bits for the arithmetic here). Retain partial rows on interruption. Check 144 rows and the terminal counter. Previous Run 1 is separate.
