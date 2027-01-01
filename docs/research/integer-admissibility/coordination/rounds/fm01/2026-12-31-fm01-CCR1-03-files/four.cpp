@@ -96,6 +96,10 @@ int main(int argc, char** argv) {
   // M_X <= D - min t/(D-e)*D.  Computed as exact rationals via long double with a safety margin.
   long double minS[3] = {2, 2, 2}, minT[3] = {2, 2, 2};
   int64_t ports = 0;
+  bool portsOut = std::getenv("PORTS") != nullptr;
+  long double qS = 2, qT = 2, byGS[64], byGT[64];
+  int64_t qSg = 0, qSz = 0, qTg = 0, qTz = 0;
+  for (int j = 0; j < 64; ++j) byGS[j] = byGT[j] = 2;
   for (int64_t g = -GI; g <= GI; ++g)
     for (int64_t z = -ZI; z <= ZI; ++z) {
       if (!port(g, z)) continue;
@@ -108,8 +112,22 @@ int main(int argc, char** argv) {
         long double t = (v[0] + v[1] + v[2] - v[k]) / (1 - e);
         if (s < minS[k]) minS[k] = s;
         if (t < minT[k]) minT[k] = t;
+        if (k == 2 && portsOut) {
+          int64_t ag = g < 0 ? -g : g;
+          if (s < qS) { qS = s; qSg = g; qSz = z; }
+          if (t < qT) { qT = t; qTg = g; qTz = z; }
+          if (s < byGS[ag]) byGS[ag] = s;
+          if (t < byGT[ag]) byGT[ag] = t;
+        }
       }
     }
+  if (portsOut) {
+    std::printf("q: min s/(1-e) %.6Lf at g=%lld z=%lld; min t/(1-e) %.6Lf at g=%lld z=%lld (price max %.6Lf)\n", qS,
+                (long long)qSg, (long long)qSz, qT, (long long)qTg, (long long)qTz, 1 - qT);
+    for (int64_t ag = 0; ag <= GI; ++ag)
+      if (byGS[ag] < 2)
+        std::printf("q by |g|=%lld: price range on the shell [%.6Lf, %.6Lf]\n", (long long)ag, byGS[ag], 1 - byGT[ag]);
+  }
   // Start (0,1), one mandatory step, then the array.
   size_t si = static_cast<size_t>(idx(0, 1));
   long double st[4];

@@ -20,3 +20,10 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 8, live. Supports [the live file](../202
 - **Object.** As run 1, in F's box (`10 32768 8 8192 1200`). With the environment variable `PORTS=1` the program also prints, for $q$, the ports attaining $\min s/(1-e)$ and $\min t/(1-e)$, and these two minima by $|g|$ on the shell.
 - **Command.** `PORTS=1 ./four 10 32768 8 8192 1200 > four-2.txt`.
 - **Limits.** As 1a, about 25 seconds.
+
+## Outcomes (appended)
+
+- **Run 1a, passed.** F's box: 162,224 ports; no bad entrance; start lower masses $b$ 0.159946, $a$ 0.404947, $q$ 0.258263, exit 0.176844; unresolved $1.0\times10^{-8}$; $E\in[1.111133,1.247018]$. 23 seconds. [`four-1a.txt`](four-1a.txt).
+- **Run 1b, passed.** G's box: 812,732 ports; no bad entrance; start lower masses $b$ 0.166358, $a$ 0.411355, $q$ 0.259145, exit 0.163142; unresolved $3\times10^{-9}$; $q\in[0.269063,0.273104]$, $b\in[0.219687,0.266085]$, $E\in[1.129029,1.234265]$. Agrees with GORGE1's run G to about six decimals. A few minutes. [`four-1b.txt`](four-1b.txt).
+- **Run 2, passed.** $q$'s extreme port prices: lower $0.05736$ at $(-8,-6657)$, upper $0.09149$ at $(-4,-4160)$; ranges by $|g|$ in [`four-2.txt`](four-2.txt). Run 2 was made with `four.cpp` after the `PORTS=1` report was added; runs 1a and 1b used the same file before that addition, which changes no other output.
+- Three runs of the eight allowed.

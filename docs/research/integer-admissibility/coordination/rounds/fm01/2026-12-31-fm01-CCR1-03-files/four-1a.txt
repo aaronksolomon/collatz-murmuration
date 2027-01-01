@@ -1,0 +1,7 @@
+box GO 10 ZO 32768 GI 8 ZI 8192 layers 1200 (plus one mandatory step)
+ports 162224; entrances from O minus I landing outside B and off targets: 0
+start lower masses: b 0.159946386 a 0.404946989 q 0.258262525 exit 0.176844091 unresolved 0.000000010
+b first negative: port price [0.308619, 0.632234]; start interval [0.214524, 0.271753]; width from exit 0.057229, from timeout 0.000000
+a first positive: port price [0.308619, 0.632234]; start interval [0.459524, 0.516754]; width from exit 0.057229, from timeout 0.000000
+q fusion first: port price [0.057360, 0.091493]; start interval [0.268406, 0.274443]; width from exit 0.006036, from timeout 0.000000
+E_{+1}N_- = b/(q(q+2b)) in [1.111133, 1.247018]

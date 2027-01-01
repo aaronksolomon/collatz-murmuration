@@ -1,0 +1,17 @@
+q: min s/(1-e) 0.057360 at g=-8 z=-6657; min t/(1-e) 0.908507 at g=-4 z=-4160 (price max 0.091493)
+q by |g|=0: price range on the shell [0.081140, 0.083077]
+q by |g|=1: price range on the shell [0.079096, 0.085239]
+q by |g|=2: price range on the shell [0.075115, 0.089267]
+q by |g|=3: price range on the shell [0.071455, 0.090658]
+q by |g|=4: price range on the shell [0.066531, 0.091493]
+q by |g|=5: price range on the shell [0.064346, 0.088609]
+q by |g|=6: price range on the shell [0.062986, 0.084433]
+q by |g|=7: price range on the shell [0.059032, 0.083576]
+q by |g|=8: price range on the shell [0.057360, 0.087261]
+box GO 10 ZO 32768 GI 8 ZI 8192 layers 1200 (plus one mandatory step)
+ports 162224; entrances from O minus I landing outside B and off targets: 0
+start lower masses: b 0.159946386 a 0.404946989 q 0.258262525 exit 0.176844091 unresolved 0.000000010
+b first negative: port price [0.308619, 0.632234]; start interval [0.214524, 0.271753]; width from exit 0.057229, from timeout 0.000000
+a first positive: port price [0.308619, 0.632234]; start interval [0.459524, 0.516754]; width from exit 0.057229, from timeout 0.000000
+q fusion first: port price [0.057360, 0.091493]; start interval [0.268406, 0.274443]; width from exit 0.006036, from timeout 0.000000
+E_{+1}N_- = b/(q(q+2b)) in [1.111133, 1.247018]
