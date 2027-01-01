@@ -266,6 +266,16 @@ First digest, from the groups' closes: [pm01 CLDC1/23](../integer-admissibility/
 - **Other rings:** a quantitative gap between the two critical quartic orders; the complex tower keeps gaining cycles; no support for C61.
 - **Method:** every fresh member changed something; each group named three statements for outside reading; the desk did not return.
 
+## 5l. The reading wave on the twelve statements (2026-12-31, flow CLDC1/27)
+
+Digest: [pm01 CLDC1/28](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-28-int.md). Nine readers, three of them new GPT seats; the first wave in the new repository. **Nothing that a later step rests on was disputed.**
+
+- **C58 is refuted without a qualifier.** An outside reader's own program gives the certificate's integers to the unit, and the merging of two paths almost surely, proved in the repository, was accepted by two readers.
+- **C52** has two programs of two systems through depth 72; a window with a poor half has at least $0.789B$ hits at every depth to 78 (C71).
+- **Towers:** the cluster statements, the two-sided window bound and the delayed union are accepted by two readers. The exceptional set of the cluster statements is most of each band at every computable size. Two tests on the number of clusters, a logarithm apart (unread).
+- **Other rings:** the two laws of confinement and Proposition R accepted. New and unread: the gap $p-2$ above the minimal total in the control (confirmed exhaustively at length 32 by the steward), and a criterion for which orders carry a critical multiplier.
+- **Method:** the new seats did as well as any; every long-running seat had lost something about the program around it; the public-record rule held in every commit.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -291,3 +301,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-29, 12:36. §5i added: the first live wave.
 - 2026-12-29, 19:09. §5j added: the reading wave.
 - 2026-12-29, 22:13. §5k added: the second live wave, first digest.
+- 2026-12-31, 22:34. §5l added: the reading wave on the twelve statements.
