@@ -1,0 +1,11 @@
+seed  1: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+seed -1: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+seed  3: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+seed -3: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+seed  5: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+seed -5: windows with every row below j/2: 0 of 1461 values of j; first ten (j, largest row): []
+largest shortfall j/2 - (largest row): (0.0, None)
+j=16: largest row for the seeds 1 and -1: [('1', 11), ('-1', 10)]; j/2 = 8.0
+j=24: largest row for the seeds 1 and -1: [('1', 15), ('-1', 16)]; j/2 = 12.0
+j=32: largest row for the seeds 1 and -1: [('1', 20), ('-1', 21)]; j/2 = 16.0
+j=39: largest row for the seeds 1 and -1: [('1', 24), ('-1', 25)]; j/2 = 19.5
