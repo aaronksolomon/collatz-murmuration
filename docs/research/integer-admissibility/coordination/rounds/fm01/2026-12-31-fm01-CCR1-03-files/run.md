@@ -14,3 +14,9 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 8, live. Supports [the live file](../202
   Outputs to `four-1a.txt`, `four-1b.txt`.
 - **Limits.** 1b holds $27\times262145$ states with four 64-bit values, twice: about 460 MB. Expected a few minutes.
 - **Pass.** No entrance into $I$ from $O\setminus I$ lands outside $B$; the intervals are printed.
+
+## Run 2 · `four.cpp` with `PORTS=1` · where $q$'s extreme port prices sit
+
+- **Object.** As run 1, in F's box (`10 32768 8 8192 1200`). With the environment variable `PORTS=1` the program also prints, for $q$, the ports attaining $\min s/(1-e)$ and $\min t/(1-e)$, and these two minima by $|g|$ on the shell.
+- **Command.** `PORTS=1 ./four 10 32768 8 8192 1200 > four-2.txt`.
+- **Limits.** As 1a, about 25 seconds.
