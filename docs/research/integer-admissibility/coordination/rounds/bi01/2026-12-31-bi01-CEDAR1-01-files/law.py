@@ -396,5 +396,27 @@ def run_R5() -> None:
     sys.stdout.flush()
 
 
+def run_R6() -> None:
+    """CEDAR-1' at larger windows: j = 96, 128; J = 2^6, 2^10, 2^14; t < 2^23."""
+    print("# R6: var of J-row sums of D_j(3^t mod 2^j) / (J (j-1)/4); CEDAR-1' (1/2)(1-(log2 J+2)/j)")
+    T = 1 << 23
+    for j in (96, 128):
+        mask = (1 << j) - 1
+        v = np.empty(T)
+        x = 1
+        for t in range(T):
+            v[t] = Dj(x, j)
+            x = (3 * x) & mask
+        v -= v.mean()
+        c = np.concatenate(([0.0], np.cumsum(v)))
+        for e in (6, 10, 14):
+            J = 1 << e
+            sums = c[J:] - c[:-J]
+            ratio = np.mean(sums ** 2) / (J * (j - 1) / 4)
+            print(f"j={j:3d} J=2^{e:<2d} ratio {ratio:.4f}  CEDAR-1' {0.5 * (1 - (e + 2) / j):.4f}"
+                  f"  GALENA2 main term {0.5 + 0.375 / J:.4f}  indep blocks {T // J}")
+    sys.stdout.flush()
+
+
 if __name__ == "__main__":
-    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4, "R5": run_R5}[sys.argv[1]]()
+    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4, "R5": run_R5, "R6": run_R6}[sys.argv[1]]()
