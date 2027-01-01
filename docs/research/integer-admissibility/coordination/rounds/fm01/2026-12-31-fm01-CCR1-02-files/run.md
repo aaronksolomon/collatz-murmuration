@@ -23,3 +23,9 @@ The state $(0,0)$ is fusion; $(0,-1)$ is the target.
 - **Command.** `g++ -O2 -std=c++17 -o pairs pairs.cpp && ./pairs > pairs.txt`.
 - **Limits.** 64-bit integers; every numerator is at most $D<2^{45}$, and a sum of two fits. State count $21\times65537$. Expected under one minute, under 100 MB.
 - **Pass, for (a) of the review.** $\min_BW_{1200}>cD$ and $r+R>D$.
+
+## Outcomes (appended after both runs)
+
+- **Run 1, passed.** 240,000 steps checked; 0 state mismatches; 0 parity mismatches; $(0,0)$ absorbing; 405 of 600 pairs fused by step 400. Under one second. Output: [`lift.txt`](lift.txt).
+- **Run 2, passed.** 162,224 ports; 0 entrances from $O\setminus I$ landing outside $B$; $\min_BW_{1200}=12152696847026>cD=12094627905536$, at $(g,z)=(-8,-6433)$; $r$ numerator $9505238353800$; $R$ numerator $12564069465180$; $r+R-D=79075263460>0$. About 3 seconds, under 100 MB. Output: [`pairs.txt`](pairs.txt). The four numbers agree to the unit with GORGE1's `witness.txt`, which I opened only after this run.
+- Two runs of the eight allowed. No other computation.

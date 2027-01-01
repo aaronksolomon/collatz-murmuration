@@ -1,0 +1,11 @@
+D 21990232555520
+cD 12094627905536
+layers 1200
+ports 162224
+entrances from O minus I landing outside B 0
+min over B of W 12152696847026 at g=-8 z=-6433
+min over B exceeds cD: yes
+r numerator 9505238353800
+R numerator 12564069465180
+r + R - D 79075263460
+r + R > D: yes

@@ -1,0 +1,5 @@
+steps checked 240000
+state mismatches 0
+parity mismatches 0
+pairs fused by step 400: 405 of 600
+fusion state (0,0) absorbing under both coins: yes
