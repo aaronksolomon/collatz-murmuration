@@ -55,3 +55,41 @@ Ran 23:39, under one second. [run20.out](run20.out).
 - **Critical systems.** Only $D=7$ has any: 8 pairs $(\beta,\mu)$. For each of the four $\beta$ of norm 2 there are exactly two multipliers, $\pm\bar\beta^2$. Every one has trace $\pm3$, so it is a root of $x^2\mp3x+4$.
 - **The other two orders.** For $D=4$ and $D=8$ the prime above 2 is ramified, so no multiplier passes the residue test.
 - **Prediction:** held.
+
+## Run 21 · cycle census of the quadratic critical system against $3x+1$ and a CM quartic
+
+- **Systems.**
+  - **Q+ and Q−.** The map on $\mathbb Z[\tau]$, $\tau^2=\tau-2$, with $\beta=\tau$: $z\mapsto z/\tau$ if $z\equiv0\bmod\tau$, else $(\mu z+1)/\tau$. Here $\mu=1+\tau$ (Q+) or $\mu=-(1+\tau)$ (Q−). Parity is $a\bmod2$ for $z=a+b\tau$, and $z/\tau=z\bar\tau/2$.
+  - **C4.** The CM quartic of run 19, $\beta^4-2\beta^3+3\beta^2+2=0$, with $\mu=-1-\beta^2$ and $R=\mathbb Z[\beta]$. Parity is the constant coordinate mod 2, and division by $\beta$ is exact through its integer multiplication matrix.
+  - **Z3.** The control: $x\mapsto x/2$ or $(3x+1)/2$ on $\mathbb Z\setminus\{0\}$.
+- **Starts.**
+  - Q±: all nonzero $a+b\tau$ with $|a|,|b|\le r$, at $r=5,10,20,40$.
+  - C4: all nonzero coordinate vectors in $[-r,r]^4$, at $r=1,2,3$.
+  - Z3: $0<|x|\le N$ with $N=10^4$.
+- **Per start.** Iterate up to $10^5$ steps. Declare a cycle on the first repeated state. Mark a start undecided if it reaches the step cap, or a height (complex absolute value at the first embedding) above $10^{40}$.
+- **Recorded.** The number of distinct cycles reached, the set of cycle lengths, the least cycle element by height, the undecided share, and the number of starts that are themselves periodic.
+- **Prediction.** Q± and C4 are critical at every infinite place, with zero drift. They should behave like the complex tower in run 15: many cycles, new ones in each larger box, and an undecided share that is not small. Z3 reaches only its four known cycles, with no undecided start.
+- **Command.** `python3 -I r21.py > run21.out`
+- **Outcome.** (appended after the run)
+
+**Change before the recorded outcome (23:50).** The first attempt, as recorded above, started at 23:40. It was stopped at 23:50 before it printed anything, because output was buffered and the largest boxes would have needed several hundred million steps. It is rerun as recorded except for three changes: step cap $2\times10^4$; Q± at $r=5,10,20$ only; C4 at $r=1,2$ only. Output is now flushed. The first attempt produced no output, so nothing from it is evidence.
+
+### Run 21 outcome (the rerun)
+
+Ran 23:50–23:52, exit 0. [run21.out](run21.out). **Population: cycles reached from the box, that is, basins.** "Undecided" means the start reached neither a repeat nor the height cap within $2\times10^4$ steps. "Periodic starts" counts starts that lie on a cycle themselves (preperiod 0).
+
+- **Q+** ($\mu=1+\tau$). From boxes $r=5,10,20$ (120, 440 and 1,680 starts) it reaches 1, 2 and 4 cycles.
+  - Lengths: $1,12358$, then $1,126,126,12358$.
+  - Undecided share: 0.008, 0.023, 0.044.
+  - The fixed point is $-1$: $((1+\tau)(-1)+1)/\tau=-1$.
+- **Q−** ($\mu=-(1+\tau)$). It reaches 4, 4 and 7 cycles, with lengths $3,52,226,426,452,1304,4512$. No start is undecided.
+- **C4** ($\mu=-1-\beta^2$).
+  - From $[-1,1]^4$ and $[-2,2]^4$ (80 and 624 starts) it reaches 2 cycles, of lengths 3 and 22.
+  - 544 of the 624 starts are undecided.
+  - The 80 decided starts and the 2 cycles agree with COMET1's run 27 for the same ring and sign, an independent program with a different cap.
+- **Z3.** From $0<|x|\le10^4$ it reaches the 4 known cycles (lengths 1, 2, 3, 11), with no undecided start.
+- **Prediction:** partly failed.
+  - Q± and C4 do have cycles, and new ones appear with the box in Q±.
+  - But they reach **few** cycles: at most 7 from 1,680 starts. I expected many, as in run 15.
+  - C4 leaves most starts undecided.
+  - Q+ has cycles longer than $10^4$ among small starts.

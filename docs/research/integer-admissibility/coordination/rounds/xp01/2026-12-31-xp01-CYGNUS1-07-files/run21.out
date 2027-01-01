@@ -1,0 +1,27 @@
+
+Q+ r=5: starts 120, distinct cycles 1, undecided 1 (0.0083), periodic starts 1; cycle lengths [1]; longest 1
+   new cycles at r=5: 1
+
+Q+ r=10: starts 440, distinct cycles 2, undecided 10 (0.0227), periodic starts 1; cycle lengths [1, 12358]; longest 12358
+   new cycles at r=10: 1
+
+Q+ r=20: starts 1680, distinct cycles 4, undecided 74 (0.0440), periodic starts 1; cycle lengths [1, 126, 126, 12358]; longest 12358
+   new cycles at r=20: 2
+
+Q- r=5: starts 120, distinct cycles 4, undecided 0 (0.0000), periodic starts 5; cycle lengths [3, 52, 226, 4512]; longest 4512
+   new cycles at r=5: 4
+
+Q- r=10: starts 440, distinct cycles 4, undecided 0 (0.0000), periodic starts 11; cycle lengths [3, 52, 226, 4512]; longest 4512
+   new cycles at r=10: 0
+
+Q- r=20: starts 1680, distinct cycles 7, undecided 0 (0.0000), periodic starts 28; cycle lengths [3, 52, 226, 426, 452, 1304, 4512]; longest 4512
+   new cycles at r=20: 3
+
+C4 r=1: starts 80, distinct cycles 2, undecided 59 (0.7375), periodic starts 0; cycle lengths [3, 22]; longest 22
+   new cycles at r=1: 2
+
+C4 r=2: starts 624, distinct cycles 2, undecided 544 (0.8718), periodic starts 0; cycle lengths [3, 22]; longest 22
+   new cycles at r=2: 0
+
+Z3 |x|<=10^4: starts 20000, distinct cycles 4, undecided 0 (0.0000), periodic starts 17; cycle lengths [1, 2, 3, 11]; longest 11
+exit 0
