@@ -237,3 +237,17 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Command.** `python3 run23.py > run23.out`. **Limits.** 30 minutes, 8 GB. Run 23 (fourth of wave 5).
 
 **Run 23 result (2026-12-29).** As predicted: every per-shell count for $R=1$–$4$, for both signs, agrees with run15.out. $\mu_+$: periodic 80, 533, 1743, 4066; escaped 0, 11, 32, 93; undecided 0, 0, 1, 1; cumulative cycles 7, 16, 64, 111. $\mu_-$: periodic 75, 501, 1636, 3828; escaped 5, 43, 140, 330; undecided 0, 0, 0, 2; cumulative cycles 10, 17, 34, 45. Output [run23.out](run23.out). Wave 5 has used four runs (20–23).
+
+## Wave 6 (reading, 2026-12-31)
+
+## Run 24 — prerecorded 2026-12-31, pushed alone before execution
+
+- **Purpose.** COMET1/07, statement (a): the reduction to words in GCR6/01 21:32 (Pairs), 21:35 and 21:36 (the chain formula), for $a=1,\dots,5$. Checks: $U^2\equiv0$; consistency of the two seeds on every shared cell of consecutive squares; the union count of a chain equals $Q(M_1)+\sum_{i\ge2}D(M_i)$, computed geometrically; $D(-Y)=D(Y)$; $S_a(1)-1\le R(a)\le4S_{2w}(1)$; for $m=3,4,5$ the chain minimum equals $R(a)+(m-2)\min\{D(1+U),D(1-U)\}$; the worked case $a=3$. It does **not** check the lift onto one unit. Script [run24.py](run24.py).
+- **Prediction (fixed in advance).** Every check passes; at $a=3$, $D(193)=32$ and $D(65)=33$ with short parts 8.
+- **Command.** `python3 run24.py > run24.out`. **Limits.** 30 minutes, 8 GB. Run 24 (first of wave 6).
+
+## Run 25 — prerecorded 2026-12-31, pushed alone before execution
+
+- **Purpose.** COMET1/07, statement (b). (A) The exact peak of COPPER1/10 run 1's seed of length 1024, read from its `run1.out`. (B) GCR6/01 21:43's construction at small size: $L=8,16$ with a unit of least peak found by exhaustion, $s=1,2,4$, $r=m,2m$, $q\le8192$. Exact peak against the 21:44 bound $\operatorname{peak}(G)\le\operatorname{peak}(H)\,(sr+(2r/m)3^D)$, and the rank at every phase and every dyadic split against $\min(k,q/k)$. Script [run25.py](run25.py).
+- **Predictions (fixed in advance).** (A) Peak 489 at $t=462$, and the period check passes. (B) The bound holds in every case, and there are no rank failures at any phase or split.
+- **Command.** `python3 run25.py > run25.out`. **Limits.** 30 minutes, 8 GB. Run 25 (second of wave 6).
