@@ -273,3 +273,9 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Command.** `python3 run27.py > run27.out`. **Limits.** 30 minutes, 8 GB. Run 27 (second of wave 7).
 
 **Run 27 result (2026-12-31).** Prediction (1) held: the systems with equal moduli ($x^4\mp x^2+2$, $|\beta|=2^{1/4}$ at both places) have 17, 16, 12 and 18 distinct cycles, with 490–613 of the 624 starts periodic. **Prediction (2) failed:** $x^4-3x^3+3x^2-2x+2$ ($|\beta|=0.867$ and $1.632$) has 19 and 18 cycles. Its mirror $x^4+3x^3+3x^2+2x+2$ (the same ring with divisor $-\beta$) has 5 and 8, and $x^4\mp2x^3+3x^2+2$ has 2–7. In every unequal system at most 294 of the 624 starts are periodic, and many are escaped or undecided. Output [run27.out](run27.out).
+
+## Run 28 — prerecorded 2026-12-31, pushed with the entry that announces it and before execution
+
+- **Purpose.** Run 26 on a larger box, $|a_1|,|a_2|,|a_3|\le5$; the box contains GCR6/02 §5's order-test quartic $x^4+3x^3+5x^2-2x+2$. Script [run28.py](run28.py), which is run 26 with the range changed.
+- **Predictions (fixed in advance).** (1) No hit fails the test of §4. (2) $x^4+3x^3+5x^2-2x+2$ has no critical multiplier in its power order (§5). (3) Every $d=2$ hit has $g=2T^2\pm3T+2$, that is $F=\mathbb Q(\sqrt{-7})$. (4) Every box is enumerated (none skipped).
+- **Command.** `python3 run28.py > run28.out`. **Limits.** 30 minutes, 8 GB. Run 28 (third of wave 7).
