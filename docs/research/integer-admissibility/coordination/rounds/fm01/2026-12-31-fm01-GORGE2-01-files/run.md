@@ -70,3 +70,5 @@ clang++ -std=c++17 -O3 bias.cpp -o bias && timeout 120 ./bias | timeout 120 pyth
 ```sh
 clang++ -std=c++17 -O3 tilt.cpp -o tilt && timeout 90 ./tilt > tilt.csv
 ```
+
+**Outcome.** Status 0, no diagnostic. [All 72 cells](tilt.csv) complete. I separately rechecked the side and index order, $S=\mathrm{score}-\mathrm{error}$ and the pass flag by exact integer comparison $D(D-S)-D Q<2Q(D-S)$ on every row (capital letters are the printed numerators). All agreed. Exactly 35 through 53 pass on the left and 33 through 53 on the right. Both forecasts hold. These are sufficient conditions only, conditional on the argument in the live file. The earlier D cell test is a different lower bound and needs no signed cancellation.
