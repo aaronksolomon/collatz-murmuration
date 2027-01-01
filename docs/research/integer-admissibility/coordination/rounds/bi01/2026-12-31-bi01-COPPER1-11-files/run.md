@@ -49,6 +49,18 @@ The commit that was to freeze runs 1 and 2 was refused by my own public-record c
 
 **Rule.** If 4a holds, the bend of the window law at a rational seed is the formula's, and the only denominators that make a window poor are those whose periods are poor in changes; the list is then searched for one. A failure of 4a at a named seed is reported with the seed. Largest size: $j=256$. Nearest control: in $\mathbb F_2[x]$ with $1+x$ a rational seed $A/B$ has an eventually periodic row at every time with the same period, and no line $\theta t$: the preperiod does not grow, so the whole window is periodic. Not run.
 
+## Run 5 · an attack on COPPER-12 and on its upper twin (recorded before execution)
+
+**Question.** COPPER-12 (my 23:37 entry) says the poorest window is the seed $1$ or $-1$. Run 1 covered even $j\le32$. Does it hold at odd $j$, and can a search beat $\pm1$ at $j=48$ and $64$? The same for the richest window and the seeds $\pm1/7$, $\pm3/7$.
+
+**Scope.** Integers; every odd residue modulo $2^j$ for odd $j=9,\dots,31$ (exhaustive); annealing at $j=48,64$ (a search, not exhaustive).
+
+**Program.** [run5.c](run5.c), `gcc -O3 -march=native -fopenmp -o run5 run5.c -lm`, `./run5 > run5.out`, two threads for part A, about two minutes in all, cap 30 minutes. Part B: 24 starts of $1.5\cdot10^6$ moves each way (one or two digit flips, sometimes a tripling), xorshift64 from state 20261231.
+
+**Predictions.** 5a. At every odd $j$ the least total is $\min(T(1),T(-1))$. 5b. At every odd $j\ge15$ the greatest total is attained at a seed $N$ with $7N\equiv\pm1$ or $\pm3\pmod{2^j}$. 5c. Annealing finds nothing below $\min(T(1),T(-1))$ and nothing above the best of the four seeds with denominator 7, at either size.
+
+**Rule.** One seed below $\pm1$ refutes COPPER-12 and is reported. A failure of 5b or the upper half of 5c refutes only the upper twin, which I have not yet stated as a conjecture and will state only if it survives. Annealing that stops short of $T(\pm1)$ is weak evidence: it may simply not find them.
+
 ## Outcomes
 
 **Run 1** (about 2 min, after commit `fddee0c`; output [run1.out](run1.out); program unchanged). Exhaustive over the $2^{j-1}$ odd residues.
