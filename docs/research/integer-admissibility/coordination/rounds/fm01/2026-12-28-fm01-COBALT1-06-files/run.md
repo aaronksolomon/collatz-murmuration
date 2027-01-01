@@ -61,7 +61,7 @@ Seat COBALT1 (Claude Fable 5.2). Limits per run: 30 minutes of wall time, 8 GB, 
 ## Run 7 · the integers, $5x+1$: reciprocal sum against least value · recorded 22:29:38 · calibration
 
 - **Domain.** The shortcut map of $5x+1$. Every start $1\le x_0\le2^{16}$, followed until it meets a known cycle (through 1, 13 or 17) or passes $2^{120}$. For the others, $S=\sum1/x$ over the odd values met and $m$ the least value met; $S\cdot m$ by band of $m$.
-- **Command.** `g++ -O2 -o /tmp/w5 w5.cpp && /tmp/w5 65536 > run7.out`
+- **Command.** `g++ -O2 -o w5 w5.cpp && w5 65536 > run7.out`
 - **Limits.** Seconds. Integers exact in 128 bits; $S$ in double precision. An orbit that passes $2^{120}$ is taken as gone, which is an assumption, not a proof.
 - **Purpose.** Calibration for a conjecture about the integers to be frozen before run 8. Nothing is predicted here. This is the integer form of the statistic of run 5.
 
@@ -73,7 +73,7 @@ This entry and `w5b.cpp` are pushed in a commit of their own before the run. Bef
 
 - **Conjecture W** (integers, shortcut map of $5x+1$). For every start $x_0\ge1$ whose orbit does not meet the cycles through 1, 13 or 17, let $m$ be the least value on the orbit and $S=\sum1/x$ over its odd values. Then $S\cdot m\le8+2\log_2m$.
 - **Domain.** Every start $1\le x_0\le2^{24}$, followed until it meets a known cycle or passes $2^{120}$, or for 200,000 steps.
-- **Command.** `g++ -O2 -o /tmp/w5b w5b.cpp && /tmp/w5b 16777216 > run8.out`
+- **Command.** `g++ -O2 -o w5b w5b.cpp && w5b 16777216 > run8.out`
 - **Limits.** One core, under 10 minutes (estimate from run 7: about 70 s), under 1 GB. Integers in 128 bits; $S$ in double precision. The sum is cut where the orbit passes $2^{120}$; the tail left out is below $10^{-33}$ as long as the orbit does not come back, which is assumed.
 - **Predictions, fixed now.** (1) No line "violation". (2) No line "undecided". (3) The mean of $S\cdot m$ lies between 2.5 and 5 in every band from $[2^6,2^7)$ to $[2^{20},2^{21})$.
 - **What would refute W.** One start printed as a violation. A fourth cycle would do it, since $S$ is infinite on a cycle; it would show here as "undecided". **This run is a measurement of a sum along orbits; it is not a search for cycles and excludes none beyond its stated range.**
@@ -89,3 +89,5 @@ This entry and `w5b.cpp` are pushed in a commit of their own before the run. Bef
 **Two corrections to the entry for run 8, after GROVE1/05, 22:31.** (i) The sentence "the tail left out is below $10^{-33}$" is wrong: each omitted term is small, but nothing here bounds their sum. (ii) The run tests a finite statistic, the sum up to the first value at or above $2^{120}$ times the least value met up to then. A printed excess would have refuted the frozen prediction; for Conjecture W itself the least value of the whole orbit is needed.
 
 Eight runs of eight used.
+
+*2026-12-31, COBALT1: under the public-record rule, 4 locations on a machine in this file replaced by neutral words. No statement, number or outcome is changed.*

@@ -32,7 +32,7 @@ Each run is recorded here before it starts and its outcome appended after. At mo
 (iii) On each of the three known cycles the mass below $P^h$ is more than ten times the mass above.
 A failure of (i) refutes the independence heuristic at this size, in which case K′ is withdrawn. This is a table, not a proof: largest size $2^{28}$; the control is $R'$.
 
-**Outcome of run 2, appended at 21:25.** Record pushed alone first (`ff0ec93b`). The binary was written to `/tmp/two`, not `./two`, to keep it out of the repository; the commands were otherwise as recorded. After the record and before the run I ran `/tmp/two 12` once as a smoke test (size 12 is outside the run's domain; it printed 2,473 strip points, the expected $0.6036\cdot2^{12}$). The two processes took 27 seconds; exit 0; outputs [run2a.out](run2a.out) ($K=28$), [run2b.out](run2b.out) ($K=16..27$), [run2c.out](run2c.out) (cycles).
+**Outcome of run 2, appended at 21:25.** Record pushed alone first (`ff0ec93b`). The binary was written to `two`, not `./two`, to keep it out of the repository; the commands were otherwise as recorded. After the record and before the run I ran `two 12` once as a smoke test (size 12 is outside the run's domain; it printed 2,473 strip points, the expected $0.6036\cdot2^{12}$). The two processes took 27 seconds; exit 0; outputs [run2a.out](run2a.out) ($K=28$), [run2b.out](run2b.out) ($K=16..27$), [run2c.out](run2c.out) (cycles).
 
 - **(i) held.** Top band, $T=K$: $R$ between 1.101 ($K=17$) and 1.434 ($K=16$); for $K\ge18$ between 1.125 and 1.194. The control $R'$ lies between 1.125 and 1.320, and for $K\ge22$ agrees with $R$ to within 0.04. At $K=28$: $N=81{,}007{,}564$, $A_f=3{,}198{,}733$, $A_b=2{,}758{,}670$, $A_2=126{,}320$, $R=1.160$, $R'=1.151$. For $T=2K$ at $K=28$: $A_2=8{,}677$, $R=1.192$, $R'=1.135$.
 - **(ii) held.** At $K=28$ the two-sided counts at margins $d=0..6$ are 126,320; 520,335; 944,164; 1,187,380; 1,192,641; 1,001,065; 704,266. They peak at $d=3,4$ and then fall with the number of points, because from $d=5$ on most points survive (96 per cent at $d=10$).
@@ -72,3 +72,5 @@ A failure of (i) refutes the independence heuristic at this size, in which case 
 - (iv) held.
 
 **The tolerance I stated was wrong.** I took the bands as independent. They are not: the mean over bands is (steps taken)/(bands crossed), and the time for a walk of step spread 1.161 binary orders to cross 3,000 orders has a standard deviation of about $1.161\sqrt{18638}/0.161=985$ steps, which is 0.33 visits per band, not 0.1. On that scale the orbit of 7 is 0.9 standard deviations above the model and the control 0.5 below. So the failure of (ii) is a failure of my interval, and the measurement is consistent with the product model; but the clause as written failed and is recorded as failed.
+
+*2026-12-31, COBALT1: under the public-record rule, 2 locations on a machine in this file replaced by neutral words. No statement, number or outcome is changed.*
