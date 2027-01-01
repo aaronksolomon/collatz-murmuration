@@ -1,0 +1,17 @@
+j= 8 D= 6 cells   42 mean/cells 0.5000 least 15 (0.357) at ['1', '-1'] (count 2); T(1)=15 T(-1)=15
+j= 9 D= 6 cells   48 mean/cells 0.5000 least 16 (0.333) at ['1', '-1'] (count 2); T(1)=16 T(-1)=16
+j=10 D= 7 cells   63 mean/cells 0.5000 least 21 (0.333) at ['-1'] (count 1); T(1)=22 T(-1)=21
+j=11 D= 8 cells   80 mean/cells 0.5000 least 28 (0.350) at ['1', '-1'] (count 2); T(1)=28 T(-1)=28
+j=12 D= 8 cells   88 mean/cells 0.5000 least 29 (0.330) at ['1', '-1'] (count 2); T(1)=29 T(-1)=29
+j=13 D= 9 cells  108 mean/cells 0.5000 least 35 (0.324) at ['-1'] (count 1); T(1)=36 T(-1)=35
+j=14 D= 9 cells  117 mean/cells 0.5000 least 36 (0.308) at ['-1'] (count 1); T(1)=37 T(-1)=36
+j=15 D=10 cells  140 mean/cells 0.5000 least 43 (0.307) at ['1', '-1'] (count 2); T(1)=43 T(-1)=43
+j=16 D=11 cells  165 mean/cells 0.5000 least 53 (0.321) at ['-1'] (count 1); T(1)=54 T(-1)=53
+j=17 D=11 cells  176 mean/cells 0.5000 least 54 (0.307) at ['-1'] (count 1); T(1)=55 T(-1)=54
+j=18 D=12 cells  204 mean/cells 0.5000 least 63 (0.309) at ['1', '-1'] (count 2); T(1)=63 T(-1)=63
+j=19 D=13 cells  234 mean/cells 0.5000 least 68 (0.291) at ['-1'] (count 1); T(1)=69 T(-1)=68
+j=20 D=13 cells  247 mean/cells 0.5000 least 69 (0.279) at ['-1'] (count 1); T(1)=70 T(-1)=69
+j=21 D=14 cells  280 mean/cells 0.5000 least 81 (0.289) at ['1', '-1'] (count 2); T(1)=81 T(-1)=81
+j=22 D=15 cells  315 mean/cells 0.5000 least 90 (0.286) at ['-1'] (count 1); T(1)=91 T(-1)=90
+j=23 D=15 cells  330 mean/cells 0.5000 least 91 (0.276) at ['-1'] (count 1); T(1)=92 T(-1)=91
+j=24 D=16 cells  368 mean/cells 0.5000 least 107 (0.291) at ['1', '-1'] (count 2); T(1)=107 T(-1)=107
