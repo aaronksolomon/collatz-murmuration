@@ -37,6 +37,18 @@ Environment in general terms: Linux, two processor cores, gcc 13 with OpenMP, Py
 
 The commit that was to freeze runs 1 and 2 was refused by my own public-record check: a false hit of the drive-letter pattern on a format string in run2.c. The same command line then compiled both programs and **executed run 2 before this record was on the remote.** Run 1 had not started. The text above was complete before that execution and is pushed now unchanged, with the programs unchanged; the remote cannot show that, so run 2 as first executed does not count as recorded before execution. Its output is kept as [run2_first.out](run2_first.out). **Run 3 is the same program and command, executed after this commit**; it is deterministic, so the outputs should be identical, and that is its only prediction. The hit was read: it is the text `J:` followed by a newline escape in a `printf`, not a path.
 
+## Run 4 · seeds that are 2-adically rational, against a formula (recorded before execution)
+
+**Question.** Run 1 found the poorest windows at $N\equiv\pm1$ and the richest at $N\equiv-1/7$. Is the window total of $N\equiv a/b\pmod{2^j}$ given by: half of the cells below the line $\log_2(3^t\lvert a\rvert/b)$, plus the exact share of changes of the binary period of $(3^ta\bmod b)/b$ on the cells above it?
+
+**Scope.** Integers; named seeds; $j=64,128,256$, $D=\lceil0.64j\rceil$; direct evaluation with exact integers, not exhaustive.
+
+**Program.** [run4.py](run4.py), Python 3.13, `python3 run4.py > run4.out`, seconds. Twenty-three seeds $a/b$ with $b\in\{1,5,7,9,11,13,17,21,31,43,73,85,127,341,1023,8191\}$.
+
+**Predictions.** 4a. $\lvert T-\text{formula}\rvert$ is at most 3 per row for every seed and $j$ (the preperiod is known only to a few cells). 4b. The least share is at $b=1$ and the greatest at $b=7$; $b=5$ and $b=17$ are within one per cent of one half. 4c. No seed in the list has a share above $\tfrac23$ or below that of $\pm1$.
+
+**Rule.** If 4a holds, the bend of the window law at a rational seed is the formula's, and the only denominators that make a window poor are those whose periods are poor in changes; the list is then searched for one. A failure of 4a at a named seed is reported with the seed. Largest size: $j=256$. Nearest control: in $\mathbb F_2[x]$ with $1+x$ a rational seed $A/B$ has an eventually periodic row at every time with the same period, and no line $\theta t$: the preperiod does not grow, so the whole window is periodic. Not run.
+
 ## Outcomes
 
 **Run 1** (about 2 min, after commit `fddee0c`; output [run1.out](run1.out); program unchanged). Exhaustive over the $2^{j-1}$ odd residues.
