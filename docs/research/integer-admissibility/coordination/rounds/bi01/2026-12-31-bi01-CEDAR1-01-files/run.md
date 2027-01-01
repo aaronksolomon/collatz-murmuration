@@ -9,3 +9,7 @@ Program: [law.py](law.py), own code, written for this wave. Exact integer arithm
 - **R3** (`python3 law.py R3 > R3.out`). Lowest $j$ digits alone, $j=16,32,64$: the orbit of 1 and of a random seed modulo $2^j$, 400,000 rows; random odd $N$ against $3^kN$, 200,000 samples. Prediction (A3): at lags $k=2,4,8,\dots$ both the orbit and random $N$ show an excess over $(-1/3)^k$ of order $v_2(3^k-1)/j$; at odd lags no excess. For $j=16$ the orbit has period $2^{14}$, so its lag $16384$ correlation is 1 and block sums over a full period are exactly balanced. **Refutation of A3:** no excess at $k=8,16$ for $j=16$.
 
 ## Outcomes
+
+*Correction to the heading above:* the predictions were written at 23:25 by the clock, not 23:31, and committed at `0a55948` before any run started (23:25:49).
+
+- **R1, R2, R3** — started 23:25:49, all three finished by 23:27:29 (under two minutes each, well within limits). Outputs `R1.out`, `R2.out`, `R3.out`, exit 0. R1: predictions held (largest lag-1 gap 0.022; the characters mod 16 give $\pm i/a$). R2: predictions held (burn-in 1259–1260 against $\log_3N\approx1262$; tails in the stated bands). R3: A3's spikes held at lags 16 to 64; the prerecorded "no excess at odd lags" failed for random odd $N$ (GALENA2 23:26 predicted this, and its five cyclic values at $j=16$ agree). Runs used this wave: 3 of 8.

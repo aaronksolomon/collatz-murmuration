@@ -1,0 +1,71 @@
+# R1: statistics along powers a^t; rows from 300; coin standardization
+stat D: coin mean/pos 0.500000 coin var/pos 0.250000 sum|A|^2 0.249995
+stat s2: coin mean/pos 0.500000 coin var/pos 0.250000 sum|A|^2 0.249995
+stat chi-4: coin mean/pos -0.000000 coin var/pos 0.062500 sum|A|^2 0.062499
+stat chi8: coin mean/pos -0.000000 coin var/pos 0.062500 sum|A|^2 0.062499
+stat chi-8: coin mean/pos 0.000000 coin var/pos 0.062500 sum|A|^2 0.062499
+stat chi16+: coin mean/pos -0.000000 coin var/pos 0.062500 sum|A|^2 0.062499
+stat chi16-: coin mean/pos 0.000000 coin var/pos 0.062500 sum|A|^2 0.062499
+stat p111: coin mean/pos 0.125000 coin var/pos 0.234375 sum|A|^2 0.234368
+stat p101: coin mean/pos 0.125000 coin var/pos 0.109375 sum|A|^2 0.109371
+stat p0110: coin mean/pos 0.062500 coin var/pos 0.050781 sum|A|^2 0.050777
+
+## a=3, rows 300..25236
+D       var 0.980 | pred -0.3333 +0.1111 -0.0370 | meas -0.3168 +0.1035 -0.0429 | blockvar pred 0.500 meas 0.557 (49)
+s2      var 1.017 | pred +0.3333 +0.1111 +0.0370 | meas +0.3455 +0.1122 +0.0392 | blockvar pred 2.000 meas 1.924 (49)
+chi-4   var 0.980 | pred -0.3333 +0.1111 -0.0370 | meas -0.3168 +0.1035 -0.0429 | blockvar pred 0.500 meas 0.557 (49)
+chi8    var 0.994 | pred -0.3333 +0.1111 -0.0370 | meas -0.3260 +0.1038 -0.0358 | blockvar pred 0.500 meas 0.401 (49)
+chi-8   var 0.987 | pred +0.3333 +0.1111 +0.0370 | meas +0.3301 +0.1013 +0.0247 | blockvar pred 2.000 meas 2.514 (49)
+chi16+  var 1.006 | pred -0.0000+0.3333i -0.1111 -0.0000-0.0370i | meas +0.0097+0.3386i -0.1147+0.0022i +0.0002-0.0399i | blockvar pred 0.800 meas 0.849 (49)
+chi16-  var 0.993 | pred -0.0000+0.3333i -0.1111 -0.0000-0.0370i | meas +0.0047+0.3321i -0.1187 +0.0012-0.0418i | blockvar pred 0.800 meas 0.903 (49)
+p111    var 1.014 | pred +0.3333 +0.1111 +0.0370 | meas +0.3540 +0.1175 +0.0408 | blockvar pred 2.000 meas 2.057 (49)
+p101    var 0.986 | pred -0.4286 +0.1111 -0.0476 | meas -0.4146 +0.1057 -0.0505 | blockvar pred 0.400 meas 0.202 (49)
+p0110   var 0.994 | pred -0.0769 +0.1282 +0.0313 | meas -0.0759 +0.1314 +0.0280 | blockvar pred 0.857 meas 1.587 (49)
+
+## a=5, rows 300..17226
+D       var 0.992 | pred +0.2000 +0.0400 +0.0080 | meas +0.1938 +0.0288 +0.0189 | blockvar pred 1.500 meas 1.970 (33)
+s2      var 1.019 | pred +0.2000 +0.0400 +0.0080 | meas +0.2058 +0.0359 +0.0048 | blockvar pred 1.500 meas 2.720 (33)
+chi-4   var 0.992 | pred +0.2000 +0.0400 +0.0080 | meas +0.1938 +0.0288 +0.0189 | blockvar pred 1.500 meas 1.970 (33)
+chi8    var 1.005 | pred -0.2000 +0.0400 -0.0080 | meas -0.2023 +0.0321 -0.0121 | blockvar pred 0.667 meas 0.906 (33)
+chi-8   var 0.998 | pred -0.2000 +0.0400 -0.0080 | meas -0.2021 +0.0397 -0.0102 | blockvar pred 0.667 meas 0.789 (33)
+chi16+  var 1.004 | pred -0.0000-0.2000i -0.0400 -0.0000+0.0080i | meas -0.0002-0.2051i -0.0501 -0.0082+0.0096i | blockvar pred 0.923 meas 1.426 (33)
+chi16-  var 1.000 | pred +0.0000+0.2000i -0.0400 +0.0000-0.0080i | meas -0.0013+0.2056i -0.0451-0.0072i +0.0065-0.0085i | blockvar pred 0.923 meas 1.112 (33)
+p111    var 1.013 | pred +0.1733 +0.0400 +0.0069 | meas +0.1786 +0.0420 +0.0154 | blockvar pred 1.419 meas 3.267 (33)
+p101    var 0.999 | pred +0.1428 +0.0400 +0.0057 | meas +0.1394 +0.0363 +0.0100 | blockvar pred 1.333 meas 1.560 (33)
+p0110   var 1.005 | pred -0.2923 +0.0461 -0.0079 | meas -0.2926 +0.0475 +0.0013 | blockvar pred 0.548 meas 0.740 (33)
+
+## a=7, rows 300..14247
+D       var 1.005 | pred -0.1428 +0.0204 -0.0029 | meas -0.1538 +0.0343 -0.0265 | blockvar pred 0.750 meas 0.618 (27)
+s2      var 0.995 | pred +0.1428 +0.0204 +0.0029 | meas +0.1323 +0.0153 -0.0013 | blockvar pred 1.333 meas 1.493 (27)
+chi-4   var 1.005 | pred -0.1428 +0.0204 -0.0029 | meas -0.1538 +0.0343 -0.0265 | blockvar pred 0.750 meas 0.618 (27)
+chi8    var 0.997 | pred +0.1428 +0.0204 +0.0029 | meas +0.1325 +0.0158 -0.0010 | blockvar pred 1.333 meas 1.117 (27)
+chi-8   var 0.998 | pred -0.1428 +0.0204 -0.0029 | meas -0.1493 +0.0212 -0.0155 | blockvar pred 0.750 meas 0.882 (27)
+chi16+  var 0.994 | pred -0.1428 +0.0204 -0.0029 | meas -0.1516 +0.0183+0.0045i -0.0071+0.0051i | blockvar pred 0.750 meas 0.623 (27)
+chi16-  var 1.001 | pred +0.1428 +0.0204 +0.0029 | meas +0.1320+0.0017i +0.0192+0.0019i -0.0137+0.0010i | blockvar pred 1.333 meas 1.544 (27)
+p111    var 1.012 | pred +0.0476 +0.0204 +0.0010 | meas +0.0351 +0.0097 -0.0114 | blockvar pred 1.100 meas 1.504 (27)
+p101    var 1.009 | pred -0.0612 +0.0204 -0.0012 | meas -0.0830 +0.0328 -0.0067 | blockvar pred 0.885 meas 0.755 (27)
+p0110   var 1.015 | pred -0.0330 +0.0203 -0.0007 | meas -0.0388 +0.0173 +0.0010 | blockvar pred 0.936 meas 0.948 (27)
+
+## a=11, rows 300..11561
+D       var 0.986 | pred -0.0909 +0.0082 -0.0007 | meas -0.0861 -0.0005 -0.0097 | blockvar pred 0.833 meas 0.775 (22)
+s2      var 1.029 | pred +0.0909 +0.0082 +0.0007 | meas +0.1046 +0.0174 -0.0184 | blockvar pred 1.200 meas 1.469 (22)
+chi-4   var 0.986 | pred -0.0909 +0.0082 -0.0007 | meas -0.0861 -0.0005 -0.0097 | blockvar pred 0.833 meas 0.775 (22)
+chi8    var 1.010 | pred -0.0909 +0.0082 -0.0007 | meas -0.0926 +0.0113 -0.0093 | blockvar pred 0.833 meas 0.958 (22)
+chi-8   var 0.994 | pred +0.0909 +0.0082 +0.0007 | meas +0.0805 +0.0012 -0.0098 | blockvar pred 1.200 meas 1.061 (22)
+chi16+  var 1.013 | pred -0.0000-0.0909i -0.0082 -0.0000+0.0007i | meas +0.0036-0.0917i -0.0084-0.0064i -0.0125-0.0069i | blockvar pred 0.984 meas 0.998 (22)
+chi16-  var 1.001 | pred -0.0000-0.0909i -0.0082 -0.0000+0.0007i | meas -0.0016-0.0911i -0.0227+0.0010i -0.0077+0.0065i | blockvar pred 0.984 meas 0.782 (22)
+p111    var 1.014 | pred +0.0909 +0.0082 +0.0007 | meas +0.1084 +0.0098 -0.0126 | blockvar pred 1.200 meas 1.545 (22)
+p101    var 0.993 | pred -0.1169 +0.0082 -0.0009 | meas -0.1181 +0.0233 -0.0235 | blockvar pred 0.791 meas 0.592 (22)
+p0110   var 1.007 | pred +0.0769 +0.0095 -0.0002 | meas +0.0712 +0.0220 +0.0000 | blockvar pred 1.167 meas 1.182 (22)
+
+## a=13, rows 300..10808
+D       var 1.002 | pred +0.0769 +0.0059 +0.0004 | meas +0.0595 +0.0072 -0.0083 | blockvar pred 1.167 meas 1.509 (21)
+s2      var 1.019 | pred +0.0769 +0.0059 +0.0004 | meas +0.0807 -0.0022 +0.0068 | blockvar pred 1.167 meas 0.895 (21)
+chi-4   var 1.002 | pred +0.0769 +0.0059 +0.0004 | meas +0.0595 +0.0072 -0.0083 | blockvar pred 1.167 meas 1.509 (21)
+chi8    var 1.020 | pred -0.0769 +0.0059 -0.0004 | meas -0.0619 +0.0063 +0.0063 | blockvar pred 0.857 meas 0.987 (21)
+chi-8   var 1.008 | pred -0.0769 +0.0059 -0.0004 | meas -0.0829 -0.0053 -0.0000 | blockvar pred 0.857 meas 1.321 (21)
+chi16+  var 1.030 | pred -0.0000+0.0769i -0.0059 -0.0000 | meas +0.0149+0.0723i -0.0102+0.0010i +0.0028+0.0006i | blockvar pred 0.988 meas 1.054 (21)
+chi16-  var 1.001 | pred +0.0000-0.0769i -0.0059 +0.0000 | meas -0.0107-0.0766i -0.0104-0.0026i -0.0024 | blockvar pred 0.988 meas 1.299 (21)
+p111    var 0.991 | pred +0.0667 +0.0059 +0.0004 | meas +0.0714 -0.0030 +0.0181 | blockvar pred 1.143 meas 0.832 (21)
+p101    var 1.001 | pred +0.0549 +0.0059 +0.0003 | meas +0.0451 +0.0071 -0.0180 | blockvar pred 1.116 meas 1.385 (21)
+p0110   var 0.985 | pred -0.0769 +0.0068 -0.0006 | meas -0.0766 +0.0061 -0.0207 | blockvar pred 0.857 meas 0.895 (21)
