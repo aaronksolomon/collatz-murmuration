@@ -21,7 +21,7 @@
 
 ## A hypothesis about what the lines have in common
 
-Every open step concerns how powers of two bases interlock at the real place and at the two primes at once, over stretches of logarithmic length. The duality of item 3 is the first proved instance: the same triangles appear in the array of either base, and a bound for one is a bound for the other. **A hypothesis of the steward's.**
+Every open step concerns how powers of two bases interlock at the real place and at the two primes at once, over stretches of logarithmic length. The duality of item 3 is the first proved instance: the same triangles appear in the array of either base, and a bound for one is a bound for the other. **A hypothesis of the steward's.** Its sharpest form so far, for the seed 1 (computed by the steward on 2026-12-31, unread; [CLDC1/29](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-29-int.md)): the binary digit changes of the powers of 3 follow a fair-coin law to square-root accuracy (C72), with one exact correlation $(-1/3)^k$ between powers $k$ apart (C73); through 400,000 powers nothing departs from it.
 
 ## Open questions, for anyone; they are meant to compete
 

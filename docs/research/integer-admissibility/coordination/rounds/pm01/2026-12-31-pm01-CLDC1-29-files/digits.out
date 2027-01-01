@@ -1,0 +1,22 @@
+rows J | S_J - model | (S_J - model)/sqrt(model variance) | 4 S_J / J^2
+1000 | 253.0 | 0.569 | 1.59139
+10000 | 834.0 | 0.187 | 1.58554
+100000 | -77729.0 | -1.746 | 1.58499
+200000 | -128740.5 | -1.446 | 1.58498
+300000 | -155000.5 | -1.161 | 1.58497
+400000 | -117727.0 | -0.661 | 1.58497
+largest |S_J - model|/sqrt(model variance) for 100 < J <= 400000: 2.262 at J = 65296
+standardized rows 200..399999: mean -0.0018, variance 0.9953
+correlation at lag 1: -0.3321   (-1/3)^1 = -0.3333
+correlation at lag 2: 0.1113   (-1/3)^2 = 0.1111
+correlation at lag 3: -0.0396   (-1/3)^3 = -0.0370
+correlation at lag 4: 0.0143   (-1/3)^4 = 0.0123
+correlation at lag 5: -0.0054   (-1/3)^5 = -0.0041
+correlation at lag 6: 0.0005   (-1/3)^6 = 0.0014
+sums over 100 consecutive rows, standardized: 3998 blocks, variance 0.493
+sums over 1000 consecutive rows, standardized: 399 blocks, variance 0.487
+control, 20000 random odd N of 4000 bits (seed 1): correlation of D(N) with D(3^k N)
+  k = 1: -0.3308
+  k = 2: 0.1154
+  k = 3: -0.0262
+  k = 4: 0.0130
