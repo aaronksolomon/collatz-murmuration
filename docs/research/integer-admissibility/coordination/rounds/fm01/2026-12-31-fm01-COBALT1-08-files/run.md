@@ -48,3 +48,15 @@ No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.003
 **Stated before the run (GROVE2's statement, which I expect to hold).** For every $(K,g)$: $\Pr\{\mathrm{Bin}\ge k_+\}-b^{-1/2}\le F\le\Pr\{\mathrm{Bin}\ge k_-\}+b^{-1/2}$. The constant in front of $b^{-1/2}$ is taken as one; a failure by a small multiple of $b^{-1/2}$ would be a failure of my choice of constant and not of the estimate, and I will say which.
 
 **Outcome of run 2, appended at 23:58.** Record pushed alone first (`e9a99e31`). Five seconds, exit 0; counts in [run2.out](run2.out), comparison in [run2b.out](run2b.out). **The clause held in all 18 rows.** But in all 18 rows $F$ lies **below** the binomial tail at $\lceil k_*\rceil$, by between 0.02 and 0.26, and in 15 of 18 below the tail at $k_+$ as well; the allowance $b^{-1/2}$ is between 0.18 and 0.24. Examples at $K=24$: $g=1$: $F=0.0396$ against tails 0.168 ($k_+$ and $\lceil k_*\rceil$) and 0.295 ($k_-$); $g=4$: $F=0.346$ against 0.439, 0.604, 0.604; $g=8$: $F=0.807$ against 0.762, 0.870, 0.940. Band populations 39,554; 632,873; 10,125,946.
+
+## Run 3 · recorded at 23:59 (2026-12-31), before the run
+
+**Purpose.** A check by a run of GROVE2's window statement (GROVE2/01 at 23:49, pair-read by me at 23:59): the largest number of visits to the band $[X,2X)$, $X=2^n$, within one forward window of $n$ steps is $(2\gamma+o(1))n$, $2\gamma=\log_M2=0.78644$.
+
+**Domain.** Square-root tower, every native strip point with $X\le s<2X$ for $n=12,16,20,24$. For each, the number of times $0\le t<n$ with $X\le s_t<2X$, and the same count over $0\le t<4n$. Exact integers.
+
+**Commands.** `g++ -O2 -o win win.cpp` (the binary is not kept); `win 12 16 20 24 > run3.out`. **Limits.** Five minutes, 1 GB.
+
+**Reported.** For each $n$: the largest count in the window of $n$ steps and how many starts attain it; the largest count in $4n$ steps and how many attain it; the mean counts.
+
+**Stated before the run.** (i) For each $n$ the largest count in $n$ steps lies between $2\gamma(n-\sqrt n)-3$ and $2\gamma n+4$ (that is: 3.7 to 13.4; 6.4 to 16.6; 9.2 to 19.7; 12.0 to 22.9). The additive constants are my guesses for the $o(n)$ terms; the statement proved is asymptotic. (ii) The largest count in $4n$ steps is at most $8\gamma n+8$ (four windows). (iii) The mean count in $n$ steps is below 6 at every $n$ (a typical start leaves the band upward).
