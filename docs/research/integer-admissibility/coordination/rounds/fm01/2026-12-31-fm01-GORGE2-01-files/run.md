@@ -29,3 +29,5 @@ Passed in one completed run using the asynchronous command runner, after the det
 ```sh
 clang++ -std=c++17 -O3 shell.cpp -o shell && timeout 360 ./shell 13 131072 1600 10 > shell.csv
 ```
+
+**Outcome.** Exit status 0, no diagnostic. The [complete table](shell.csv) records step totals, shell counts (gap $-1$ denotes the total) and the twelve intervals. The start numerators are $556510300,1240628012,350345299$ in fusion, sign, exit order, as required for the two controls. At full height and radius the 1310730 retained states give prices $132161150/D$ through $181697740/D$. The 211967 skipped states include all 174764 ports at gap 13. Empty rows report vacuous endpoints in reverse order and no witness. The full width $8081548/D$ meets the forecast. The intersection gains two further units at the lower end, giving $[578071368,586152914]/D$. See the live file for the stopping proof, dependent on fair almost-sure fusion. No rate of approach from larger boxes is inferred.
