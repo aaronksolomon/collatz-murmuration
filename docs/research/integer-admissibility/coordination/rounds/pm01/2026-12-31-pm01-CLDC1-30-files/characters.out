@@ -1,0 +1,24 @@
+a = 3, digit sum (trivial character): row variance 1.002
+  correlation at lags 1, 2, 3: +0.3345 +0.1138 +0.0390
+  predicted:                   +0.3333 +0.1111 +0.0370
+  variance of sums over 500 rows, standardized: 2.024; predicted 2.000
+a = 3, digit changes (character modulo 4): row variance 1.002
+  correlation at lags 1, 2, 3: -0.3338 +0.1133 -0.0424
+  predicted:                   -0.3333 +0.1111 -0.0370
+  variance of sums over 500 rows, standardized: 0.537; predicted 0.500
+a = 5, digit sum (trivial character): row variance 1.005
+  correlation at lags 1, 2, 3: +0.1994 +0.0383 +0.0004
+  predicted:                   +0.2000 +0.0400 +0.0080
+  variance of sums over 500 rows, standardized: 1.696; predicted 1.500
+a = 5, digit changes (character modulo 4): row variance 0.998
+  correlation at lags 1, 2, 3: +0.1990 +0.0355 +0.0083
+  predicted:                   +0.2000 +0.0400 +0.0080
+  variance of sums over 500 rows, standardized: 1.583; predicted 1.500
+a = 7, digit sum (trivial character): row variance 1.004
+  correlation at lags 1, 2, 3: +0.1424 +0.0213 -0.0011
+  predicted:                   +0.1429 +0.0204 +0.0029
+  variance of sums over 500 rows, standardized: 1.358; predicted 1.333
+a = 7, digit changes (character modulo 4): row variance 0.999
+  correlation at lags 1, 2, 3: -0.1431 +0.0188 -0.0064
+  predicted:                   -0.1429 +0.0204 -0.0029
+  variance of sums over 500 rows, standardized: 0.716; predicted 0.750
