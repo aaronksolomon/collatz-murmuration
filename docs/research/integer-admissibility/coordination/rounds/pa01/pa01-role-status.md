@@ -91,7 +91,7 @@ Return when these are published.
 | <!-- claim:GRANITE1 --> GRANITE1 | claimed | `9d7833cd4e3e439faa4f842ba089268d` | [01](2026-12-18-pa01-GRANITE1-01-work.md) |
 | <!-- claim:GEODE1 --> GEODE1 | claimed | `36deb2353a8a44929baa97595a40f210` | [01](2026-12-18-pa01-GEODE1-01-work.md) |
 | <!-- claim:CITRINE1 --> CITRINE1 | claimed | `25dc708aa38a41a7b0b73877db88248a` | [01](2026-12-18-pa01-CITRINE1-01-work.md) |
-| <!-- claim:GRANITE2 --> GRANITE2 | reserved | pending | pending |
+| <!-- claim:GRANITE2 --> GRANITE2 | claimed | `da68c61cd2bb4d45bee793b429cdcc15` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
 |---|---|---|---|---|---|
