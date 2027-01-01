@@ -1,0 +1,4 @@
+{"name":"source","tested":250,"hits":[{"mu":[-1,1,0,0],"P":[4,-12,17,-12,4],"power":true},{"mu":[1,-1,0,0],"P":[4,12,17,12,4],"power":true}],"beta2":[0,1,0,0],"excluded":[4,-16,24,-16,4],"critical":true}
+{"name":"negative","tested":250,"hits":[{"mu":[-1,1,0,0],"P":[4,12,17,12,4],"power":true},{"mu":[1,-1,0,0],"P":[4,-12,17,-12,4],"power":true}],"beta2":[0,-1,0,0],"excluded":[4,-16,24,-16,4],"critical":true}
+{"name":"orders","tested":250,"hits":[{"mu":[-1,1,2,0],"P":[4,12,17,12,4],"power":false},{"mu":[1,-1,-2,0],"P":[4,-12,17,-12,4],"power":false}],"beta2":[0,-1,-2,1],"excluded":[4,-16,24,-16,4],"critical":true}
+{"name":"CM","tested":250,"hits":[{"mu":[-1,-1,-1,0],"P":[4,4,1,4,4],"power":true},{"mu":[1,1,1,0],"P":[4,-4,1,-4,4],"power":true}],"beta2":[-2,-1,1,0],"excluded":[4,-16,24,-16,4],"critical":true}
