@@ -1,0 +1,19 @@
+K 16 g 1 b 17 k*  5.898 | F 0.0681 | tail at k+ 0.2053, at ceil k* 0.3779, at k- 0.3779 | b^-1/2 0.243 | inside True | band 39554 passing 2695
+K 16 g 2 b 18 k*  5.505 | F 0.1987 | tail at k+ 0.2558, at ceil k* 0.4390, at k- 0.6430 | b^-1/2 0.236 | inside True | band 39554 passing 7861
+K 16 g 3 b 19 k*  5.112 | F 0.3557 | tail at k+ 0.4987, at ceil k* 0.4987, at k- 0.6945 | b^-1/2 0.229 | inside True | band 39554 passing 14071
+K 16 g 4 b 20 k*  4.719 | F 0.5093 | tail at k+ 0.5561, at ceil k* 0.7407, at k- 0.8800 | b^-1/2 0.224 | inside True | band 39554 passing 20144
+K 16 g 6 b 22 k*  3.932 | F 0.7776 | tail at k+ 0.8171, at ceil k* 0.9223, at k- 0.9223 | b^-1/2 0.213 | inside True | band 39554 passing 30757
+K 16 g 8 b 24 k*  3.146 | F 0.9304 | tail at k+ 0.9507, at ceil k* 0.9507, at k- 0.9858 | b^-1/2 0.204 | inside True | band 39554 passing 36800
+K 20 g 1 b 21 k*  7.471 | F 0.0524 | tail at k+ 0.1312, at ceil k* 0.2529, at k- 0.4209 | b^-1/2 0.218 | inside True | band 632873 passing 33194
+K 20 g 2 b 22 k*  7.078 | F 0.1525 | tail at k+ 0.3021, at ceil k* 0.3021, at k- 0.4763 | b^-1/2 0.213 | inside True | band 632873 passing 96488
+K 20 g 3 b 23 k*  6.685 | F 0.2795 | tail at k+ 0.3531, at ceil k* 0.5302, at k- 0.7063 | b^-1/2 0.209 | inside True | band 632873 passing 176890
+K 20 g 4 b 24 k*  6.292 | F 0.4279 | tail at k+ 0.4050, at ceil k* 0.5818, at k- 0.7478 | b^-1/2 0.204 | inside True | band 632873 passing 270836
+K 20 g 6 b 26 k*  5.505 | F 0.6877 | tail at k+ 0.6756, at ceil k* 0.8176, at k- 0.9155 | b^-1/2 0.196 | inside True | band 632873 passing 435200
+K 20 g 8 b 28 k*  4.719 | F 0.8658 | tail at k+ 0.8711, at ceil k* 0.9443, at k- 0.9811 | b^-1/2 0.189 | inside True | band 632873 passing 547919
+K 24 g 1 b 25 k*  9.044 | F 0.0396 | tail at k+ 0.1684, at ceil k* 0.1684, at k- 0.2950 | b^-1/2 0.200 | inside True | band 10125946 passing 401318
+K 24 g 2 b 26 k*  8.651 | F 0.1205 | tail at k+ 0.2055, at ceil k* 0.3424, at k- 0.5076 | b^-1/2 0.196 | inside True | band 10125946 passing 1219865
+K 24 g 3 b 27 k*  8.258 | F 0.2294 | tail at k+ 0.2456, at ceil k* 0.3908, at k- 0.5568 | b^-1/2 0.192 | inside True | band 10125946 passing 2322446
+K 24 g 4 b 28 k*  7.864 | F 0.3460 | tail at k+ 0.4394, at ceil k* 0.6038, at k- 0.6038 | b^-1/2 0.189 | inside True | band 10125946 passing 3503917
+K 24 g 6 b 30 k*  7.078 | F 0.6041 | tail at k+ 0.6894, at ceil k* 0.6894, at k- 0.8193 | b^-1/2 0.183 | inside True | band 10125946 passing 6117448
+K 24 g 8 b 32 k*  6.292 | F 0.8067 | tail at k+ 0.7622, at ceil k* 0.8696, at k- 0.9395 | b^-1/2 0.177 | inside True | band 10125946 passing 8168700
+clause holds for every row: True
