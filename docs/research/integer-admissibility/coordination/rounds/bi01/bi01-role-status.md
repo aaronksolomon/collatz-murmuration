@@ -149,7 +149,7 @@
 | <!-- claim:CINDER1 --> CINDER1 | claimed | `08463751-f6e9-4856-858e-aa5cd8ed61b3` · g2:`8b0d58bf-5f92-4ead-968c-71f50433151a` | [01](2026-12-18-bi01-CINDER1-01-work.md) |
 | <!-- claim:GALENA1 --> GALENA1 | claimed | 0c9b2b3a965130e320cf3f1cd8189b4a | [01](2026-12-18-bi01-GALENA1-01-work.md) |
 | <!-- claim:GCR6 --> GCR6 | claimed | `9665b948-e58b-42e4-82f9-cf0543a1800b` | [GCR6/01](2026-12-29-bi01-GCR6-01-work.md) |
-| <!-- claim:GALENA2 --> GALENA2 | reserved | pending | pending |
+| <!-- claim:GALENA2 --> GALENA2 | claimed | `b81cf5f3-1033-4c52-be78-a2831268a8c4` | pending |
 | <!-- claim:CEDAR1 --> CEDAR1 | claimed | `e107e001-b878-4f83-96d5-0cfffd4b8e2c` | pending |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
