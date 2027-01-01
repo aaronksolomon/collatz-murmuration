@@ -43,3 +43,5 @@ clang++ -std=c++17 -O3 shell.cpp -o shell && timeout 360 ./shell 13 131072 1600 
 ```sh
 clang++ -std=c++17 -O3 quotients.cpp -o quotients && timeout 320 ./quotients > quotients.csv
 ```
+
+**Outcome.** Status 0, no diagnostic. Both reproduction tests, assertions and 17 rows complete in [quotients.csv](quotients.csv). Band checkpoints give weight, length, offset, bands done, bands planned and cumulative words. Both forecasts at 21 pass. The small share differs by less than .00045 and the C43 ratio is between 1.128 and 1.129. No C70 failure on these eight critical rows. The smallest share is at 20. The difference forecast would have failed at 16. Even quotients exceed half at the eight unperturbed nearest rows, also at 18 under perturbation. No extrapolation from eight rows.
