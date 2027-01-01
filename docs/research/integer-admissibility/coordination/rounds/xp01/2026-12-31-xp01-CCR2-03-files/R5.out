@@ -1,0 +1,65 @@
+partA G3 middle-half corr lags1-6 +0.0252 -0.0132 -0.0058 -0.0034 +0.0180 -0.0011
+partA ternary digit-sum corr lags1-6 +0.4781 +0.1944 +0.0590 +0.0154 +0.0267 +0.0230
+partA predicted digit-sum 2^-k +0.5000 +0.2500 +0.1250 +0.0625 +0.0312 +0.0156
+partA G3 mean +1.018 var 171.27 rows 2000
+partB 12 halves=2 mean=12.50 (B=12) var=0.25 (B/2=6.0) min_partner=12 binom_pred_min=10 window_min=13 ratio=1.083
+partB 13 no poor half
+partB 14 no poor half
+partB 15 no poor half
+partB 16 no poor half
+partB 17 no poor half
+partB 18 no poor half
+partB 19 no poor half
+partB 20 no poor half
+partB 21 no poor half
+partB 22 no poor half
+partB 23 no poor half
+partB 24 halves=10 mean=21.30 (B=24) var=2.01 (B/2=12.0) min_partner=19 binom_pred_min=18 window_min=21 ratio=0.875
+partB 25 halves=16 mean=25.31 (B=25) var=11.34 (B/2=12.5) min_partner=20 binom_pred_min=18 window_min=23 ratio=0.920
+partB 26 halves=2 mean=25.50 (B=26) var=6.25 (B/2=13.0) min_partner=23 binom_pred_min=24 window_min=26 ratio=1.000
+partB 27 no poor half
+partB 28 halves=12 mean=30.92 (B=28) var=2.58 (B/2=14.0) min_partner=29 binom_pred_min=22 window_min=32 ratio=1.143
+partB 29 no poor half
+partB 30 halves=8 mean=32.75 (B=30) var=11.44 (B/2=15.0) min_partner=28 binom_pred_min=24 window_min=31 ratio=1.033
+partB 31 no poor half
+partB 32 halves=14 mean=33.14 (B=32) var=11.41 (B/2=16.0) min_partner=26 binom_pred_min=25 window_min=29 ratio=0.906
+partB 33 halves=22 mean=33.45 (B=33) var=5.16 (B/2=16.5) min_partner=28 binom_pred_min=25 window_min=32 ratio=0.970
+partB 34 halves=12 mean=33.17 (B=34) var=9.97 (B/2=17.0) min_partner=29 binom_pred_min=27 window_min=33 ratio=0.971
+partB 35 halves=26 mean=38.31 (B=35) var=9.98 (B/2=17.5) min_partner=32 binom_pred_min=26 window_min=36 ratio=1.029
+partB 36 halves=28 mean=36.29 (B=36) var=20.06 (B/2=18.0) min_partner=28 binom_pred_min=27 window_min=32 ratio=0.889
+partB 37 halves=26 mean=37.62 (B=37) var=7.85 (B/2=18.5) min_partner=33 binom_pred_min=28 window_min=37 ratio=1.000
+partB 38 halves=16 mean=38.31 (B=38) var=5.09 (B/2=19.0) min_partner=34 binom_pred_min=30 window_min=38 ratio=1.000
+partB 39 halves=10 mean=36.60 (B=39) var=29.44 (B/2=19.5) min_partner=27 binom_pred_min=32 window_min=31 ratio=0.795
+partB 40 halves=14 mean=41.36 (B=40) var=16.23 (B/2=20.0) min_partner=34 binom_pred_min=32 window_min=38 ratio=0.950
+partB 41 halves=80 mean=41.16 (B=41) var=27.26 (B/2=20.5) min_partner=30 binom_pred_min=30 window_min=35 ratio=0.854
+partB 42 halves=100 mean=42.49 (B=42) var=22.75 (B/2=21.0) min_partner=31 binom_pred_min=30 window_min=36 ratio=0.857
+partB 43 halves=142 mean=43.20 (B=43) var=25.74 (B/2=21.5) min_partner=30 binom_pred_min=31 window_min=35 ratio=0.814
+partB 44 halves=88 mean=41.91 (B=44) var=16.08 (B/2=22.0) min_partner=33 binom_pred_min=32 window_min=38 ratio=0.864
+partB 45 halves=64 mean=45.38 (B=45) var=24.45 (B/2=22.5) min_partner=36 binom_pred_min=34 window_min=41 ratio=0.911
+partB 46 halves=72 mean=46.61 (B=46) var=17.96 (B/2=23.0) min_partner=38 binom_pred_min=34 window_min=43 ratio=0.935
+partB 47 halves=68 mean=44.31 (B=47) var=15.10 (B/2=23.5) min_partner=35 binom_pred_min=35 window_min=40 ratio=0.851
+partB 48 halves=26 mean=48.69 (B=48) var=24.75 (B/2=24.0) min_partner=42 binom_pred_min=38 window_min=47 ratio=0.979
+partB 49 halves=602 mean=49.50 (B=49) var=23.29 (B/2=24.5) min_partner=38 binom_pred_min=34 window_min=44 ratio=0.898
+partB 50 halves=446 mean=49.99 (B=50) var=24.43 (B/2=25.0) min_partner=37 binom_pred_min=35 window_min=43 ratio=0.860
+partB 51 halves=370 mean=50.49 (B=51) var=27.94 (B/2=25.5) min_partner=38 binom_pred_min=36 window_min=44 ratio=0.863
+partB 52 halves=284 mean=52.55 (B=52) var=25.94 (B/2=26.0) min_partner=39 binom_pred_min=37 window_min=45 ratio=0.865
+partB 53 halves=322 mean=52.59 (B=53) var=31.06 (B/2=26.5) min_partner=37 binom_pred_min=38 window_min=43 ratio=0.811
+partB 54 halves=288 mean=54.16 (B=54) var=21.63 (B/2=27.0) min_partner=43 binom_pred_min=39 window_min=49 ratio=0.907
+partB 55 halves=206 mean=55.59 (B=55) var=30.98 (B/2=27.5) min_partner=42 binom_pred_min=40 window_min=48 ratio=0.873
+partB 56 halves=174 mean=56.63 (B=56) var=20.16 (B/2=28.0) min_partner=48 binom_pred_min=41 window_min=54 ratio=0.964
+partB 57 halves=1906 mean=56.82 (B=57) var=26.31 (B/2=28.5) min_partner=42 binom_pred_min=39 window_min=49 ratio=0.860
+partB 58 halves=2058 mean=58.70 (B=58) var=25.13 (B/2=29.0) min_partner=43 binom_pred_min=39 window_min=50 ratio=0.862
+partB 59 halves=1690 mean=58.72 (B=59) var=29.41 (B/2=29.5) min_partner=44 binom_pred_min=40 window_min=51 ratio=0.864
+partB 60 halves=1208 mean=60.01 (B=60) var=26.04 (B/2=30.0) min_partner=44 binom_pred_min=42 window_min=51 ratio=0.850
+partB 61 halves=1062 mean=61.04 (B=61) var=36.28 (B/2=30.5) min_partner=44 binom_pred_min=43 window_min=51 ratio=0.836
+partB 62 halves=924 mean=61.62 (B=62) var=32.87 (B/2=31.0) min_partner=42 binom_pred_min=44 window_min=49 ratio=0.790
+partB 63 halves=830 mean=63.07 (B=63) var=27.37 (B/2=31.5) min_partner=48 binom_pred_min=45 window_min=55 ratio=0.873
+partB 64 halves=676 mean=63.53 (B=64) var=30.44 (B/2=32.0) min_partner=48 binom_pred_min=46 window_min=55 ratio=0.859
+partB 65 halves=8812 mean=65.14 (B=65) var=33.48 (B/2=32.5) min_partner=45 binom_pred_min=43 window_min=53 ratio=0.815
+partB 66 halves=7262 mean=65.88 (B=66) var=32.69 (B/2=33.0) min_partner=45 binom_pred_min=44 window_min=53 ratio=0.803
+partB 67 halves=6240 mean=67.22 (B=67) var=35.61 (B/2=33.5) min_partner=48 binom_pred_min=45 window_min=56 ratio=0.836
+partB 68 halves=5478 mean=67.98 (B=68) var=34.55 (B/2=34.0) min_partner=50 binom_pred_min=46 window_min=58 ratio=0.853
+partB 69 halves=4272 mean=69.06 (B=69) var=36.34 (B/2=34.5) min_partner=48 binom_pred_min=48 window_min=56 ratio=0.812
+partB 70 halves=3890 mean=70.14 (B=70) var=34.10 (B/2=35.0) min_partner=49 binom_pred_min=49 window_min=57 ratio=0.814
+partB 71 halves=3104 mean=71.35 (B=71) var=38.65 (B/2=35.5) min_partner=52 binom_pred_min=50 window_min=60 ratio=0.845
+partB 72 halves=2622 mean=71.83 (B=72) var=32.90 (B/2=36.0) min_partner=55 binom_pred_min=51 window_min=63 ratio=0.875

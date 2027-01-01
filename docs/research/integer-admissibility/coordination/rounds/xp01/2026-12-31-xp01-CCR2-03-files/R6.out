@@ -1,0 +1,8 @@
+72 A~1.34e+03 pred window min 59 ratio 0.819 2B/3=48.0
+100 A~6.97e+05 pred window min 77 ratio 0.770 2B/3=66.7
+150 A~2.32e+09 pred window min 114 ratio 0.760 2B/3=100.0
+200 A~8.22e+12 pred window min 150 ratio 0.750 2B/3=133.3
+300 A~1.7e+21 pred window min 220 ratio 0.733 2B/3=200.0
+500 A~5.58e+36 pred window min 362 ratio 0.724 2B/3=333.3
+1000 A~1.18e+75 pred window min 717 ratio 0.717 2B/3=666.7
+log2A/B -> 0.2595 alpha 0.2912 asymptotic ratio 2alpha+1/8 = 0.7073
