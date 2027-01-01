@@ -10,3 +10,9 @@
 **Launch amendment before calculation.** The detached screen command returned with no session, log or output. A separate trivial shell marker also failed to start under screen. No depths ran. Use the connected execution service’s persistent job with streamed progress instead, command `/bin/zsh run.zsh`, monitoring the same log and CSV. No source, domain, prediction, discard or limit change.
 
 **Second launch amendment before calculation.** The shell rejected its data segment limit before Python started. Zero rows. Run the same Python command directly under the service, CPU limit and alarm 120 seconds. Use `ulimit -t 120` followed by `/usr/bin/time -l python3 -u compare.py`, logging to `working_data/progress2.log`. Verify peak resident memory against 512 MiB on completion. The hard bound on list lengths is unchanged, at most 65534 current candidates plus a previous row and an odd sublist, with at most 80-bit seed representatives. No increase in permitted memory or scope. Retain the shell file above as the failed launch record.
+
+## Outcome 1 · 2026-12-31, 23:53 Pacific
+
+The third launch reached the Python completion marker after 8.76 seconds wall time. All 400 rows are in [counts.csv](counts.csv), 655034 lifts over 5 populations through depth 80, no cap or validation failure. The source is unchanged. **Timing wrapper failed after completion** when querying system clock information. Its exit code was 1. Peak RSS on that launch is unavailable. The largest retained list was 12516 and all source counters were within bounds. The local diagnostic logs add no mathematical data.
+
+At depth 80 the counts are 2, 4, 12516, 144 and 196 in the stated order. The changed-constant counts at 16 and 32 are 182 and 1452. Both quadratic signs have 4 at depth 3. All prior predictions passed by row inspection. The envelope $2r^2$ for shortcut 5 with minus 1 is **post hoc** and held on the 80 saved rows. Nothing here tests a claim beyond these finite depths.
