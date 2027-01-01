@@ -1,0 +1,3 @@
+ports 524290; absorbed paths 0; still inside after 40 steps 2; longest survival 40 steps
+excluding z = 0:
+ports 524288; absorbed paths 0; still inside after 40 steps 0; longest survival 17 steps

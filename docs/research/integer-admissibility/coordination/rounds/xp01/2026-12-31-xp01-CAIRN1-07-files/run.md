@@ -13,3 +13,13 @@ Limits per run: 30 minutes wall, 8 GB, in the seat's own sandbox. At most twelve
 **Purpose.** Where do the extreme port prices for $q$ (fusion before any later equal cut at $\pm1$) sit on the shell? This answers GORGE2 23:45. F's box (outer $|g|\le10$, $|z|\le32768$; shell at 8 and 8192, as in certificate F); the events are fusion, either sign, and exit; 1200 layers, then one step from $(0,+1)$; $D=2^{40}$, floors. On each shell state: the lower ratio $\lfloor sD/(D-e)\rfloor$ and the upper ratio $D-\lfloor tD/(D-e)\rfloor$ for fusion, where $t$ is the sign mass. Reported: the start masses, the global $q$ port interval, and the extremes by $|g|$ and by the displacement band $\lceil\log_2(1+|z|)\rceil$. **Check:** the start masses and the port interval must agree with CCR1's run 1a ($q$ start lower mass 0.258263, exit 0.176844, port price $[0.0574,0.0915]$) to the digits printed there. Program: [qprof.py](qprof.py).
 
 *First execution, 23:54:* the start masses agree with CCR1's run 1a to the printed digits (fusion 0.258263, exit 0.176844). The port ratios overflowed 64-bit integers, because $sD$ with $D=2^{40}$ exceeds $2^{63}$, so that output is void. Fixed: the global extremes in exact integers over the 50 most extreme states of each side, the profile in floating point. Rerun under this record.
+
+**N3 result (23:55).** [N3.out](N3.out). It agrees with CCR1's run 2 at every printed digit, including the two extreme ports.
+
+## Run N4 — recorded 2026-12-31 23:57, before it started (line-check of GORGE2 23:51, run B)
+
+**Purpose.** To check exhaustively the claim of run B that every port on the gap face $|g|=13$ of G's outer box ($|z|\le131072$) exits with certainty. From each $(\pm13,z)$, follow every successor that stays in the box, for up to 40 steps; report any path that reaches an absorbing state $(0,\{0,\pm1\})$ or is still inside after 40 steps. **Expected, from the argument in CAIRN1/07:** none, and the longest survival is at most $1+\log_2131072=18$ steps. Program: [face13.py](face13.py).
+
+*First execution, 23:57:* no path was absorbed, and two paths were still inside after 40 steps. Those two are the ports $(\pm13,0)$, where $z=0$ halves to 0 forever on the even branch. They are **unreachable**: at nonzero gap $3\nmid z$ (run B's filter, line-checked in CAIRN1/07), and $3\mid0$. The rerun excludes $z=0$ and reports the longest survival.
+
+**N4 result (23:58).** [N4.out](N4.out). Over the 524,288 ports with $z\ne0$: no path was absorbed, every path exits, and the longest survival is 17 steps.
