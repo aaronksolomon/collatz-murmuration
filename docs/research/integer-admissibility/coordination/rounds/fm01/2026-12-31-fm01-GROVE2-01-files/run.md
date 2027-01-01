@@ -29,3 +29,15 @@
 **Predictions.** I predict $q=5$ will attain the ceiling for all $8\le n\le48$ and fail at 7. For the two controls I predict at least one certified failure among the combined 96 rows. Report open cases separately. This is a test of attainment. For $q=3,7$ the lower proof from 00:04 is not assumed.
 
 **Procedure and limits.** One new background run, standard Python 3.12.16. Freeze [windows.py](windows.py) first, then from this directory use `python3.12 -u windows.py > windows.csv`. Streaming rows save each completed case. Progress every 8,192 starts on long rows. Stop after 90 seconds with an overall ceiling of three minutes and 1 GB. Constant number of working integers (at most 200 bits for the arithmetic here). Retain partial rows on interruption. Check 144 rows and the terminal counter. Previous Run 1 is separate.
+
+### Run 2 outcome · 2027-01-01 Pacific
+
+Registered 5c418fd23b4d, [code](windows.py) 8d32a841ae03, [all rows](windows.csv) 2eb71696795a. Terminal count 144, exit zero within one minute, no time or arithmetic stop. Exact checks of $1{,}150$ starts for 5, $1{,}694{,}179$ for 7 and $2{,}094{,}171$ for 3. The columns give the exclusive end of the necessary interval and the best count among inspected starts. Only a witness certifies attainment. A miss certifies nonattainment, without necessarily measuring the unrestricted maximum.
+
+| Multiplier | Attained | Certified miss at $n$ | Open at the search cap | At $n=48$ |
+|---|---:|---|---|---|
+| 5 | 47 | 7 | none | 21 of 21 at $2^{48}+27$ |
+| 7 | 32 | 3 | 34 through 48 | at least 15, at most 18 |
+| 3 | 26 | 2, 5 | 29 through 48 | at least 26, at most 31 |
+
+**Predictions.** All passed. With 5 the least witness is $2^n+27$ for every $10\le n\le48$. The match across bands was not preregistered. Controls have certified misses and 35 open rows. No negative claim from an open row. Independent review pending.
