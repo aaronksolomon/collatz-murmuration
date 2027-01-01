@@ -1,0 +1,4 @@
+gamma=0.393220 h=0.966846 r=0.292893 A=1.44270 B=1.65365 lambda=0.13578 nu=0.14622 C=3.11588
+C in units of log2 X: 2.1598; (1/h) log2 X vs C: 1.0343; 1+nu=1.1462
+forward increment: mean 0.09411, variance 0.19420, Gaussian return rate mu^2/(2 var) = 0.02280 per step
+D(gamma||1/2) = 0.02298 nats per step = (1-h) ln 2 = 0.02298
