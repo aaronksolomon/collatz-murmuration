@@ -69,3 +69,13 @@ No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.003
 | 16 | 39,554 | 13 (9) | 12.58 | 34 (1) | 4.05 | 6.27 |
 | 20 | 632,873 | 16 (14) | 15.73 | 41 (4) | 4.43 | 6.55 |
 | 24 | 10,125,946 | 20 (2) | 18.87 | 52 (1) | 4.77 | 6.69 |
+
+## Run 4 · recorded at 00:02 (2027-01-01), before the run
+
+**Purpose.** The nearest control for run 3, on the integers: the same count for the shortcut $5x+1$ map ($x\mapsto x/2$ or $(5x+1)/2$). GROVE2's argument transfers word for word: $\log_5(x_t/X)$ rotates by $-\log_52$ at every step, the band is an arc of length $\log_52=0.43068$, and each word of length $n$ has exactly one start in $[2^n,2^{n+1})$.
+
+**Domain.** Every integer $2^n\le x<2^{n+1}$, $n=12,16,20,24$. Visits to $[2^n,2^{n+1})$ at times $0\le t<n$ and $0\le t<4n$. Exact 128-bit integers; a value above $2^{100}$ stops the count for that start (it cannot return within the horizon) and is reported.
+
+**Commands.** `g++ -O2 -o win5 win5.cpp` (the binary is not kept); `win5 12 16 20 24 > run4.out`. **Limits.** Five minutes, 1 GB.
+
+**Stated before the run.** (i) For each $n$ the largest count in $n$ steps lies between $n\log_52-2$ and $n\log_52+2$ (that is: 5.17 for $n=12$, 6.89, 8.61, 10.34, each $\pm2$). (ii) The largest count in $4n$ steps is at most $4n\log_52+4$. (iii) The ratio of the largest count to $n$ is smaller than in the tower at every $n$ (tower: 0.83, 0.81, 0.80, 0.83).
