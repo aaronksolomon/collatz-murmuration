@@ -37,3 +37,9 @@ At depth 80 the counts are 2, 4, 12516, 144 and 196 in the stated order. The cha
 ## Outcome 3 · 2026-12-31, 23:56 Pacific
 
 **Completed, exit 0, criterion reached.** Peak RSS 12795904 bytes. [225 rows](odd.csv) with 200475 odd candidates. All 160 shared rows agree. At depth 224 there were 100238 matches versus 100352. At 225 there are 1044 odd matches and thus 101282 total versus 101250. First violation by 32. **J is withdrawn.** No depth beyond 225 was run. A second method will check the violating row.
+
+## Run 4 · Preregistration, 2026-12-31 Pacific
+
+Independent validation of the integer pair $3x+1$ against $5x-1$ at all depths 1 to 225, no extension. [words.py](words.py) at `c2a35daa46ad`, CPython 3.9.6. Enumerate common words by lifting their two inverse input sums. The next digit toggles the same new bit in each input, so either both children survive or neither does. Every discarded branch disagrees on an earlier bit. **Prediction** — reproduce [odd.csv](odd.csv) at every depth for total, odd count and least and greatest odd representatives, including 101282 matches at depth 225. A difference or a row above 120000 survivors stops the check for audit. No discarded rows, no inference from partial agreement. Each checkpoint saves depth, candidate words, common words, odd count and slack.
+
+Fourth of eight, same service. `ulimit -t 120 && python3 -u words.py >working_data/words.log 2>&1`, `tail working_data/words.log` for status. Time limits 120 seconds CPU and wall, peak RSS check against 512 MiB with at most 240000 lifts per row. Preserve the streamed file `working_data/words.csv` as `words.csv`. The transient local log adds no data.
