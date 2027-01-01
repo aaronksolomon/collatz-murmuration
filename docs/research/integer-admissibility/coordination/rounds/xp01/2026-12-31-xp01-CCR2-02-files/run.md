@@ -81,3 +81,21 @@ Reading of GALENA1/08 (bi01) on C52; this record holds the exact checks. Limits 
 **Prediction.** No violation: each depth's least window count is above $B/4$. This is the authors' conjecture C52, extended; not a claim of mine.
 
 **Stop rule.** A failed validation voids the run's targets. A violation would be reported with its start and rechecked by direct doubling.
+
+### Run R3 · outcome, appended 19:22
+
+19:12:05 to 19:19:16, exit 0, wall time 431 s, within the memory cap. The largest resident size sampled was about 3.5 GB. Output: [R3.out](R3.out).
+- **Validation passed.**
+  - The direct minima for $B=3,\dots,14$ equal the ledger.
+  - The sets equal direct enumeration at budget 4 ($B=3$–12) and at budget 9 ($B=9$–12: 3942, 8107, 15372 and 27404), which exercises the pivot path.
+  - The line at 72 equals R2's.
+- **Extension, one program.** No violation at $B=73,\dots,76$:
+
+| $B$ | candidates | least window count | violations | least witness |
+|---|---:|---:|---:|---|
+| 73 | 17545 | 60 | 0 | 60177582119115851455561442916618026 |
+| 74 | 14539 | 61 | 0 | 1510646189123322066237876445 |
+| 75 | 12587 | 60 | 0 | 74251264857021066424083181560233 |
+| 76 | 10660 | 60 | 0 | 1739415500015637610979271608369 |
+
+C52 requires 19 at each of these depths.
