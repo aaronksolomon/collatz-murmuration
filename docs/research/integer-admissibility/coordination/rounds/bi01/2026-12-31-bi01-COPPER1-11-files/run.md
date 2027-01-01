@@ -98,3 +98,9 @@ The mean of $T$ is exactly half the cells at every $j$. No seed has $T\le\text{c
 Correlations between different $m$ prime to 3 in the same row: all ten below $0.025$ in modulus. Correlation of $w_3(t)$ with $w_1(t+1)$: $0.99984$. **2a, 2b, 2c, 2d hold.** No wave at these five $m$ is louder than random on this path.
 
 **Run 4** (seconds, after commit `65613fa`; output [run4.out](run4.out); program unchanged). For all 23 seeds and $j=64,128,256$: $\lvert T-\text{formula}\rvert$ per row is at most $0.77$, $0.95$, $1.09$. Shares of the cells at $j=256$: $\pm1$: $0.2573$; $5$: $0.2610$; $1/9$: $0.2595$; $\pm1/5$: $0.5024$; $\pm1/7$: $0.5814$; $3/7$: $0.5806$; $1/21$: $0.5805$; $1/11$: $0.5478$; $1/13$: $0.5007$; $\pm1/17$: $0.5004$; $\pm1/31$: $0.5165$; $1/43$: $0.5110$; $1/73$: $0.4721$; $1/85$: $0.5001$; $1/127$: $0.5034$; $1/341$: $0.4940$; $1/1023$: $0.4920$; $1/8191$: $0.4874$. **4a holds. 4b holds** except that $\pm1/5$ at $j=64$ is $1.4$ per cent above one half. **4c holds.** Unforeseen: $1/73$ has mean share $0.444$ above the line.
+
+**Run 5** (about one minute, after commit `979e42b`; output [run5.out](run5.out); program unchanged).
+
+Part A, odd $j=9,\dots,31$, exhaustive: the least $T$ equals $\min(T(1),T(-1))$ at every $j$ ($16,28,35,43,54,68,81,91,108,135,151,171$), attained at $\pm1$ only (two seeds when $T(1)=T(-1)$, one otherwise). The greatest $T$ ($29,46,63,82,103,137,166,194,224,275,310,349$) is at a seed with $7N\equiv\pm1$ at $j=9,11,15,17,21,23,25,27,29,31$, with $7N\equiv3$ at $j=19$, and with $7N\equiv-13$ at $j=13$. **5a holds. 5b holds** (its range begins at 15).
+
+Part B, annealing: $j=48$: least found 387 at $N=-1$ ($T(1)=388$, $T(-1)=387$); greatest found 848 at $N=-1/7$ ($T(1/7)=847$, $T(-1/7)=848$, $T(\pm3/7)=839,838$). $j=64$: least found 669 at $N=-1$ ($670$, $669$); greatest found 1501 at $N=-1/7$ ($1500$, $1501$, $1488$, $1487$). **5c holds,** and the search reached the named seeds themselves in all four cases.

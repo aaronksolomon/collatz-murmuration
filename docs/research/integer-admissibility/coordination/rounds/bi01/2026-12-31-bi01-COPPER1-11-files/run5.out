@@ -1,0 +1,16 @@
+A: j= 9 D= 6 | least T 16 at N=1 (2 seeds) | T(1)=16 T(-1)=16 | greatest T 29 at N=49 (2 seeds) | T(1/7)=29 T(-1/7)=29 T(3/7)=26 T(-3/7)=26 | 7*argmax mod 2^j = 1ff
+A: j=11 D= 8 | least T 28 at N=1 (2 seeds) | T(1)=28 T(-1)=28 | greatest T 46 at N=249 (2 seeds) | T(1/7)=46 T(-1/7)=46 T(3/7)=44 T(-3/7)=44 | 7*argmax mod 2^j = 7ff
+A: j=13 D= 9 | least T 35 at N=1fff (1 seeds) | T(1)=36 T(-1)=35 | greatest T 63 at N=db5 (2 seeds) | T(1/7)=61 T(-1/7)=62 T(3/7)=62 T(-3/7)=61 | 7*argmax mod 2^j = 1ff3
+A: j=15 D=10 | least T 43 at N=1 (2 seeds) | T(1)=43 T(-1)=43 | greatest T 82 at N=1249 (2 seeds) | T(1/7)=82 T(-1/7)=82 T(3/7)=80 T(-3/7)=80 | 7*argmax mod 2^j = 7fff
+A: j=17 D=11 | least T 54 at N=1ffff (1 seeds) | T(1)=55 T(-1)=54 | greatest T 103 at N=9249 (2 seeds) | T(1/7)=102 T(-1/7)=103 T(3/7)=100 T(-3/7)=99 | 7*argmax mod 2^j = 1ffff
+A: j=19 D=13 | least T 68 at N=7ffff (1 seeds) | T(1)=69 T(-1)=68 | greatest T 137 at N=24925 (2 seeds) | T(1/7)=136 T(-1/7)=137 T(3/7)=137 T(-3/7)=136 | 7*argmax mod 2^j = 3
+A: j=21 D=14 | least T 81 at N=1 (2 seeds) | T(1)=81 T(-1)=81 | greatest T 166 at N=49249 (2 seeds) | T(1/7)=166 T(-1/7)=166 T(3/7)=161 T(-3/7)=161 | 7*argmax mod 2^j = 1fffff
+A: j=23 D=15 | least T 91 at N=7fffff (1 seeds) | T(1)=92 T(-1)=91 | greatest T 194 at N=249249 (1 seeds) | T(1/7)=193 T(-1/7)=194 T(3/7)=189 T(-3/7)=188 | 7*argmax mod 2^j = 7fffff
+A: j=25 D=16 | least T 108 at N=1 (2 seeds) | T(1)=108 T(-1)=108 | greatest T 224 at N=db6db7 (2 seeds) | T(1/7)=224 T(-1/7)=224 T(3/7)=219 T(-3/7)=219 | 7*argmax mod 2^j = 1
+A: j=27 D=18 | least T 135 at N=1 (2 seeds) | T(1)=135 T(-1)=135 | greatest T 275 at N=1249249 (2 seeds) | T(1/7)=275 T(-1/7)=275 T(3/7)=268 T(-3/7)=268 | 7*argmax mod 2^j = 7ffffff
+A: j=29 D=19 | least T 151 at N=1fffffff (1 seeds) | T(1)=152 T(-1)=151 | greatest T 310 at N=9249249 (1 seeds) | T(1/7)=309 T(-1/7)=310 T(3/7)=304 T(-3/7)=303 | 7*argmax mod 2^j = 1fffffff
+A: j=31 D=20 | least T 171 at N=1 (2 seeds) | T(1)=171 T(-1)=171 | greatest T 349 at N=36db6db7 (2 seeds) | T(1/7)=349 T(-1/7)=349 T(3/7)=345 T(-3/7)=345 | 7*argmax mod 2^j = 1
+B: j=48 D=31 cells=1457 | least T found by annealing 387 at N=ffffffffffff | T(1)=388 T(-1)=387
+B: j=48 D=31 cells=1457 | greatest T found by annealing 848 at N=249249249249 (7N mod 2^j = ffffffffffff) | T(1/7)=847 T(-1/7)=848 T(3/7)=839 T(-3/7)=838
+B: j=64 D=41 cells=2583 | least T found by annealing 669 at N=ffffffffffffffff | T(1)=670 T(-1)=669
+B: j=64 D=41 cells=2583 | greatest T found by annealing 1501 at N=9249249249249249 (7N mod 2^j = ffffffffffffffff) | T(1/7)=1500 T(-1/7)=1501 T(3/7)=1488 T(-3/7)=1487
