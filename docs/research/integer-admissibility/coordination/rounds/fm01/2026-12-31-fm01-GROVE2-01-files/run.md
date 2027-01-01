@@ -41,3 +41,7 @@ Registered 5c418fd23b4d, [code](windows.py) 8d32a841ae03, [all rows](windows.csv
 | 3 | 26 | 2, 5 | 29 through 48 | at least 26, at most 31 |
 
 **Predictions.** All passed. With 5 the least witness is $2^n+27$ for every $10\le n\le48$. The match across bands was not preregistered. Controls have certified misses and 35 open rows. No negative claim from an open row. Independent review pending.
+
+## Run 3 · 2027-01-01 Pacific · repair at 137
+
+**Registered before execution.** One bounded exact background run on the shortcut $5x+1$ with $X=2^{137}$. Check all $x_0=X+27+j2^{117}$, integers $j\ge0$ with $5^{59}x_0<X^2$, counting visits at times 0 to 136. I predict 59 for $j=0$ and at least one 60 for $j>0$. A count above 60 rejects the proof. Retain the complete histogram, the control and the least winning index, no discards. This test cannot certify nonattainment outside that class. From this directory use `python3.12 -u repair.py` after freezing [the code](repair.py). Python 3.12.16, 30 seconds and 1 GB. Fewer than 10,000 starts, constant number of working integers below 500 bits apart from the histogram. Progress every 512 starts. Record any stop and final printed numbers here.
