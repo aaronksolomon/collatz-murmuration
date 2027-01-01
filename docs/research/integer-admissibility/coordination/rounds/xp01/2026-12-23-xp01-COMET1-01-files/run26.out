@@ -1,0 +1,7 @@
+f = x^4-3x^3+3x^2-2x+2 (real root: False): 2 critical: [((-1, 0, -2, 1), 2, '2*T**2 + 3*T + 2', 'ok'), ((1, 0, 2, -1), 2, '2*T**2 - 3*T + 2', 'ok')]
+f = x^4-2x^3+3x^2+0x+2 (real root: False): 2 critical: [((-1, 0, -1, 0), 1, '4*T**4 + 4*T**3 + T**2 + 4*T + 4', 'ok'), ((1, 0, 1, 0), 1, '4*T**4 - 4*T**3 + T**2 - 4*T + 4', 'ok')]
+f = x^4+0x^3-1x^2+0x+2 (real root: False): 2 critical: [((-1, 0, 1, 0), 2, '2*T**2 - 3*T + 2', 'ok'), ((1, 0, -1, 0), 2, '2*T**2 + 3*T + 2', 'ok')]
+f = x^4+0x^3+1x^2+0x+2 (real root: False): 2 critical: [((-1, 0, -1, 0), 2, '2*T**2 + 3*T + 2', 'ok'), ((1, 0, 1, 0), 2, '2*T**2 - 3*T + 2', 'ok')]
+f = x^4+2x^3+3x^2+0x+2 (real root: False): 2 critical: [((-1, 0, -1, 0), 1, '4*T**4 + 4*T**3 + T**2 + 4*T + 4', 'ok'), ((1, 0, 1, 0), 1, '4*T**4 - 4*T**3 + T**2 - 4*T + 4', 'ok')]
+f = x^4+3x^3+3x^2+2x+2 (real root: False): 2 critical: [((-1, 0, -2, -1), 2, '2*T**2 + 3*T + 2', 'ok'), ((1, 0, 2, 1), 2, '2*T**2 - 3*T + 2', 'ok')]
+irreducible quartics tested 504, skipped (box > 2000000) 0, orders with a critical multiplier 6, multipliers 12, failures of P = 4(g/a)^d with a^d = 4 and |roots g| = 1: 0

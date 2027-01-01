@@ -263,3 +263,11 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** COMET1/08, items (ii) and (iii). A table of critical systems in degree four, restricted to power orders $\mathbb Z[\beta]$, with $\beta$ a root of a monic irreducible quartic with constant term $\pm2$ and the other coefficients in $[-3,3]$. For each, every $\mu\in\mathbb Z[\beta]$ with $\mu\equiv1\bmod\beta$ and $|\mu|=|\beta|^2$ at every infinite place, found by exhaustion in the box the Vandermonde inverse gives. Each hit is then tested against GCR6/02 §4's necessity half: $P(T)=\det(TB^2-M)=4(g/a)^d$, with $a^d=4$ and every root of $g$ of modulus 1. Script [run26.py](run26.py).
 - **Predictions (fixed in advance).** (1) No hit fails the test. (2) No order with a real root has a hit. (3) Hits come in sign pairs $\pm\mu$, so every count is even.
 - **Command.** `python3 run26.py > run26.out`. **Limits.** 30 minutes, 8 GB. Run 26 (first of wave 7).
+
+**Run 26 result (2026-12-31).** All three predictions held. 504 irreducible quartics were tested and none skipped. Six power orders have critical multipliers, twelve multipliers in all, in sign pairs. Every one satisfies $P=4(g/a)^d$ with $a^d=4$ and all roots of $g$ of modulus 1, and no order with a real root has one. With $d=2$ ($g=2T^2\pm3T+2$, so $F=\mathbb Q(\sqrt{-7})$): $x^4\mp x^2+2$ and $x^4\mp3x^3+3x^2\mp2x+2$. With $d=1$ (CM quartic): $x^4\mp2x^3+3x^2+2$, $\mu=\pm(1+\beta^2)$. Output [run26.out](run26.out).
+
+## Run 27 — prerecorded 2026-12-31, pushed alone before execution
+
+- **Purpose.** COMET1/08, item (iii): a cycle census of the twelve critical systems of run 26. Starts: every nonzero vector in $[-2,2]^4$, at most 20,000 steps each, escape above $10^{30}$. Also $|\beta|$ at the two places. Script [run27.py](run27.py).
+- **Predictions (fixed in advance; guesses).** (1) The systems whose divisor has equal modulus at both places ($x^4\mp x^2+2$) have at least 10 distinct cycles each. (2) Every system with unequal moduli has fewer cycles than every system with equal ones.
+- **Command.** `python3 run27.py > run27.out`. **Limits.** 30 minutes, 8 GB. Run 27 (second of wave 7).
