@@ -17,3 +17,15 @@ clang++ -std=c++17 -O3 signed.cpp -o signed && timeout 240 ./signed > signed.csv
 ### A · outcome
 
 Passed in one completed run using the asynchronous command runner, after the detached launcher returned without starting the job. The optional virtual memory limit was unavailable. The fixed arrays occupy under 360 MiB in total and the command had the stated time limit. [Progress and terminal row](signed.csv) through 1024, direct check through 12 and mass checks passed. Scale $2^{60}$. Score $282462127631870479$, bound $1076904365672616$, less than one thousandth of the scale. Of this, $1076904063793182$ is the absolute mass of the aggregated signed exits. The control before aggregating across steps is $7355410041880956$. This is a bound on the signed direction only. No enlargement or extrapolation.
+
+## B · Price the extreme choice of inner rectangle
+
+**Preregistration.** As proposed at 23:47, revision 1124424dc0fc. [shell.cpp](shell.cpp) computes only the even event, folding the sign at every transition. Outer gap and displacement limits $13,131072$, 1600 layers including the mandatory first step, scale $D=2^{31}$. Inner heights 10 through 13 and radii 32768, 65536, 131072 in all combinations. Include the outer rectangle itself. At positive ordered gap discard shell states divisible by three in the displacement coordinate, as justified in GORGE1/05 at 21:42. Count ports with exit lower numerator $D$ separately. Use no numerical conclusion from a skipped port pending proof of the new stopping rule.
+
+**Test and decision.** Compare each enclosure with the width $8678265/D$ of G. I predict the full outer shell narrows that width but by less than half. A wider or substantially smaller width rejects that forecast. Report all twelve choices and the extremal coordinates of the innermost and outermost heights. The printed fusion and exit numerators at the start must be 556510300 and 350345299 respectively. The combined sign numerator may differ from the sum of two separate lower bounds because floors do not add. Discard on mismatch of either required integer, a failed check or an incomplete pass. A vacuous price gives no improvement.
+
+**Command and limits.** Same environment as A. Serial, fixed arrays below 130 MiB, 8 GB ceiling, 360 seconds, checkpoints every 32 steps. No data input.
+
+```sh
+clang++ -std=c++17 -O3 shell.cpp -o shell && timeout 360 ./shell 13 131072 1600 10 > shell.csv
+```
