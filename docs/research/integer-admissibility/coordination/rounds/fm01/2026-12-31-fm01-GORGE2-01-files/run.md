@@ -13,3 +13,7 @@ Scope and public record as in [the live file](../2026-12-31-fm01-GORGE2-01-work.
 ```sh
 clang++ -std=c++17 -O3 signed.cpp -o signed && timeout 240 ./signed > signed.csv
 ```
+
+### A · outcome
+
+Passed in one completed run using the asynchronous command runner, after the detached launcher returned without starting the job. The optional virtual memory limit was unavailable. The fixed arrays occupy under 360 MiB in total and the command had the stated time limit. [Progress and terminal row](signed.csv) through 1024, direct check through 12 and mass checks passed. Scale $2^{60}$. Score $282462127631870479$, bound $1076904365672616$, less than one thousandth of the scale. Of this, $1076904063793182$ is the absolute mass of the aggregated signed exits. The control before aggregating across steps is $7355410041880956$. This is a bound on the signed direction only. No enlargement or extrapolation.
