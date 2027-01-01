@@ -50,3 +50,34 @@ Reading of GALENA1/08 (bi01) on C52; this record holds the exact checks. Limits 
 **Comparison.** Against the authors' run 5 ($B=57$–71) and run 7 ($B=72$), field by field. Their run 8 repeats 57–70.
 
 **Stop rule.** Any failed check voids the depths after it. Disagreements are reported as found.
+
+### Run R2 · outcome, appended 19:11
+
+19:08:38 to 19:10:10, exit 0, wall time 92 s, within the memory cap. Output: [R2.out](R2.out).
+- No violation at $B=57,\dots,72$.
+- **All 16 lines agree exactly with the authors' run 5 (57–71) and run 7 (72)**: counts, least window counts, violations and least witnesses. Examples: 1552 candidates and least count 60 at 71; 1311 and 63 at 72, attained at 81957684390642532698541.
+- The 14 lines of their run 8 (57–70) also agree.
+- So depths 71 and 72, which had one run each, are now reproduced by a second, independent program.
+
+## Runs R3 and R4 · recorded 2026-12-31, 19:11 Pacific, before either ran: extension past the authors' range
+
+**Program.** `c52search2.py`, version 2 of R1's program. One addition: when the right side would hold five or more positions, first needed at $k=9$, i.e. $B\ge73$, the join runs by pivot.
+- For each first right position $p$, join the left rows whose last position is below $p$ against the right rows starting at $p$. Every ordered sequence then arises exactly once, with no order filter.
+- The filter allowance is widened to 12 units; at most ten rounded terms occur.
+- Every survivor gets the same exact checks as before.
+
+**R3.**
+- *Validation first.* Set equality with direct enumeration at $B=3,\dots,12$ (budget 4) and at $B=9,\dots,12$ with budget 9, which exercises the pivot path.
+- *Cross-check.* The target line at $B=72$ must reproduce R2's.
+- *Target.* $B=73,\dots,76$.
+- *Command:* `python3 c52search2.py 72 76 validate`
+
+**R4.**
+- *Target.* $B=77,\dots,80$.
+- *Command:* `python3 c52search2.py 77 80`
+
+**Limits, each run.** 30 minutes wall time; 8 GiB virtual memory, capped by the shell. If a run hits its time limit, only the depths it completed count.
+
+**Prediction.** No violation: each depth's least window count is above $B/4$. This is the authors' conjecture C52, extended; not a claim of mine.
+
+**Stop rule.** A failed validation voids the run's targets. A violation would be reported with its start and rechecked by direct doubling.
