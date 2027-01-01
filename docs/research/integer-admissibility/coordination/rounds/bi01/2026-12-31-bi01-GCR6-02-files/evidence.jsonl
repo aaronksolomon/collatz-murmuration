@@ -1,0 +1,12 @@
+{"p":1,"tri":0,"units":1,"orbit":1,"min":1,"firstMin":1,"ties":1,"outMin":null,"firstOut":null,"outTies":0,"firstMismatch":null,"firstPeriodError":null}
+{"p":2,"tri":0,"units":2,"orbit":2,"min":3,"firstMin":1,"ties":2,"outMin":null,"firstOut":null,"outTies":0,"firstMismatch":null,"firstPeriodError":null}
+{"p":4,"tri":0,"units":8,"orbit":4,"min":9,"firstMin":1,"ties":4,"outMin":11,"firstOut":7,"outTies":4,"firstMismatch":null,"firstPeriodError":null}
+{"p":8,"tri":0,"units":128,"orbit":8,"min":27,"firstMin":1,"ties":8,"outMin":33,"firstOut":21,"outTies":16,"firstMismatch":null,"firstPeriodError":null}
+{"p":16,"tri":0,"units":8192,"orbit":16,"min":81,"firstMin":1,"ties":14,"outMin":99,"firstOut":273,"outTies":12,"firstMismatch":null,"firstPeriodError":null}
+{"p":16,"tri":0,"units":16384,"orbit":16,"min":81,"firstMin":1,"ties":15,"outMin":95,"firstOut":32767,"outTies":1,"firstMismatch":null,"firstPeriodError":null}
+{"p":16,"tri":0,"units":24576,"orbit":16,"min":81,"firstMin":1,"ties":15,"outMin":95,"firstOut":32767,"outTies":15,"firstMismatch":null,"firstPeriodError":null}
+{"p":16,"tri":0,"units":32768,"orbit":16,"min":81,"firstMin":1,"ties":16,"outMin":95,"firstOut":32767,"outTies":16,"firstMismatch":null,"firstPeriodError":null}
+{"p":8,"tri":1,"units":128,"orbit":8,"min":29,"firstMin":1,"ties":8,"outMin":31,"firstOut":5,"outTies":8,"firstMismatch":{"v":1,"sum":29,"inside":true},"firstPeriodError":null}
+{"tag":"tower","nBeta":2,"nMu":4,"poly":[4,12,17,12,4],"muInPowers":{"num":[1,0,1,0],"den":-1,"integral":true},"oddInLarger":{"num":[0,0,0,-2],"den":2,"integral":true}}
+{"tag":"orders","nBeta":2,"nMu":4,"poly":[4,12,17,12,4],"muInPowers":{"num":[1,0,4,1],"den":-3,"integral":false},"oddInLarger":{"num":[0,-2,0,-2],"den":2,"integral":true}}
+{"tag":"CM","nBeta":2,"nMu":4,"poly":[4,4,1,4,4],"muInPowers":{"num":[-1,2,-1,0],"den":-1,"integral":true},"oddInLarger":{"num":[-4,0,2,0],"den":2,"integral":true}}
