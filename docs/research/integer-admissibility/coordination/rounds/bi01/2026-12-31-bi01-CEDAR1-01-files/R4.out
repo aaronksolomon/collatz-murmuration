@@ -1,0 +1,18 @@
+# R4a: var of J-row sums of D_j(3^t mod 2^j), t0 over all offsets < T,
+# divided by J (j-1)/4; C73 predicts 1/2; CEDAR-1 predicts (1/2)(1 - log2 J / j)
+j= 32 J=2^6  ratio 0.3891  CEDAR-1 0.4062  (+2/j form 0.3750)  indep blocks 131072
+j= 32 J=2^10 ratio 0.3172  CEDAR-1 0.3438  (+2/j form 0.3125)  indep blocks 8192
+j= 32 J=2^14 ratio 0.2504  CEDAR-1 0.2812  (+2/j form 0.2500)  indep blocks 512
+j= 32 J=2^18 ratio 0.1658  CEDAR-1 0.2188  (+2/j form 0.1875)  indep blocks 32
+j= 48 J=2^6  ratio 0.4263  CEDAR-1 0.4375  (+2/j form 0.4167)  indep blocks 131072
+j= 48 J=2^10 ratio 0.3726  CEDAR-1 0.3958  (+2/j form 0.3750)  indep blocks 8192
+j= 48 J=2^14 ratio 0.3122  CEDAR-1 0.3542  (+2/j form 0.3333)  indep blocks 512
+j= 48 J=2^18 ratio 0.2733  CEDAR-1 0.3125  (+2/j form 0.2917)  indep blocks 32
+j= 64 J=2^6  ratio 0.4467  CEDAR-1 0.4531  (+2/j form 0.4375)  indep blocks 131072
+j= 64 J=2^10 ratio 0.4110  CEDAR-1 0.4219  (+2/j form 0.4062)  indep blocks 8192
+j= 64 J=2^14 ratio 0.3807  CEDAR-1 0.3906  (+2/j form 0.3750)  indep blocks 512
+j= 64 J=2^18 ratio 0.4309  CEDAR-1 0.3594  (+2/j form 0.3438)  indep blocks 32
+
+# R4b: GALENA2 23:23 step function along 3^t (K=4 windows, top 3 bits)
+coin var/pos 1.250000 sum|A|^2 1.249949
+pred +0.4667 +0.1111 +0.0518 | meas +0.4517 +0.0948 +0.0340 | var 0.983 rows 19700
