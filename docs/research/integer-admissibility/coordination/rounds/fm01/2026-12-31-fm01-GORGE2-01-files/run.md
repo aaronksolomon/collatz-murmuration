@@ -58,3 +58,15 @@ clang++ -std=c++17 -O3 bias.cpp -o bias && timeout 120 ./bias | timeout 120 pyth
 ```
 
 **Outcome.** Status 0, no diagnostic. Direct comparison through 10 and mass checks through 60 passed. [All 280 cells](bias.csv) complete. At direction $-1$ exactly indices 54 through 139 pass. At $+1$ exactly 53 through 139 pass. The forecast holds. In the last failing and first passing cells the margins, floored in millionths, are respectively $-1831,186$ on the left and $-991,1251$ on the right. Failing cells remain undecided. Unlike an estimate at grid points the test covers the entire closed cell.
+
+## E · Combine signed cancellation with drift towards a tie
+
+**Preregistration.** Live proposal 23:59 at c9580c8c88ae. [tilt.cpp](tilt.cpp) in the folded box $7,2048$, 192 steps, $D=2^{46}$. Use the same two directions and closed cells as D at indices 18 to 53. On disagreements give the outward edge weight $(1-t)/2$ and the inward edge $(1+t)/2$. Keep the matched probabilities unchanged. Every path stopping at equal weight has the original mass since it uses each disagreement direction equally often, and uses equally many inward and outward steps. At zero gap with odd displacement the missing $t$ counts as escape. On each cell round down all edge weights to their separate minima first. Propagate unsigned mass for a lower bound on fusion plus escape and signed mass for a bound on the first sign. Round toward zero at every step. Charge any missing absolute signed mass except certified killing, including exits, as error. Do the final comparison by signed 128-bit products.
+
+**Decision.** Predict that all cells from index 40 pass in both directions and both cells at index 18 fail. Print the lower numerator for $q$, signed score, error, signed lower numerator and strict test $1/q_{lo}-1/(1-s_{lo})<2$ on each cell. Require the pass flag to agree with an external integer comparison on all rows, no failure of unsigned dominance or mass checks and 72 complete rows. Discard on failed checks or abnormal exit. Use only contiguous successes attached to D's exterior bounds.
+
+**Limits.** Same environment as A, serial, 90 seconds and 8 GB ceiling, fixed arrays below 8 MiB, one checkpoint per cell. No inputs.
+
+```sh
+clang++ -std=c++17 -O3 tilt.cpp -o tilt && timeout 90 ./tilt > tilt.csv
+```
