@@ -1,0 +1,14 @@
+(A) seed of length 1024: peak 489 at t=462, fraction 0.47754, period check True, constant term 1
+(B) L=8 H=0xb peak(H)=6 s=1 m=8 r=8 q=64: peak 42 (fraction 0.6562, peak(H)/L=0.7500), bound 372 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=8 H=0xb peak(H)=6 s=1 m=8 r=16 q=128: peak 90 (fraction 0.7031, peak(H)/L=0.7500), bound 744 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=8 H=0xb peak(H)=6 s=2 m=16 r=16 q=256: peak 163 (fraction 0.6367, peak(H)/L=0.7500), bound 1164 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=8 H=0xb peak(H)=6 s=2 m=16 r=32 q=512: peak 355 (fraction 0.6934, peak(H)/L=0.7500), bound 2328 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=8 H=0xb peak(H)=6 s=4 m=32 r=32 q=1024: peak 659 (fraction 0.6436, peak(H)/L=0.7500), bound 3684 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=8 H=0xb peak(H)=6 s=4 m=32 r=64 q=2048: peak 1427 (fraction 0.6968, peak(H)/L=0.7500), bound 7368 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=1 m=16 r=16 q=256: peak 165 (fraction 0.6445, peak(H)/L=0.6250), bound 1780 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=1 m=16 r=32 q=512: peak 325 (fraction 0.6348, peak(H)/L=0.6250), bound 3560 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=2 m=32 r=32 q=1024: peak 634 (fraction 0.6191, peak(H)/L=0.6250), bound 5500 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=2 m=32 r=64 q=2048: peak 1274 (fraction 0.6221, peak(H)/L=0.6250), bound 11000 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=4 m=64 r=64 q=4096: peak 2500 (fraction 0.6104, peak(H)/L=0.6250), bound 17140 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+(B) L=16 H=0x235 peak(H)=10 s=4 m=64 r=128 q=8192: peak 5060 (fraction 0.6177, peak(H)/L=0.6250), bound 34280 holds True, period True, unit 1, rank failures over all phases and dyadic splits 0
+exit 0

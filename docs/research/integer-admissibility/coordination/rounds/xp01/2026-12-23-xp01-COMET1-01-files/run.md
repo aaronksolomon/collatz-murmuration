@@ -251,3 +251,7 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Purpose.** COMET1/07, statement (b). (A) The exact peak of COPPER1/10 run 1's seed of length 1024, read from its `run1.out`. (B) GCR6/01 21:43's construction at small size: $L=8,16$ with a unit of least peak found by exhaustion, $s=1,2,4$, $r=m,2m$, $q\le8192$. Exact peak against the 21:44 bound $\operatorname{peak}(G)\le\operatorname{peak}(H)\,(sr+(2r/m)3^D)$, and the rank at every phase and every dyadic split against $\min(k,q/k)$. Script [run25.py](run25.py).
 - **Predictions (fixed in advance).** (A) Peak 489 at $t=462$, and the period check passes. (B) The bound holds in every case, and there are no rank failures at any phase or split.
 - **Command.** `python3 run25.py > run25.out`. **Limits.** 30 minutes, 8 GB. Run 25 (second of wave 6).
+
+**Run 24 result (2026-12-31).** As predicted: every check passed for $a=1,\dots,5$. $R(a)=19,38,63,88,126$; $(D(1+U),D(1-U))=(9,9),(19,19),(32,33),(43,45),(65,63)$; the chain minimum equals $R(a)+(m-2)\min D$ at $m=3,4,5$ in every case; the worked case $a=3$ is reproduced ($X=193$, $D(193)=32$, $D(65)=33$, short parts 8). Output [run24.out](run24.out).
+
+**Run 25 result (2026-12-31).** As predicted. (A) Peak 489 at $t=462$ (fraction 0.47754), period check passed. (B) In all 12 cases the bound holds, with no rank failure at any phase or dyadic split; the constructed fractions (0.61–0.70) are all below the input's $\rho$. Output [run25.out](run25.out). Wave 6 used two runs (24, 25).
