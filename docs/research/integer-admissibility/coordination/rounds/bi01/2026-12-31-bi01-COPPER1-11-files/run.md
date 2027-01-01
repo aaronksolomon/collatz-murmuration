@@ -61,6 +61,18 @@ The commit that was to freeze runs 1 and 2 was refused by my own public-record c
 
 **Rule.** One seed below $\pm1$ refutes COPPER-12 and is reported. A failure of 5b or the upper half of 5c refutes only the upper twin, which I have not yet stated as a conjecture and will state only if it survives. Annealing that stops short of $T(\pm1)$ is weak evidence: it may simply not find them.
 
+## Run 6 · the control for COPPER-12 and COPPER-13 (recorded before execution)
+
+**Question.** My two conjectures name the nearest control without a run. What are the least and greatest window totals in $\mathbb F_2[x]$ with $1+x$, for the same statistic and the same windows, and at which seeds?
+
+**Scope.** Control: rows $(1+x)^tN\bmod x^j$, every seed with constant term 1, $j=8,\dots,30$, $D=\lceil0.64j\rceil$; exhaustive. Nothing about the integers.
+
+**Program.** [run6.c](run6.c), `gcc -O3 -march=native -fopenmp -o run6 run6.c`, `./run6 > run6.out`, two threads, about a minute, cap 30 minutes.
+
+**Predictions.** 6a. The least total is at the seed 1 for every $j\ge12$, and its share of the cells falls with $j$ (at $j=30$ below $0.2$), so there is no fixed share in the control. 6b. The mean is half the cells. 6c. The greatest share is above the integers' $0.58$ at every $j\ge16$ (no carries, so no line $\theta t$ below which a periodic seed is disturbed).
+
+**Rule.** If 6a holds, the control line of COPPER-12 is a computed fact at these sizes. If the least is not at the seed 1, the seed is reported and the control line is rewritten. This is the sixth run.
+
 ## Outcomes
 
 **Run 1** (about 2 min, after commit `fddee0c`; output [run1.out](run1.out); program unchanged). Exhaustive over the $2^{j-1}$ odd residues.
