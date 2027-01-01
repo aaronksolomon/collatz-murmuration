@@ -79,3 +79,14 @@ No word of (a), (b), (c) closed. The largest autocorrelation in modulus is 0.003
 **Commands.** `g++ -O2 -o win5 win5.cpp` (the binary is not kept); `win5 12 16 20 24 > run4.out`. **Limits.** Five minutes, 1 GB.
 
 **Stated before the run.** (i) For each $n$ the largest count in $n$ steps lies between $n\log_52-2$ and $n\log_52+2$ (that is: 5.17 for $n=12$, 6.89, 8.61, 10.34, each $\pm2$). (ii) The largest count in $4n$ steps is at most $4n\log_52+4$. (iii) The ratio of the largest count to $n$ is smaller than in the tower at every $n$ (tower: 0.83, 0.81, 0.80, 0.83).
+
+**Outcome of run 4, appended at 00:02 (2027-01-01).** Record pushed alone first (`35151dbd`). Eight seconds, exit 0, [run4.out](run4.out). **All three clauses held.**
+
+| $n$ | starts | largest count in $n$ steps (starts attaining it) | $n\log_52$ | largest in $4n$ steps (starts) | mean in $n$ steps |
+|---|---|---|---|---|---|
+| 12 | 4,096 | 6 (32) | 5.17 | 17 (3) | 2.36 |
+| 16 | 65,536 | 7 (580) | 6.89 | 22 (1) | 2.67 |
+| 20 | 1,048,576 | 9 (1,933) | 8.61 | 28 (1) | 2.99 |
+| 24 | 16,777,216 | 11 (4,956) | 10.34 | 33 (4) | 3.23 |
+
+Two starts at $n=24$ passed $2^{100}$; that can happen only after step 57, with fewer than 39 steps left and 75 halvings needed, so they cannot return within the horizon.

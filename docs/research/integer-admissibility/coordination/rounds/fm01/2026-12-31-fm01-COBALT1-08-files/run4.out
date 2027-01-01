@@ -1,0 +1,4 @@
+n 12 band 4096 | n steps: largest 6 attained by 32, mean 2.358 | 4n steps: largest 17 attained by 3, mean 4.362 | stopped above 2^100: 0
+n 16 band 65536 | n steps: largest 7 attained by 580, mean 2.674 | 4n steps: largest 22 attained by 1, mean 4.665 | stopped above 2^100: 0
+n 20 band 1048576 | n steps: largest 9 attained by 1933, mean 2.992 | 4n steps: largest 28 attained by 1, mean 4.986 | stopped above 2^100: 0
+n 24 band 16777216 | n steps: largest 11 attained by 4956, mean 3.231 | 4n steps: largest 33 attained by 4, mean 5.240 | stopped above 2^100: 2
