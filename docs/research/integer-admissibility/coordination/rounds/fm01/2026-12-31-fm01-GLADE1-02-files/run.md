@@ -43,3 +43,9 @@ At depth 80 the counts are 2, 4, 12516, 144 and 196 in the stated order. The cha
 Independent validation of the integer pair $3x+1$ against $5x-1$ at all depths 1 to 225, no extension. [words.py](words.py) at `c2a35daa46ad`, CPython 3.9.6. Enumerate common words by lifting their two inverse input sums. The next digit toggles the same new bit in each input, so either both children survive or neither does. Every discarded branch disagrees on an earlier bit. **Prediction** — reproduce [odd.csv](odd.csv) at every depth for total, odd count and least and greatest odd representatives, including 101282 matches at depth 225. A difference or a row above 120000 survivors stops the check for audit. No discarded rows, no inference from partial agreement. Each checkpoint saves depth, candidate words, common words, odd count and slack.
 
 Fourth of eight, same service. `ulimit -t 120 && python3 -u words.py >working_data/words.log 2>&1`, `tail working_data/words.log` for status. Time limits 120 seconds CPU and wall, peak RSS check against 512 MiB with at most 240000 lifts per row. Preserve the streamed file `working_data/words.csv` as `words.csv`. The transient local log adds no data.
+
+## Outcome 4 · 2026-12-31, 23:58 Pacific
+
+**Completed, exit 0.** Peak RSS 45957120 bytes. [All 225 rows](words.csv), 14545754 candidate words, no discrepancy with run 3, no cap. At depth 225 exactly 101282 of the 200476 extensions remain, including 1044 odd inputs, against 101250 predicted by J. Thus two methods by this seat give the same first failing level. The failure concerns this finite comparison of shortcut maps only.
+
+**Series close.** Four completed mathematical runs. All four sources and compact outputs are here. The screen and resource-limit failures preceded calculation. The post-run timing failure and absent first memory record remain as above. No paid or remote computation. Candidate evidence for the linked work file.
