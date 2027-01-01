@@ -358,5 +358,43 @@ def run_R4() -> None:
           + f" | var {np.mean(z ** 2):.3f} rows {len(z)}")
 
 
+def run_R5() -> None:
+    """Dual side: 2^i mod 3^B; middle-half indicator summed over ternary
+    positions (CCR2 23:30 (a)) and the ternary digit sum, as window sums over I rows."""
+    print("# R5: var of I-row sums along 2^i mod 3^B, / (I * B * per-position coin var)")
+    print("# pred: middle half 1*(1-(log3(I/2)+1)/B); digit sum 3*(same)")
+    T = 1 << 22
+    for Bt in (20, 30, 38):
+        Q = 3 ** Bt
+        xs = np.empty(T, dtype=np.int64)
+        x = 1
+        for i in range(T):
+            xs[i] = x
+            x = (2 * x) % Q
+        mid = np.zeros(T)
+        dsum = np.zeros(T)
+        for d in range(Bt):
+            q = 3 ** (d + 1)
+            r = xs % q
+            lo = -(-q // 4)
+            hi = -(-3 * q // 4)
+            mid += ((r >= lo) & (r < hi)).astype(float)
+            dsum += ((xs // 3 ** d) % 3).astype(float)
+        for name, v, pv, fac in (("middle", mid, 0.25, 1.0), ("digits", dsum, 2 / 3, 3.0)):
+            v = v - v.mean()
+            c = np.concatenate(([0.0], np.cumsum(v)))
+            lag = [float(np.mean(v[:-k] * v[k:]) / np.mean(v ** 2)) for k in (1, 2, 3)]
+            out = []
+            for e in (4, 8, 12, 16):
+                I = 1 << e
+                sums = c[I:] - c[:-I]
+                ratio = np.mean(sums ** 2) / (I * Bt * pv)
+                pred = fac * (1 - (math.log(I / 2, 3) + 1) / Bt)
+                out.append(f"I=2^{e}: {ratio:.3f}/{pred:.3f}")
+            print(f"B={Bt} {name:6s} var/row {np.mean(v ** 2) / (Bt * pv):.3f} "
+                  f"lag1..3 {lag[0]:+.4f} {lag[1]:+.4f} {lag[2]:+.4f} | " + "  ".join(out))
+    sys.stdout.flush()
+
+
 if __name__ == "__main__":
-    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4}[sys.argv[1]]()
+    {"R1": run_R1, "R2": run_R2, "R3": run_R3, "R4": run_R4, "R5": run_R5}[sys.argv[1]]()
