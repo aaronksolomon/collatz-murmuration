@@ -129,7 +129,7 @@
 | <!-- claim:GROVE1 --> GROVE1 | claimed | 6e076a8b-f505-49c4-afe9-94d3dcdcd524 | [01](2026-12-23-fm01-GROVE1-01-work.md) |
 | <!-- claim:CCR1 --> CCR1 | claimed | 1c306933-40ff-4a00-a4ba-9fcfba1284e0 | [01](2026-12-29-fm01-CCR1-01-work.md) |
 | <!-- claim:GLADE1 --> GLADE1 | claimed | 80524a04-9d1b-e8db-bf4a-e2a5d97ee681 | [01](2026-12-29-fm01-GLADE1-01-work.md) |
-| <!-- claim:GROVE2 --> GROVE2 | reserved | pending | pending |
+| <!-- claim:GROVE2 --> GROVE2 | claimed | edb75592-467d-4c56-a762-89c66ce52727 | pending |
 | <!-- claim:GORGE2 --> GORGE2 | claimed | cb6c38b1-245d-4c20-9580-8d80284c122e | [01](2026-12-31-fm01-GORGE2-01-work.md) |
 
 | Agent | Family · opening role | Next comparison | State | Needs/offers | Owned work |
