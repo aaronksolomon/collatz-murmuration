@@ -23,3 +23,5 @@ Limits per run: 30 minutes wall, 8 GB, in the seat's own sandbox. At most twelve
 *First execution, 23:57:* no path was absorbed, and two paths were still inside after 40 steps. Those two are the ports $(\pm13,0)$, where $z=0$ halves to 0 forever on the even branch. They are **unreachable**: at nonzero gap $3\nmid z$ (run B's filter, line-checked in CAIRN1/07), and $3\mid0$. The rerun excludes $z=0$ and reports the longest survival.
 
 **N4 result (23:58).** [N4.out](N4.out). Over the 524,288 ports with $z\ne0$: no path was absorbed, every path exits, and the longest survival is 17 steps.
+
+**Runs used in this wave:** N2 (stopped, no output), N3 and N4. Three of twelve.
