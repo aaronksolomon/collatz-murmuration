@@ -84,3 +84,5 @@ The mean of $T$ is exactly half the cells at every $j$. No seed has $T\le\text{c
 | 13 | $-0.013-0.002\mathrm i$ | 1.017 | $-0.019-0.003\mathrm i$ | 0.013 | 0.93, 0.87, 1.31, 0.86 |
 
 Correlations between different $m$ prime to 3 in the same row: all ten below $0.025$ in modulus. Correlation of $w_3(t)$ with $w_1(t+1)$: $0.99984$. **2a, 2b, 2c, 2d hold.** No wave at these five $m$ is louder than random on this path.
+
+**Run 4** (seconds, after commit `65613fa`; output [run4.out](run4.out); program unchanged). For all 23 seeds and $j=64,128,256$: $\lvert T-\text{formula}\rvert$ per row is at most $0.77$, $0.95$, $1.09$. Shares of the cells at $j=256$: $\pm1$: $0.2573$; $5$: $0.2610$; $1/9$: $0.2595$; $\pm1/5$: $0.5024$; $\pm1/7$: $0.5814$; $3/7$: $0.5806$; $1/21$: $0.5805$; $1/11$: $0.5478$; $1/13$: $0.5007$; $\pm1/17$: $0.5004$; $\pm1/31$: $0.5165$; $1/43$: $0.5110$; $1/73$: $0.4721$; $1/85$: $0.5001$; $1/127$: $0.5034$; $1/341$: $0.4940$; $1/1023$: $0.4920$; $1/8191$: $0.4874$. **4a holds. 4b holds** except that $\pm1/5$ at $j=64$ is $1.4$ per cent above one half. **4c holds.** Unforeseen: $1/73$ has mean share $0.444$ above the line.

@@ -1,0 +1,75 @@
+j=64 D=41 cells=2583 | half the cells 1291.5
+  N =  1/1     | T =    670 (share 0.2594) | formula     649.6 | T - formula    +20.4 = +0.50 per row | mean share above the line 0.0000
+  N = -1/1     | T =    669 (share 0.2590) | formula     649.6 | T - formula    +19.4 = +0.47 per row | mean share above the line 0.0000
+  N =  5/1     | T =    727 (share 0.2815) | formula     695.5 | T - formula    +31.5 = +0.77 per row | mean share above the line 0.0000
+  N =  1/5     | T =   1310 (share 0.5072) | formula    1291.5 | T - formula    +18.5 = +0.45 per row | mean share above the line 0.5000
+  N = -1/5     | T =   1309 (share 0.5068) | formula    1291.5 | T - formula    +17.5 = +0.43 per row | mean share above the line 0.5000
+  N =  1/7     | T =   1500 (share 0.5807) | formula    1523.9 | T - formula    -23.9 = -0.58 per row | mean share above the line 0.6667
+  N = -1/7     | T =   1501 (share 0.5811) | formula    1523.9 | T - formula    -22.9 = -0.56 per row | mean share above the line 0.6667
+  N =  3/7     | T =   1488 (share 0.5761) | formula    1513.5 | T - formula    -25.5 = -0.62 per row | mean share above the line 0.6667
+  N =  1/9     | T =    697 (share 0.2698) | formula     671.2 | T - formula    +25.8 = +0.63 per row | mean share above the line 0.0325
+  N =  1/11    | T =   1417 (share 0.5486) | formula    1433.5 | T - formula    -16.5 = -0.40 per row | mean share above the line 0.6000
+  N =  1/13    | T =   1316 (share 0.5095) | formula    1291.5 | T - formula    +24.5 = +0.60 per row | mean share above the line 0.5000
+  N =  1/17    | T =   1282 (share 0.4963) | formula    1283.3 | T - formula     -1.3 = -0.03 per row | mean share above the line 0.4939
+  N = -1/17    | T =   1281 (share 0.4959) | formula    1283.3 | T - formula     -2.3 = -0.06 per row | mean share above the line 0.4939
+  N =  1/21    | T =   1496 (share 0.5792) | formula    1513.0 | T - formula    -17.0 = -0.41 per row | mean share above the line 0.6585
+  N =  1/31    | T =   1346 (share 0.5211) | formula    1331.7 | T - formula    +14.3 = +0.35 per row | mean share above the line 0.5268
+  N = -1/31    | T =   1347 (share 0.5215) | formula    1331.7 | T - formula    +15.3 = +0.37 per row | mean share above the line 0.5268
+  N =  1/43    | T =   1315 (share 0.5091) | formula    1320.6 | T - formula     -5.6 = -0.14 per row | mean share above the line 0.5192
+  N =  1/73    | T =   1220 (share 0.4723) | formula    1199.3 | T - formula    +20.7 = +0.50 per row | mean share above the line 0.4390
+  N =  1/85    | T =   1278 (share 0.4948) | formula    1279.3 | T - formula     -1.3 = -0.03 per row | mean share above the line 0.4939
+  N =  1/127   | T =   1272 (share 0.4925) | formula    1287.8 | T - formula    -15.8 = -0.39 per row | mean share above the line 0.5017
+  N =  1/341   | T =   1251 (share 0.4843) | formula    1266.3 | T - formula    -15.3 = -0.37 per row | mean share above the line 0.4927
+  N =  1/1023  | T =   1240 (share 0.4801) | formula    1246.6 | T - formula     -6.6 = -0.16 per row | mean share above the line 0.4829
+  N =  1/8191  | T =   1217 (share 0.4712) | formula    1221.0 | T - formula     -4.0 = -0.10 per row | mean share above the line 0.4578
+  largest |T - formula| per row: 0.77
+j=128 D=82 cells=10414 | half the cells 5207.0
+  N =  1/1     | T =   2670 (share 0.2564) | formula    2631.1 | T - formula    +38.9 = +0.47 per row | mean share above the line 0.0000
+  N = -1/1     | T =   2670 (share 0.2564) | formula    2631.1 | T - formula    +38.9 = +0.47 per row | mean share above the line 0.0000
+  N =  5/1     | T =   2802 (share 0.2691) | formula    2723.9 | T - formula    +78.1 = +0.95 per row | mean share above the line 0.0000
+  N =  1/5     | T =   5244 (share 0.5036) | formula    5207.0 | T - formula    +37.0 = +0.45 per row | mean share above the line 0.5000
+  N = -1/5     | T =   5244 (share 0.5036) | formula    5207.0 | T - formula    +37.0 = +0.45 per row | mean share above the line 0.5000
+  N =  1/7     | T =   6058 (share 0.5817) | formula    6103.1 | T - formula    -45.1 = -0.55 per row | mean share above the line 0.6667
+  N = -1/7     | T =   6058 (share 0.5817) | formula    6103.1 | T - formula    -45.1 = -0.55 per row | mean share above the line 0.6667
+  N =  3/7     | T =   6037 (share 0.5797) | formula    6081.9 | T - formula    -44.9 = -0.55 per row | mean share above the line 0.6667
+  N =  1/9     | T =   2707 (share 0.2599) | formula    2673.6 | T - formula    +33.4 = +0.41 per row | mean share above the line 0.0163
+  N =  1/11    | T =   5691 (share 0.5465) | formula    5749.8 | T - formula    -58.8 = -0.72 per row | mean share above the line 0.6000
+  N =  1/13    | T =   5207 (share 0.5000) | formula    5207.0 | T - formula     +0.0 = +0.00 per row | mean share above the line 0.5000
+  N =  1/17    | T =   5218 (share 0.5011) | formula    5191.4 | T - formula    +26.6 = +0.32 per row | mean share above the line 0.5000
+  N = -1/17    | T =   5218 (share 0.5011) | formula    5191.4 | T - formula    +26.6 = +0.32 per row | mean share above the line 0.5000
+  N =  1/21    | T =   6034 (share 0.5794) | formula    6081.7 | T - formula    -47.7 = -0.58 per row | mean share above the line 0.6626
+  N =  1/31    | T =   5368 (share 0.5155) | formula    5374.9 | T - formula     -6.9 = -0.08 per row | mean share above the line 0.5317
+  N = -1/31    | T =   5368 (share 0.5155) | formula    5374.9 | T - formula     -6.9 = -0.08 per row | mean share above the line 0.5317
+  N =  1/43    | T =   5326 (share 0.5114) | formula    5327.8 | T - formula     -1.8 = -0.02 per row | mean share above the line 0.5226
+  N =  1/73    | T =   4906 (share 0.4711) | formula    4879.8 | T - formula    +26.2 = +0.32 per row | mean share above the line 0.4444
+  N =  1/85    | T =   5168 (share 0.4963) | formula    5182.8 | T - formula    -14.8 = -0.18 per row | mean share above the line 0.4970
+  N =  1/127   | T =   5210 (share 0.5003) | formula    5220.7 | T - formula    -10.7 = -0.13 per row | mean share above the line 0.5052
+  N =  1/341   | T =   5140 (share 0.4936) | formula    5134.4 | T - formula     +5.6 = +0.07 per row | mean share above the line 0.4902
+  N =  1/1023  | T =   5098 (share 0.4895) | formula    5095.6 | T - formula     +2.4 = +0.03 per row | mean share above the line 0.4854
+  N =  1/8191  | T =   5022 (share 0.4822) | formula    5039.1 | T - formula    -17.1 = -0.21 per row | mean share above the line 0.4765
+  largest |T - formula| per row: 0.95
+j=256 D=164 cells=41820 | half the cells 20910.0
+  N =  1/1     | T =  10760 (share 0.2573) | formula   10589.7 | T - formula   +170.3 = +1.04 per row | mean share above the line 0.0000
+  N = -1/1     | T =  10760 (share 0.2573) | formula   10589.7 | T - formula   +170.3 = +1.04 per row | mean share above the line 0.0000
+  N =  5/1     | T =  10916 (share 0.2610) | formula   10776.1 | T - formula   +139.9 = +0.85 per row | mean share above the line 0.0000
+  N =  1/5     | T =  21012 (share 0.5024) | formula   20910.0 | T - formula   +102.0 = +0.62 per row | mean share above the line 0.5000
+  N = -1/5     | T =  21012 (share 0.5024) | formula   20910.0 | T - formula   +102.0 = +0.62 per row | mean share above the line 0.5000
+  N =  1/7     | T =  24316 (share 0.5814) | formula   24425.4 | T - formula   -109.4 = -0.67 per row | mean share above the line 0.6667
+  N = -1/7     | T =  24316 (share 0.5814) | formula   24425.4 | T - formula   -109.4 = -0.67 per row | mean share above the line 0.6667
+  N =  3/7     | T =  24282 (share 0.5806) | formula   24382.9 | T - formula   -100.9 = -0.62 per row | mean share above the line 0.6667
+  N =  1/9     | T =  10853 (share 0.2595) | formula   10674.7 | T - formula   +178.3 = +1.09 per row | mean share above the line 0.0081
+  N =  1/11    | T =  22908 (share 0.5478) | formula   23029.7 | T - formula   -121.7 = -0.74 per row | mean share above the line 0.6000
+  N =  1/13    | T =  20938 (share 0.5007) | formula   20910.0 | T - formula    +28.0 = +0.17 per row | mean share above the line 0.5000
+  N =  1/17    | T =  20928 (share 0.5004) | formula   20878.1 | T - formula    +49.9 = +0.30 per row | mean share above the line 0.5000
+  N = -1/17    | T =  20928 (share 0.5004) | formula   20878.1 | T - formula    +49.9 = +0.30 per row | mean share above the line 0.5000
+  N =  1/21    | T =  24275 (share 0.5805) | formula   24382.9 | T - formula   -107.9 = -0.66 per row | mean share above the line 0.6646
+  N =  1/31    | T =  21600 (share 0.5165) | formula   21590.4 | T - formula     +9.6 = +0.06 per row | mean share above the line 0.5317
+  N = -1/31    | T =  21600 (share 0.5165) | formula   21590.4 | T - formula     +9.6 = +0.06 per row | mean share above the line 0.5317
+  N =  1/43    | T =  21370 (share 0.5110) | formula   21397.7 | T - formula    -27.7 = -0.17 per row | mean share above the line 0.5226
+  N =  1/73    | T =  19742 (share 0.4721) | formula   19679.9 | T - formula    +62.1 = +0.38 per row | mean share above the line 0.4444
+  N =  1/85    | T =  20914 (share 0.5001) | formula   20862.5 | T - formula    +51.5 = +0.31 per row | mean share above the line 0.5000
+  N =  1/127   | T =  21051 (share 0.5034) | formula   21017.9 | T - formula    +33.1 = +0.20 per row | mean share above the line 0.5052
+  N =  1/341   | T =  20660 (share 0.4940) | formula   20696.0 | T - formula    -36.0 = -0.22 per row | mean share above the line 0.4915
+  N =  1/1023  | T =  20577 (share 0.4920) | formula   20620.0 | T - formula    -43.0 = -0.26 per row | mean share above the line 0.4902
+  N =  1/8191  | T =  20383 (share 0.4874) | formula   20453.9 | T - formula    -70.9 = -0.43 per row | mean share above the line 0.4850
+  largest |T - formula| per row: 1.09
