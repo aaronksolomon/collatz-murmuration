@@ -73,6 +73,18 @@ The commit that was to freeze runs 1 and 2 was refused by my own public-record c
 
 **Rule.** If 6a holds, the control line of COPPER-12 is a computed fact at these sizes. If the least is not at the seed 1, the seed is reported and the control line is rewritten. This is the sixth run.
 
+## Run 7 · a test of my standing conjecture COPPER-11 at the extremal seeds (recorded before execution, in phase two)
+
+**Why now.** COPPER-11 (ledger, wave 9; mine) says that every window has a row with at least $j/2$ changes among its lowest $j$ digits. It was tested exhaustively to $j=39$. This wave found that the poorest windows are those of the seeds $\pm1$, whose rows are the powers of 3 themselves; their longest rows have about $0.507j$ digits' worth of changes, barely above $j/2$, with a fluctuation of order $\sqrt j$. So the conjecture should fail at those seeds for some $j$ beyond 39. This is a test of an existing statement, not a new proposition; one failing window is a finite fact anyone can recompute.
+
+**Scope.** Integers; the seeds $\pm1,\pm3,\pm5$; $40\le j\le1500$; the window $t<\lceil0.64j\rceil$; the counting convention of the wave 6 table.
+
+**Program.** [run7.py](run7.py), Python 3.13, `python3 run7.py > run7.out`, under two minutes.
+
+**Predictions.** 7a. For the seed 1 or $-1$ there are values of $j$ in the range at which every row of the window has fewer than $j/2$ changes: COPPER-11 is false. I expect more than fifty such $j$. 7b. At $j=16,24,32,39$ the largest row for the seeds $\pm1$ is at least $j/2+\tfrac12$, as the wave 6 table requires.
+
+**Rule.** One failing window refutes COPPER-11 and I withdraw it, keeping C44 (the quarter). No failing window in the range means my estimate of the fluctuation is wrong and COPPER-11 stands, tested at these seeds to 1500.
+
 ## Outcomes
 
 **Run 1** (about 2 min, after commit `fddee0c`; output [run1.out](run1.out); program unchanged). Exhaustive over the $2^{j-1}$ odd residues.
