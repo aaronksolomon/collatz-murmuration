@@ -1,0 +1,42 @@
+v=12 m=19 G=1055729 K=50388 sqrt(lnG)=3.72
+  h=   508314 |S|/K=0.283 |S|/sqrt(K)=  63.47  13/27 (offset +0.04)
+  h=   208539 |S|/K=0.189 |S|/sqrt(K)=  42.41  16/81 (offset -0.06)
+  h=   408389 |S|/K=0.182 |S|/sqrt(K)=  40.81  94/243 (offset +0.00)
+  h=   169438 |S|/K=0.178 |S|/sqrt(K)=  39.97  13/81 (offset +0.01)
+  h=   428890 |S|/K=0.172 |S|/sqrt(K)=  38.55  13/32 (offset +0.09)
+  h=   263932 |S|/K=0.171 |S|/sqrt(K)=  38.36  1/4 (offset -0.25)
+  h=   412394 |S|/K=0.166 |S|/sqrt(K)=  37.25  25/64 (offset -0.14)
+  h=   293258 |S|/K=0.166 |S|/sqrt(K)=  37.19  5/18 (offset -0.06)
+  h=    65983 |S|/K=0.165 |S|/sqrt(K)=  36.97  1/16 (offset -0.06)
+  h=   131966 |S|/K=0.164 |S|/sqrt(K)=  36.80  1/8 (offset -0.12)
+  h=   447490 |S|/K=0.159 |S|/sqrt(K)=  35.60  103/243 (offset -0.07)
+  h=   218569 |S|/K=0.157 |S|/sqrt(K)=  35.33  53/256 (offset +0.11)
+  minor arcs for Q=     1: kept 1.000; max |S|/sqrt(K) =  63.47; mean |S|^2/K = 0.999; share above 4: 0.0367
+  minor arcs for Q=     8: kept 1.000; max |S|/sqrt(K) =  63.47; mean |S|^2/K = 0.990; share above 4: 0.0367
+  minor arcs for Q=    32: kept 1.000; max |S|/sqrt(K) =  42.41; mean |S|^2/K = 0.961; share above 4: 0.0366
+  minor arcs for Q=   128: kept 0.999; max |S|/sqrt(K) =  40.81; mean |S|^2/K = 0.917; share above 4: 0.0362
+  minor arcs for Q=   512: kept 0.994; max |S|/sqrt(K) =  30.83; mean |S|^2/K = 0.860; share above 4: 0.0349
+  minor arcs for Q=  2048: kept 0.978; max |S|/sqrt(K) =  30.83; mean |S|^2/K = 0.791; share above 4: 0.0319
+  minor arcs for Q=  8192: kept 0.916; max |S|/sqrt(K) =  30.83; mean |S|^2/K = 0.694; share above 4: 0.0267
+  minor arcs for Q= 32768: kept 0.743; max |S|/sqrt(K) =  30.83; mean |S|^2/K = 0.644; share above 4: 0.0233
+v=14 m=22 G=8977273 K=319770 sqrt(lnG)=4.00
+  h=  1662458 |S|/K=0.259 |S|/sqrt(K)= 146.37  5/27 (offset +0.04)
+  h=  1810232 |S|/K=0.185 |S|/sqrt(K)= 104.77  49/243 (offset -0.00)
+  h=  3546577 |S|/K=0.173 |S|/sqrt(K)=  97.59  32/81 (offset +0.01)
+  h=  2493687 |S|/K=0.163 |S|/sqrt(K)=  92.05  5/18 (offset +0.06)
+  h=  3927557 |S|/K=0.162 |S|/sqrt(K)=  91.62  7/16 (offset +0.06)
+  h=   221661 |S|/K=0.162 |S|/sqrt(K)=  91.58  2/81 (offset -0.06)
+  h=  1402699 |S|/K=0.160 |S|/sqrt(K)=  90.33  5/32 (offset +0.09)
+  h=  1192294 |S|/K=0.153 |S|/sqrt(K)=  86.75  17/128 (offset -0.07)
+  h=  1788441 |S|/K=0.151 |S|/sqrt(K)=  85.28  51/256 (offset -0.11)
+  h=  2384588 |S|/K=0.148 |S|/sqrt(K)=  83.73  17/64 (offset -0.14)
+  h=  1122159 |S|/K=0.147 |S|/sqrt(K)=  83.33  1/8 (offset -0.12)
+  h=  3585649 |S|/K=0.141 |S|/sqrt(K)=  79.55  none
+  minor arcs for Q=     1: kept 1.000; max |S|/sqrt(K) = 146.37; mean |S|^2/K = 1.002; share above 4: 0.0358
+  minor arcs for Q=     8: kept 1.000; max |S|/sqrt(K) = 146.37; mean |S|^2/K = 0.998; share above 4: 0.0358
+  minor arcs for Q=    32: kept 1.000; max |S|/sqrt(K) = 104.77; mean |S|^2/K = 0.980; share above 4: 0.0357
+  minor arcs for Q=   128: kept 1.000; max |S|/sqrt(K) = 104.77; mean |S|^2/K = 0.955; share above 4: 0.0357
+  minor arcs for Q=   512: kept 0.999; max |S|/sqrt(K) =  79.55; mean |S|^2/K = 0.922; share above 4: 0.0354
+  minor arcs for Q=  2048: kept 0.997; max |S|/sqrt(K) =  79.55; mean |S|^2/K = 0.884; share above 4: 0.0348
+  minor arcs for Q=  8192: kept 0.990; max |S|/sqrt(K) =  79.55; mean |S|^2/K = 0.830; share above 4: 0.0331
+  minor arcs for Q= 32768: kept 0.969; max |S|/sqrt(K) =  79.55; mean |S|^2/K = 0.790; share above 4: 0.0307

@@ -287,6 +287,16 @@ Digest: [pm01 CLDC1/32](../integer-admissibility/coordination/rounds/pm01/2027-0
 - **Towers:** no step on the number of clusters by counting; a window theorem with bounded error; conjecture C77.
 - **Method:** a fresh Claude seat did as well as the long-running ones on a new object. The public-record rule held.
 
+## 5n. The reading wave of flow CLDC1/33 (2027-01-01)
+
+[Digest](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-35-int.md). Eleven of eleven.
+
+- **Refuted:** C75 as stated, at 63 and 64 digits, by a change of phase inside the orbit of $1/7$ (GROVE2; the steward's arithmetic agrees).
+- **Standing, and re-read:** C74 is a statement about the phases of one periodic orbit; no other minimiser through 64 digits by one search.
+- **Accepted from outside:** the digit law for a random integer; the results at a uniform phase, with their outside inputs; the interval for the constant of the pairs, on two programs, and its cusp; the named statements on critical orders and towers.
+- **New, the steward's, unread:** the sum at the determinant has loud notes at fractions of denominator $2^i3^j$ and a body of fair mean square (digest §3). With the tree ([CLDC1/34](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-34-int.md) §5) it is the object of the next live wave.
+- **Method:** the reading is light from now (note 14 of [live collaboration](live-collaboration.md)).
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.

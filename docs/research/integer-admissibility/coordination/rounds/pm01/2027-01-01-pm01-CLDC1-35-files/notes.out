@@ -1,0 +1,9 @@
+v= 7 m=11 G=     4235 K=     330 pairs=      16 ratio=0.622 mean|S|^2/K=0.9708 max|S|/sqrt(K)=6.725 sqrt(lnG)=2.890 at h=1059 (h/G=0.25006~1/4) share>4: 0.0425
+v= 8 m=13 G=    14753 K=    1287 pairs=      62 ratio=0.552 mean|S|^2/K=0.9610 max|S|/sqrt(K)=10.881 sqrt(lnG)=3.098 at h=2732 (h/G=0.18518~5/27) share>4: 0.0388
+v= 9 m=14 G=    36067 K=    2002 pairs=     104 ratio=0.936 mean|S|^2/K=0.9965 max|S|/sqrt(K)=14.600 sqrt(lnG)=3.239 at h=14694 (h/G=0.40741~11/27) share>4: 0.0413
+v=10 m=16 G=   124585 K=    8008 pairs=     430 ratio=0.835 mean|S|^2/K=0.9894 max|S|/sqrt(K)=26.871 sqrt(lnG)=3.425 at h=18457 (h/G=0.14815~4/27) share>4: 0.0383
+v=11 m=17 G=   308219 K=   12376 pairs=     544 ratio=1.095 mean|S|^2/K=1.0038 max|S|/sqrt(K)=34.720 sqrt(lnG)=3.555 at h=22831 (h/G=0.07407~2/27) share>4: 0.0390
+v=12 m=19 G=  1055729 K=   50388 pairs=    2352 ratio=0.978 mean|S|^2/K=0.9990 max|S|/sqrt(K)=63.469 sqrt(lnG)=3.724 at h=508314 (h/G=0.48148~13/27) share>4: 0.0367
+v=13 m=21 G=  3691475 K=  203490 pairs=    9616 ratio=0.857 mean|S|^2/K=0.9921 max|S|/sqrt(K)=115.697 sqrt(lnG)=3.889 at h=1367213 (h/G=0.37037~10/27) share>4: 0.0353
+v=14 m=22 G=  8977273 K=  319770 pairs=   12140 ratio=1.066 mean|S|^2/K=1.0023 max|S|/sqrt(K)=146.371 sqrt(lnG)=4.001 at h=1662458 (h/G=0.18519~5/27) share>4: 0.0358
+v=15 m=24 G= 31126123 K= 1307504 pairs=   52120 ratio=0.949 mean|S|^2/K=0.9979 max|S|/sqrt(K)=266.965 sqrt(lnG)=4.154 at h=9222555 (h/G=0.29630~8/27) share>4: 0.0340

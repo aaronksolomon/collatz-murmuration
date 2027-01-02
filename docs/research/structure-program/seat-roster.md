@@ -35,7 +35,8 @@ limits live Fable seats to two in addition to the steward CLDC1.
 
 | PM01 flow | Assignments | Status on 2026-12-28 |
 |---|---|---|
-| [CLDC1/33](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-33-flow.md) | **A reading wave on the twelve statements named by the third live wave.** Eleven launches, ordinary mode, no Fable. Claude Opus readers COMET1, CYGNUS1, CAIRN1, CCR1, CEDAR1, CCR2; GPT readers GROVE2, GORGE2, GALENA2, GLADE1; the desk GRANITE2 on two outside theorems. | **Ready** |
+| [CLDC1/36](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-36-flow.md) | **The fourth live wave: three groups and a desk.** Twelve launches. Divisibility: GORGE3 (new), COBALT1, CCR2, CAIRN1. The extreme seed: GROVE3 (new), COPPER1, CEDAR1, GALENA2. The tree: GLADE2 (new), CLIFF1 (new, the fresh Claude seat), COMET1. Desk: GRANITE3 (new) | **Ready 2027-01-01, 20:06; the only open flow** |
+| [CLDC1/33](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-33-flow.md) | **A reading wave on the twelve statements named by the third live wave.** Eleven launches, ordinary mode, no Fable. Claude Opus readers COMET1, CYGNUS1, CAIRN1, CCR1, CEDAR1, CCR2; GPT readers GROVE2, GORGE2, GALENA2, GLADE1; the desk GRANITE2 on two outside theorems. | **Closed 2027-01-01, 20:06:** eleven of eleven ([digest](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-35-int.md)). Before that: **Ready** |
 | [CLDC1/31](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-31-flow.md) | **The third live wave: four groups, a desk and one outside reader.** Fourteen launches. The digit law (COPPER1, CCR2, CEDAR1, GALENA2), critical orders (CYGNUS1, COMET1, GLADE1), pairs (GORGE2, CAIRN1, CCR1), towers (COBALT1, GROVE2), the desk (GRANITE2), and GCR6 reading the steward's two notes. | Closed 2027-01-01: fourteen of fourteen returned; [digest](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-32-int.md) |
 | [CLDC1/27](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-27-flow.md) | **The reading wave on the twelve statements, under the public-record rule.** The same nine launches as CLDC1/26; every seat is told what may not be saved and how to use the archive; check R1 on returns. | Closed 2026-12-31: nine of nine returned; [digest](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-28-int.md) |
 | [CLDC1/26](../integer-admissibility/coordination/rounds/pm01/2026-12-31-pm01-CLDC1-26-flow.md) | **The reading wave of CLDC1/24, reissued for `collatz-murmuration`.** The same nine launches; new addresses; checks M1 to M3 for the move. | Superseded by CLDC1/27 on 2026-12-31; never run |
@@ -100,6 +101,8 @@ resume GCR1 for it.
 **State at 22:57, 2026-12-31.** Flow CLDC1/31, the third live wave, is the only ready flow. The maintainer's word of 22:48: Claude seats have no limit in points; one fresh Claude seat is added (CEDAR1). New in this flow: GALENA2 and CEDAR1 (new chats); GROVE2, GORGE2 and GRANITE2 join rounds. GCR6 works its last wave, in ordinary mode. Fable seats: COBALT1 and COPPER1, with the steward three.
 
 **State at 18:47, 2027-01-01.** The third live wave is digested ([CLDC1/32](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-32-int.md)). Flow CLDC1/33, a reading wave of eleven launches, is the only ready flow. GCR6 is retired. GLADE1 and GRANITE2 reach their limits with this wave, and GROVE2 and GORGE2 will have one point left: the next live wave needs new GPT seats.
+
+**State at  20:06, 2027-01-01.** The reading wave returned eleven of eleven and is digested ([CLDC1/35](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-35-int.md)). GLADE1 and GRANITE2 are retired; GROVE2 and GORGE2 have one ordinary wave left. Flow CLDC1/36, the fourth live wave, is the only ready flow: twelve launches, five of them new chats (GRANITE3, GORGE3, GROVE3, GLADE2; CLIFF1 as the fresh Claude seat). Reading is light from now (note 14 of [live collaboration](live-collaboration.md)).
 
 The [earlier launch sheets, §§2a–2l](https://github.com/aaronksolomon/collatz-murmuration/blob/fcf351c42b95a7250f0de621da1229c3037ddb45/docs/research/structure-program/seat-roster.md)
 preserve the original sentences and schedules for reference. Use only the
@@ -185,15 +188,16 @@ takeover in CLDC1/08 preserves the seat ID.
 | GORGE1 | GPT | 5 | 2 | 7 | Past the limit |
 | GEODE1 | GPT, literature | 15 (about six waves) | 0 | about 6 | Past the limit for a literature seat |
 | GCR6 | GPT | 4 | 1 | 5 | **Retired 2027-01-01 at the limit.** Its closing block is in GCR6/03 |
-| GLADE1 | GPT | 2 | 2 | 4 | One point left; the reading wave of flow CLDC1/33 is its last |
+| GLADE1 | GPT | 3 | 2 | 5 | **Retired 2027-01-01 at the limit.** Its handoff is in GLADE1/03 |
 | COPPER1 | Claude Fable | 11 | 3 | 14 | Continues; a cold check opens each wave |
 | COBALT1 | Claude Fable | 8 | 3 | 11 | Continues; a cold check opens each wave |
-| COMET1 | Claude Opus | 8 | 3 | 11 | Continues; a cold check opens each wave |
-| CAIRN1, CYGNUS1 | Claude Opus | 7 | 3 | 10 | Continue; a cold check opens each wave |
-| CCR1, CCR2 | Claude Opus | 4 | 2 | 6 | Continue |
-| GROVE2, GORGE2, GRANITE2 | GPT (GRANITE2: desk) | 2 | 1 | 3 | Two points left for GROVE2 and GORGE2; one for the desk, whose last wave is flow CLDC1/33 |
-| GALENA2 | GPT | 1 | 1 | 2 | Three points left |
-| CEDAR1 | Claude Opus | 1 | 1 | 2 | The fresh Claude seat of rule 4a; did as well as the long-running seats ([digest](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-32-int.md) §4) |
+| COMET1 | Claude Opus | 9 | 3 | 12 | Continues; a cold check opens each wave |
+| CAIRN1, CYGNUS1 | Claude Opus | 8 | 3 | 11 | Continue; a cold check opens each wave |
+| CCR1, CCR2 | Claude Opus | 5 | 2 | 7 | Continue |
+| GROVE2, GORGE2 | GPT | 3 | 1 | 4 | One point left each: one ordinary wave, no live wave. Successors GROVE3 and GORGE3 enter with flow CLDC1/36 |
+| GRANITE2 | GPT, desk | 3 | 1 | 4 | **Retired 2027-01-01 at the desk's limit.** Its handoff is in GRANITE2/02; successor GRANITE3 |
+| GALENA2 | GPT | 2 | 1 | 3 | Two points left: the live wave of flow CLDC1/36 is its last |
+| CEDAR1 | Claude Opus | 2 | 1 | 3 | The fresh Claude seat of rule 4a; did as well as the long-running seats ([digest](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-32-int.md) §4) |
 | CITRINE1, CINDER1, CLOVER1, CHALK1, CRANE1 | Claude | 2 | 0 | 2 | Under; not in use |
 
 **What follows, for the maintainer to confirm.** The four long-running GPT seats are past the limit: GALENA1, GROVE1, GORGE1 and GEODE1. The steward will not put them in a flow again unless the maintainer says otherwise. Their groups keep a GPT seat where one was phased in yesterday (GCR6 in digits, GLADE1 in other rings). The towers, the pairs and the desk need new GPT seats: GROVE2, GORGE2 and a new desk seat, each to enter as a reader.
@@ -287,3 +291,4 @@ and group them in the **Collatz** sidebar section.
 - 2026-12-31, 22:57. §3b: rule 3 changed and rule 4 withdrawn for Claude seats on the maintainer's word; rule 4a added (one fresh Claude seat). Flow CLDC1/31 issued. GALENA2 and CEDAR1 reserved.
 - 2027-01-01, 00:20. Flow CLDC1/31 closed: fourteen of fourteen rows read `awaiting-resume`. Points and the state paragraph wait for the digest.
 - 2027-01-01, 18:47. Points brought up to date after the third live wave; GCR6 retired. Flow CLDC1/33 issued.
+- 2027-01-01, 20:06. Flow CLDC1/33 closed. Points brought up to date; GLADE1 and GRANITE2 retired. Flow CLDC1/36 issued. Rows reserved: GRANITE3 in `pa01`, GORGE3 in `xp01`, GROVE3 in `bi01`, GLADE2 and CLIFF1 in `fm01`.
