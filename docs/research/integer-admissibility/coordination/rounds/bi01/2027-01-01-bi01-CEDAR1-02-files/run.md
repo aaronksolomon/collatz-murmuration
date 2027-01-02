@@ -19,3 +19,14 @@ Program: [sfold.py](sfold.py), my own, written from the definition of the pair c
 - **R2** (`python3 sbox.py 13 131072 1024 > R2.out`): G's rectangle and A's depth. **Prediction:** an enclosure equal to A's to about 6 digits (/bin/bash.244062<s<0.245931$; CCR1 run 3: /bin/bash.244063$ to /bin/bash.245931$), since the chain, box and depth are the same and only the rounding differs. **Refutation of A:** a certified enclosure disjoint from A's.
 - **R3** (`python3 sbox.py 10 32768 1024 > R3.out`): a smaller rectangle. **Prediction:** a wider enclosure that still contains A's.
 - **R4** (`python3 sbox.py 16 1048576 1024 > R4.out`, if R2 takes under 8 minutes): a larger rectangle. **Prediction:** a narrower enclosure inside A's; its width tells how much of A's error is the box.
+- **C2** — started 19:18, finished at once, exit 0: folded and unfolded payoffs agree at every depth to 22 ([C2.out](C2.out)). Held.
+- **Timing probe** — at 19:18, `python3 sbox.py 13 131072 128` (R2's command at depth 128), printed to the terminal and not kept; it gave the same depth-128 line as R2. I count it as a run. Runs used: 4 of 8.
+- **R2** — started 19:19, finished by 19:23, exit 0 ([R2.out](R2.out)). **Held, exactly:** $S=282462127631870479$ and $E=1076904365672616$ in units $2^{-60}$, which are test A's two integers to the unit; so $0.244063\le s\le0.245931$.
+- **R3** — started 19:19, finished by 19:23, exit 0 ([R3.out](R3.out)): $s\in[0.243216,0.246785]$, wider than A's and containing it. Held. Runs used: 6 of 8.
+
+## R5 — run without a committed prior record (disclosed)
+
+At 19:26 I wrote R5's record into a shell command whose unquoted text the shell tried to expand; the append failed, and I did not see that before starting the run. **So R5 ran without a committed record.** What I had written, for the reader to weigh: command `python3 shell.py 13 131072 10 32768 > R5.out` ([shell.py](shell.py)); exhaustive over every state of G's outer box outside its inner box, both frames, both coins; prediction "no entering step outside $B=\{|g|=10$ or $2|z|+3^{|g|}>32768\}$", from my derivation $2|z|+3^{|g|}\ge Z_I+1$; refutation: any violation.
+
+- **R5** — 19:26, exit 0 ([R5.out](R5.out)): 1,483,342 entering steps checked, **none outside $B$**. Runs used: 7 of 8.
+- **R4** — started 19:23 (after R2 was seen to take under 8 minutes), finished by 19:44, exit 0 ([R4.out](R4.out)). **Held:** $282039505436998438\le2^{60}s\le282881859926332756$, i.e. $0.2446303\le s\le0.2453609$, narrower than A's and inside it. Runs used: **8 of 8** (C1, R1, the timing probe, C2, R2, R3, R4, R5); no further computation from this seat in this wave. C1 and R1 produced no output files worth keeping.
