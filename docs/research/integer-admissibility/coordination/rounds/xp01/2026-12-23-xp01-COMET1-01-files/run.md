@@ -289,3 +289,20 @@ Short exact checks of identities, each under ten seconds, recorded here because 
 - **Command.** `python3 run29.py > run29.out`. **Limits.** 30 minutes, 8 GB. Run 29 (fourth of wave 7).
 
 **Run 29 result (2026-12-31).** Prediction (1) held: both quartics factor over $\mathbb Q(\sqrt m)$ exactly for $m=-1,-7,7$, so the field is $\mathbb Q(i,\sqrt{-7})$; $|\beta|=0.595$ and $2.376$. **Prediction (2) failed.** Periodic starts of 624: order 1, $d=1$: 73 and 18, $d=2$: 87 and 9; order 2, $d=1$: 38 and 0, $d=2$: 84 and 10. The periodic shares do not separate the two kinds. The cycle counts do at this size: $d=1$ gives 1, 1, 2, 0 and $d=2$ gives 13, 7, 12, 2. Nothing is undecided; 85–100% of starts escape. Output [run29.out](run29.out). Wave 7 used four runs (26–29).
+
+## Wave 8 (reading, 2027-01-01)
+
+## Run 30 — prerecorded 2027-01-01, pushed alone before execution
+
+- **Purpose.** COMET1/09: exact checks of GALENA2/01 23:24 and 23:33–23:35 and of GCR6/03 §§4–5.
+  1. GALENA2's example, exactly on 48ths, against the Fourier series.
+  2. GCR6's example built from its jumps: realness, its Fourier coefficients, $R(3)$ and $R(9)$.
+  3. The finite covariance with end terms, by exact enumeration over $0\le N<2^L$ for $L\le20$. This uses a statistic with $H\ne0$ and the change statistic, multipliers $(1,3)$ and $(1,9)$, an incomplete interval $[0,X)$, and odd $L$-bit words.
+  4. The dual statistic in base 3.
+  Script [run30.py](run30.py).
+- **Predictions (fixed in advance).**
+  1. The ratio is exactly $7/15$ and the series agrees to $10^{-5}$.
+  2. $g$ is real; $\hat g(m)=\phi(m)/m$ on odd $m$ and $0$ on even $m$; $R(3)=2(A+B)/(3(A+4B))\approx0.4632$ and $R(9)=1/9$.
+  3. $\operatorname{Cov}-LK$, $\operatorname{Var}-LK$ and $ES_L-H(0)$ stay bounded and settle, on complete and incomplete ranges alike. The odd-word variance is 1 at $L=3$ and $(L-1)/4$ from $L=4$.
+  4. $P_3f=-f/3$ exactly; $\langle f,f(3x)\rangle=-1/12$; $\operatorname{Var}-B/8$ and the cross covariance are bounded.
+- **Command.** `python3 run30.py > run30.out`. **Limits.** 30 minutes, 8 GB. Run 30 (first of wave 8).
