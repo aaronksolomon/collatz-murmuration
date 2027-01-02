@@ -86,3 +86,30 @@ C74 survived. The high prediction **failed** at 63 and 64. The earlier search at
 Registered 982c00a51159, code 3524241a7ea5, [14 interval rows](checks.csv) 87dae63dcff1. Exit zero within one minute. All **182** listed extremal witnesses matched direct arbitrary-precision scores across widths 8–64. The special-class checks and all 81,760 stronger endpoint comparisons passed. In the C75 domain, additional maximizers outside its four classes occurred at 16, 17, 22 and 26 while a named maximizer was present. At 63 and 64 no named maximizer remained.
 
 For the two rational sequences, all 14,075,946 comparisons in the certified periodic range matched. Both total-error tests passed, and the share for $5/7$ exceeded one half at every tested size. The worst absolute deviation per row was between 0.774 and 0.775, at $5/7$ and $j=2048$. There were disagreements above the real cutoff but outside the certified range at every width. The two prediction numerators in the CSV have the common denominator in that row. The lower excess is twice the difference from half on $k\le\lfloor h\rfloor$. The mismatch count tests $k-1>h$ against the purely periodic pattern, using the clipped height. The first pair gives zero-based time and interface $k$ between bits $k-1,k$.
+
+### Run 5 outcome · complete
+
+Registered 209f9b4a7cc5, [source](plain.cpp) ecd85d1d3570. Exit zero within the time limit. All 17,178,820,608 odd inputs over widths 21–34 were scored without pruning. The six output fields (including the complete ordered seed lists) agreed byte for byte with the corresponding columns of [Run 1](columns.csv) at all 14 widths. This includes both maximizers at 26. Together with Run 1's literal checks, the unpruned comparison covers 8–34.
+
+### Run 7 outcome · complete
+
+Registered da7105868170, [source](overlap.py) 20c14a0fdb3b. Exit zero in under a minute. All direct controls passed. Both predictions held. The 1,984 widths account for 10,731,696 signed phase evaluations by the parameters above. The least score at a competing phase exceeded the better signed unit score at **every** width. The smallest gap was 15 at $j=68$, from 774 to 789 at $b=1,s=-2$. At the two endpoints the comparisons were 699 versus 721 and 681850 versus 682504, also with $b=1,s=-2$.
+
+For the maximum, adding $s=-3$ to $s=0,1$ at $b=7$ left the benchmark unchanged throughout this range. The table gives **all** ties or improvements by an outside phase, keeping one best challenger per affected width. The challenger denotes the better sign of $3^s/b\bmod 2^j$. In a tie between challengers the script takes the largest $(b,s)$ in lexicographic order.
+
+| $j$ | $J$ | Benchmark | Challenger | $b$ | $s$ | Gain |
+|---:|---:|---:|---:|---:|---:|---:|
+| 65 | 42 | 1557 | 1558 | 7 | -6 | 1 |
+| 66 | 43 | 1619 | 1620 | 7 | -5 | 1 |
+| 67 | 43 | 1648 | 1649 | 7 | -5 | 1 |
+| 68 | 44 | 1710 | 1710 | 7 | -6 | 0 |
+| 69 | 45 | 1762 | 1773 | 7 | -7 | 11 |
+| 70 | 45 | 1792 | 1801 | 7 | -7 | 9 |
+| 71 | 46 | 1858 | 1863 | 7 | -8 | 5 |
+| 72 | 47 | 1921 | 1924 | 7 | -9 | 3 |
+| 73 | 47 | 1952 | 1955 | 7 | -9 | 3 |
+| 74 | 48 | 2012 | 2024 | 7 | -10 | 12 |
+| 75 | 48 | 2044 | 2053 | 7 | -10 | 9 |
+| 76 | 49 | 2115 | 2119 | 7 | -11 | 4 |
+
+So 11 strict failures for **both** high rules and one tie with an outside phase. The smallest positive margin in favor of the benchmark was one at 77 and 79. At 2048 it was 1,561,774 against 1,561,405. For full rows regenerate with the registered command. These are comparisons inside the specified family only, sufficient to certify a failure but insufficient to identify the absolute maximum or minimum.
