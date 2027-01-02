@@ -29,3 +29,17 @@ Independently iterate in $\mathbb Z[\tau]$ for each divisor sign on $\tau$ and e
 ```sh
 timeout 120 python3 orders.py > orders.csv
 ```
+
+**B report before cross-check.** The [reported output](orders.csv) ends normally, status 0. The scan reports 200 orders, norm-two divisors only at 4, 7, 8, and eight hits, all at 7. Both comparisons at depth 80 report agreement (144, 196). No excess line or internal failure. Treat the individual counts as provisional until the independent representation check below.
+
+## C · Independent representations of A and B
+
+**Before execution.** [cross.js](cross.js) uses the same ranges as A and B. Invert all four-bit words to produce pairs of residues, then count intercepts for each slope. For the norm pairs scan both coordinates from $-4$ to $4$ (the norm formula for $d\ge3,h\le4$ puts them inside) and solve the multiplication matrix. For the quadratic maps lift the even root of $X=2+X^2$ modulo $2^{80}$ by iteration. Use its image to propagate the graph instead of iterating in a power basis. For the ramified control compute the critical word in two coordinates over that binary quotient for each residue modulo $2^{\lceil r/2\rceil}$ and recover its unique integer residue by backward iteration. The working precision exceeds the 12 required bits.
+
+**Decision.** Compare all histogram bins and identity maxima with A and all norm pairs and word rows with B. For any disagreement preserve both records, withdraw the affected numerical claims pending resolution and locate the first discrepancy. Check for Fibonacci excesses. Abort on loss of invertibility, a failed check, a missing marker or more than 20000 survivors in a row.
+
+**Execution.** Local V8 with BigInt and small exact integer indices, one process. Call `check()` with no input. Reproduction in a CommonJS directory below. Limit 60 seconds, 8 GB ceiling. Working lists are capped as above. One bounded pass with final `done` required.
+
+```sh
+timeout 60 node cross.js > cross.csv
+```
