@@ -11,3 +11,13 @@
 **Predictions and stops.** I expect C74 and the attainment clause of C75 to survive. Extra ties are recorded separately. A smaller or greater score is adverse and is kept. A failed control, coverage or witness check stops the run. No discards. Only completed widths count. If time expires, the rest are open.
 
 **Execution.** Apple Clang 17, C++20, single worker. From this directory compile [columns.cpp](columns.cpp) with `clang++ -std=c++20 -O3 -Wall -Wextra columns.cpp -o columns`. Run `timeout 580 ./columns 8 46 540 > columns.csv 2> progress.log` in a connected background job with 600 seconds total allowed, 1 GB maximum by construction. Work arrays have fixed small dimensions. A cap of 8,192 representatives per tie list stops any overflow. Flush completed rows and checkpoint visited nodes, best scores and witnesses at intervals of at most $2^{21}$ visited nodes. No raw logs posted. An interrupted width is never counted as exhaustive. Check the last completed width and exit status. Freeze code separately before starting.
+
+### Run 1 outcome · complete
+
+Registered d4cc7f1e543a, frozen source 1c4d31f8a491, [all 39 rows](columns.csv) 91f413c50fe0. Exit zero, terminal width 46, under one minute. The 81,760 carry-window checks passed, as did complete direct comparisons for 8 through 20, including all ties. No counterexample to C74 or to the attainment clause of C75. The narrow seventh fails at 26 in the C75 range. At 46, visited 27,877,369 nodes, directly scored 4 representative leaves and eliminated 17,592,186,044,412 representatives by strict bounds. The two signs account for 35,184,372,088,832 seeds. Scores 365 and 787. No omitted widths.
+
+Columns `min,max` are actual extrema, `argmin,argmax` list every witness as a space-separated string of decimal integers. Flags `unit,sevenths,one_or_three_sevenths` record attainment by the specified classes (1 means yes), not uniqueness. Node and leaf counts are before sign expansion. Parse integers exactly.
+
+## Run 2 · preregistration · larger widths
+
+Same population, tests, program and criteria, widths 47 through 60 inclusive. Use `timeout 750 ./columns 47 60 710 > larger.csv 2> larger.log` with the same compiler, source and connected background execution as Run 1. The cap is 780 seconds and 1 GB, no concurrent search. Preserve complete rows and progress if interrupted. In particular scrutinize the transition to more than 32 rows and compare the search-only observations at 48 with the exact extrema. I expect both attainment claims to persist. A counterexample is retained even if a later width times out. The independent direct comparison of all inputs remains confined to widths up to 20 in Run 1.
