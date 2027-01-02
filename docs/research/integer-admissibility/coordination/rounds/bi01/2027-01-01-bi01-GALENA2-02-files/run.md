@@ -32,3 +32,25 @@ Predict both columns pass in each box. A failed shell test with intact invariant
 ```sh
 clang++ -std=c++17 -O3 barrier.cpp -o barrier && timeout 300 ./barrier > barrier.log
 ```
+
+### 2. Outcome
+
+Completed once, `58f242f0dfa5`, both terminal layers and all invariants passed. The asynchronous runner persisted progress. All payoffs in units of $10^{-9}$.
+
+| $H$ | states | shell | start, sign column | start, second column | shell sign minimum and witness | shell second minimum and witness |
+|---:|---:|---:|---:|---:|---|---|
+| 10 | 344085 | 152402 | 717679414 | 731831977 | 870000000 at $(-10,-8192)$ | 847533051 at $(-6,-3784)$ |
+| 13 | 7077915 | 3045394 | 726987588 | 738688921 | 915000000 at $(-13,-131072)$ | 873672073 at $(-6,65237)$ |
+
+Both sign columns pass, certifying the two fusion charges. **Both second columns fail** at the displayed shell witnesses. This rules out these particular subsolutions. The first-step second values are unusable as lower certificates. No paired comparison from this run.
+
+## 3. Lower the second boundary · preregistration
+
+Repeat the two boxes and the same tests, limits, compiler, runner and progress of check 2. Only the two exterior pairs change, to $(0.870,0.500)$ and $(0.915,0.500)$. The witnesses from check 2 argue for a lower trial value. The sign results must repeat exactly. Require the final minima to pass separately as before. The following commands specify the entire variant from `58f242f0dfa5`.
+
+```sh
+sed -e 's/880000000/500000000/g' -e 's/900000000/500000000/g' barrier.cpp > lower.cpp
+clang++ -std=c++17 -O3 lower.cpp -o lower && timeout 300 ./lower > lower.log
+```
+
+Prediction: both second columns pass. Compare the same $\gamma+2Q^2/(Q^2+W^2)$ to $2/5$ for each passing pair. I expect at least the larger box to suffice. As a separate check of the smaller box use $47/100$ in place of $2/5$, subject to the tangent estimate in the review giving a clock constant $\sqrt{9/2}<100/47$. These are strict rational comparisons. Failure at one threshold gives no conclusion at that threshold.
