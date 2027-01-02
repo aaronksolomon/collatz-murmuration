@@ -11,3 +11,24 @@ Predict agreement under swapping and both variation charges below one and at lea
 ```sh
 timeout 60 python3.12 -u check.py > prefix.log
 ```
+
+### 1. Outcome
+
+Completed once with source `2719901bae23` in the asynchronous runner. The initial detached launcher did not start the command. The two signs agreed in all 114 nonempty classes across 131072 ordered starts. For a start at $+1$ the counts out of 65536 were 4965 opposite, 16387 fused, 21380 same and 22804 censored. All rational checks passed. Stopped-word total variation in millionths rounded down was 200676 at the higher bias and 183957 at the lower. The block charge was 490831 at either bias. This is a finite check of the coupling inequality, with censorship retained as a fourth outcome.
+
+## 2. Fair boundary inequalities · preregistration
+
+[barrier.cpp](barrier.cpp), Apple clang 17, C++17 with assertions. One serial run, 300 seconds execution, fixed arrays below 200 MiB. Use the asynchronous runner with progress every 32 layers and final witnesses. No imports from other calculations. Fixed integer scale $10^9$, rounding down after adding both child values. Keep both orientations. Coordinates are gap $g$ (second weight minus first) and scaled intercept $z$ of the review. Use every integer state in $|g|\le H,|z|\le Z$. A sign pays 1 and fusion 0 for the first function. A positive sign pays 0, fusion 1 and a negative sign 2 for the second. Positive time is mandatory from $(0,1)$.
+
+| $H$ | $Z$ | layers | exterior sign value | exterior second value |
+|---:|---:|---:|---:|---:|
+| 10 | 8192 | 640 | 0.870 | 0.880 |
+| 13 | 131072 | 1600 | 0.915 | 0.900 |
+
+Set the two exterior constants from layer zero and begin with zero inside except at terminal states. Test the first two steps against direct parities. Check every final nonterminal interior value against a further child average. For each column, require the minimum on the entrance shell to be at least its exterior value. Include $|g|=H$ or $2|z|+3^{|g|}>Z$, excluding multiples of 3 only for $g\ne0$. Report the shell size and minimizing coordinates. No port skips.
+
+Predict both columns pass in each box. A failed shell test with intact invariants rejects that column for that box. A passed first column with exterior value $1-\gamma$ bounds the exterior fusion charge by $\gamma$. At the mandatory first step denote the two lower values by $1-Q$ and $W$. Test whether $\gamma+2Q^2/(Q^2+W^2)<2/5$ for each passing pair, the sufficient strict inequality for the elementary clock. A failed comparison leaves that route inconclusive.
+
+```sh
+clang++ -std=c++17 -O3 barrier.cpp -o barrier && timeout 300 ./barrier > barrier.log
+```
