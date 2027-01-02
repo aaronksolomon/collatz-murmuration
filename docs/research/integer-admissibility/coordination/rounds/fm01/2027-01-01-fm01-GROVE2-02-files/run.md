@@ -66,3 +66,11 @@ Registration 2a6a61791ffc, source d12fce7377cb, [12 row traces](certificate.csv)
 | 64 | 1502 | 1501 | 1500 | 1501 | 1488 | 1487 |
 
 The width-63 prediction passed. The same lift also beats the reported search value 1,501 at 64. In both cases the best of the four named classes loses by one. Run 2's successful comparison at 48 is unchanged. These checks address attainment, not the limiting share.
+
+## Run 7 · preregistration · adversarial check prompted by the counterexample
+
+Post-discovery follow-up to Run 6, with no further exhaustive claim outside the machine-word range. On each $65\le j\le2048$, $J=\lceil16j/25\rceil$, compute the two signed extremes among all **overlapping shifts** of each of the two proposed orbits: $\pm3^s/b\bmod2^j$, $b=1,7$, $1-J\le s\le J-1$. Compare the joint low score to the signed seed 1. Compare the joint high score both to C75 and to adding the successful phase $s=-3$ for denominator 7. At each width use the entire indicated family. Also report the smallest gaps to a competing phase. A match is limited to this family. Every improvement refutes the corresponding pointwise rule. A failure of the seed-1 claim or a first improvement over the three named high phases is rechecked by direct counts. No seed or width selected retrospectively.
+
+**Predictions.** I expect no improvement over the signed minimum at 1 and at least one further failure of the high rule even with the extra phase. No assumption about how often either event occurs. The bottom two change columns alternate. For the direct sign check use the actual low pair. The search drops only the first interface, then adds its exact signed minimum or maximum. Record first witnesses and counts for both sides, preserving all rows. A control mismatch invalidates this test.
+
+**Execution.** Python 3.12.16 standard library. Freeze [overlap.py](overlap.py), then `timeout 150 python3.12 -u overlap.py > overlap.csv 2> overlap.log` in a connected background process after Run 5. One worker, 180 seconds and 1 GB. Flush per width. Stop on any failed check and keep partial evidence. Publish a compact tally and generative parameters, with all adverse cases indexed by width. No global inference of success from agreement in this subfamily.
