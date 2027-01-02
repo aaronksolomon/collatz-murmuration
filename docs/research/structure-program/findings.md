@@ -276,6 +276,17 @@ Digest: [pm01 CLDC1/28](../integer-admissibility/coordination/rounds/pm01/2026-1
 - **Other rings:** the two laws of confinement and Proposition R accepted. New and unread: the gap $p-2$ above the minimal total in the control (confirmed exhaustively at length 32 by the steward), and a criterion for which orders carry a critical multiplier.
 - **Method:** the new seats did as well as any; every long-running seat had lost something about the program around it; the public-record rule held in every commit.
 
+## 5m. The third live wave (2026-12-31 to 2027-01-01, flow CLDC1/31)
+
+Digest: [pm01 CLDC1/32](../integer-admissibility/coordination/rounds/pm01/2027-01-01-pm01-CLDC1-32-int.md). Four groups, a desk, one outside reader; fourteen of fourteen returned. Nothing here is reviewed; a reading wave (flow CLDC1/33) follows.
+
+- **The digit law** of the steward's notes CLDC1/29 and CLDC1/30 split in three. For a random integer it is a theorem, character by character, and false as a bound for mixtures. For one orbit at a uniform phase the second moments, a Gaussian limit and the independence of fixed patterns are proved on two outside theorems. Pointwise in the seed it fails, at the seeds 2-adically close to rationals of small height: the poorest window is that of $\pm1$, the richest that of $\pm\tfrac17$, and every window has at most two thirds of its cells changed.
+- **A reduction:** if the seed 1 is always poorest (C74), C63 and C45 follow from C65.
+- **Pairs:** $1.168776<E_{+1}N_-<1.196025$; a cusp in the bias at the fair law.
+- **Critical orders:** the confinement proportion is the same in every critical quartic order; every critical quartic other than the two towers is opposed; $\mathbb Z[\tau]$ is the only critical quadratic ring.
+- **Towers:** no step on the number of clusters by counting; a window theorem with bounded error; conjecture C77.
+- **Method:** a fresh Claude seat did as well as the long-running ones on a new object. The public-record rule held.
+
 ## 6. Proposals by the steward
 
 An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm01/2026-12-18-pm01-GCR1-01-rev.md) of 2026-12-18, read the program map, the six round setups and the conjecture ledger, and corrected statements in each. Its own arguments (a compact description of native chains inside a level; exact baselines for Mahler's problem and for collisions; a digit-change identity; an exactly critical system with carries) are **candidates, checked in part by the steward's programs and not yet reviewed by a seat**.
@@ -302,3 +313,4 @@ An independent review, [GCR1/01](../integer-admissibility/coordination/rounds/pm
 - 2026-12-29, 19:09. §5j added: the reading wave.
 - 2026-12-29, 22:13. §5k added: the second live wave, first digest.
 - 2026-12-31, 22:34. §5l added: the reading wave on the twelve statements.
+- 2027-01-01, 18:47. §5m added: the third live wave.

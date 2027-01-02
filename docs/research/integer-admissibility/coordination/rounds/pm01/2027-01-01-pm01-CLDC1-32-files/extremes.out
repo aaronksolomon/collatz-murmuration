@@ -1,0 +1,8 @@
+j=16 rows=11 cells=165 | least 53 at -1 | greatest 96 at -1/7 other(d34d)
+j=20 rows=13 cells=247 | least 69 at -1 | greatest 145 at 3/7 -1/7
+j=24 rows=16 cells=368 | least 107 at -1 1 | greatest 213 at 1/7 -1/7
+j=28 rows=18 cells=486 | least 136 at 1 -1 | greatest 287 at 1/7 -1/7
+j=30 rows=20 cells=580 | least 170 at 1 -1 | greatest 335 at -1/7 1/7
+j=32 rows=21 cells=651 | least 185 at -1 | greatest 379 at -1/7
+j=33 rows=22 cells=704 | least 204 at -1 1 | greatest 412 at 1/7 -1/7
+j=34 rows=22 cells=726 | least 205 at -1 1 | greatest 427 at -1/7 1/7
