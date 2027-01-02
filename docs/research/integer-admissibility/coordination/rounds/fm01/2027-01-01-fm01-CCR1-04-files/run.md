@@ -24,3 +24,9 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 9, reading. Supports [the review](../202
   The sign is immaterial, since $-1\in A$.
 - **Command.** `python3 -I power.py > power.txt`.
 - **Limits.** 650 cases, exact rationals; seconds.
+
+## Outcomes (appended after both runs)
+
+- **Run 1, passed.** 650 irreducible, totally complex quartics. The discriminant identity holds in all 650. The float identities hold in all 650, and the float and exact tests agree in all 650. Exactly two cases have both squared moduli at least 1, $x^4\pm x^2+2$. The run 26 rows appear with their moduli. About 6 seconds. [`members.txt`](members.txt).
+- **Run 2, passed.** $\mu$ is integral in $E$ in all 650 cases. Its membership in $\mathbb Z[\beta]$ agrees with D's prediction in all 650, of which 572 have $\mathbb Z[\beta]\subsetneq E$. Seconds. [`power.txt`](power.txt).
+- Two runs of the eight allowed.
