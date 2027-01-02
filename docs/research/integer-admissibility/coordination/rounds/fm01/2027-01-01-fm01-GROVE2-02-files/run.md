@@ -55,3 +55,14 @@ Run 3 has completed width 63 with a potential counterexample to C75. This is a p
 **Predicate.** For $j=63,64$ compute every internal change count on all $J=41$ rows of each seed $\pm3^s/7\bmod2^j$ for $s=-3,0,1$. Recover each seed by ordinary modular arithmetic. Check the shift identity and re-evaluate the four C75 totals. Expect the positive $s=-3$ lift at 63 to reach 1,475 and beat all four. At 64 compare the same phase choices with the reported score 1,501. Keep both outcomes. A mismatch suspends the affected claim. The 64 check does not decide the maximum by itself.
 
 **Method.** Literal bit comparisons by integer division of each unreduced product. No machine-word truncation, no input files. Use `timeout 20 python3.12 -u certificate.py > certificate.csv` with Python 3.12.16 in a connected background process. Limit 30 seconds, 1 GB, flush each trace. Freeze [certificate.py](certificate.py) before execution. This short check of an already reported row may finish while the final width of Run 3 is still in progress. Runs 4 and 5 remain sequenced as above.
+
+### Run 6 outcome · C75 fails at both widths
+
+Registration 2a6a61791ffc, source d12fce7377cb, [12 row traces](certificate.csv) cfb29b5fb283. Exit zero in under a second. Each trace has 41 weights. All four overlap checks passed. No cell at a pad was counted. These are exact, independently checkable comparisons even without a global enumeration.
+
+| Width | $1/189$ | $-1/189$ | $1/7$ | $-1/7$ | $3/7$ | $-3/7$ |
+|---|---:|---:|---:|---:|---:|---:|
+| 63 | 1475 | 1474 | 1473 | 1474 | 1461 | 1460 |
+| 64 | 1502 | 1501 | 1500 | 1501 | 1488 | 1487 |
+
+The width-63 prediction passed. The same lift also beats the reported search value 1,501 at 64. In both cases the best of the four named classes loses by one. Run 2's successful comparison at 48 is unchanged. These checks address attainment, not the limiting share.
