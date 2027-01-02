@@ -43,3 +43,5 @@ timeout 120 python3 orders.py > orders.csv
 ```sh
 timeout 60 node cross.js > cross.csv
 ```
+
+**Outcome.** [C output](cross.csv) finished with `done`. Each `inverse` row gives $q$, counts at $0,2,\ldots,16$ and the identity-graph maximum. All eight rows agree with A. All three nonempty divisor rows and all eight norm pairs agree with B. All 100 printed word rows agree between B and C, including the 12 ramified rows. No excesses or failed checks. In particular at $q=3$ and multiplier $1+\tau$, the two signs of the divisor give 144 and 196 at depth 80, as in GLADE1/02. These are checks by two implementations in this review. They do not count as two independent readers.
