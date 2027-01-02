@@ -1,0 +1,9 @@
+G=13 Z=131072 t=  128 S=0.2451097653 exit_net=9.089e-04 unfinished=1.241e-03 charges=2.421e-11 s in [0.242960, 0.247259] exit states 167575
+G=13 Z=131072 t=  256 S=0.2450047843 exit_net=9.151e-04 unfinished=8.751e-05 charges=6.969e-11 s in [0.244002, 0.246007] exit states 167575
+G=13 Z=131072 t=  384 S=0.2449974010 exit_net=9.327e-04 unfinished=6.160e-06 charges=1.142e-10 s in [0.244059, 0.245936] exit states 167575
+G=13 Z=131072 t=  512 S=0.2449968813 exit_net=9.340e-04 unfinished=4.336e-07 charges=1.556e-10 s in [0.244062, 0.245931] exit states 167575
+G=13 Z=131072 t=  640 S=0.2449968447 exit_net=9.341e-04 unfinished=3.052e-08 charges=1.909e-10 s in [0.244063, 0.245931] exit states 167575
+G=13 Z=131072 t=  768 S=0.2449968421 exit_net=9.341e-04 unfinished=2.143e-09 charges=2.187e-10 s in [0.244063, 0.245931] exit states 167575
+G=13 Z=131072 t=  896 S=0.2449968420 exit_net=9.341e-04 unfinished=1.467e-10 charges=2.405e-10 s in [0.244063, 0.245931] exit states 167575
+G=13 Z=131072 t= 1024 S=0.2449968419 exit_net=9.341e-04 unfinished=7.647e-12 charges=2.542e-10 s in [0.244063, 0.245931] exit states 167575
+FINAL G=13 Z=131072 n=1024: D*s in [281385223266197863, 283539031997543095] with D = 2^60; S = 282462127631870479, E = 1076904365672616

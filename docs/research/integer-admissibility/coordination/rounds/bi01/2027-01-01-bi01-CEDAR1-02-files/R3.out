@@ -1,0 +1,9 @@
+G=10 Z=32768 t=  128 S=0.2450820625 exit_net=1.663e-03 unfinished=8.766e-04 charges=5.216e-12 s in [0.242543, 0.247621] exit states 26438
+G=10 Z=32768 t=  256 S=0.2450032814 exit_net=1.779e-03 unfinished=2.887e-05 charges=1.502e-11 s in [0.243196, 0.246811] exit states 26438
+G=10 Z=32768 t=  384 S=0.2450006911 exit_net=1.784e-03 unfinished=9.485e-07 charges=2.472e-11 s in [0.243216, 0.246786] exit states 26438
+G=10 Z=32768 t=  512 S=0.2450006059 exit_net=1.784e-03 unfinished=3.117e-08 charges=3.391e-11 s in [0.243216, 0.246785] exit states 26438
+G=10 Z=32768 t=  640 S=0.2450006031 exit_net=1.784e-03 unfinished=1.023e-09 charges=4.149e-11 s in [0.243216, 0.246785] exit states 26438
+G=10 Z=32768 t=  768 S=0.2450006031 exit_net=1.784e-03 unfinished=3.272e-11 charges=4.673e-11 s in [0.243216, 0.246785] exit states 26438
+G=10 Z=32768 t=  896 S=0.2450006030 exit_net=1.784e-03 unfinished=5.877e-13 charges=4.966e-11 s in [0.243216, 0.246785] exit states 26438
+G=10 Z=32768 t= 1024 S=0.2450006030 exit_net=1.784e-03 unfinished=0.000e+00 charges=4.994e-11 s in [0.243216, 0.246785] exit states 26438
+FINAL G=10 Z=32768 n=1024: D*s in [280409235486437906, 284523692307565842] with D = 2^60; S = 282466463897001874, E = 2057228410563968
