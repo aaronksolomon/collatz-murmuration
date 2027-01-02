@@ -1,0 +1,86 @@
+rows 400000: 4S/J^2 = 1.584973; log2(3) = 1.584963
+rows from 200, standardized: mean -0.0018, variance 0.9953
+  lag 1: correlation -0.3321; (-1/3)^k = -0.3333
+  lag 2: correlation +0.1113; (-1/3)^k = +0.1111
+  lag 3: correlation -0.0396; (-1/3)^k = -0.0370
+  lag 4: correlation +0.0143; (-1/3)^k = +0.0123
+  lag 5: correlation -0.0054; (-1/3)^k = -0.0041
+sums over 100 rows: variance 0.493 from 3998 blocks; predicted 0.5
+j = 63, rows 41
+  seed      1: 669 changes
+  seed     -1: 668 changes
+  seed    1/7: 1473 changes
+  seed   -1/7: 1474 changes
+  seed    3/7: 1461 changes
+  seed   -3/7: 1460 changes
+  seed  1/189: 1475 changes
+  seed -1/189: 1474 changes
+j = 64, rows 41
+  seed      1: 670 changes
+  seed     -1: 669 changes
+  seed    1/7: 1500 changes
+  seed   -1/7: 1501 changes
+  seed    3/7: 1488 changes
+  seed   -3/7: 1487 changes
+  seed  1/189: 1502 changes
+  seed -1/189: 1501 changes
+C43 ratios and the mean square of the notes
+  v=9 m=14 K=2002 G=36067: ordered pairs 104, ratio 0.936; mean |S|^2/K = 0.996; loudest 0.326 K at h/G near 11/27
+  v=10 m=16 K=8008 G=124585: ordered pairs 430, ratio 0.835; mean |S|^2/K = 0.989; loudest 0.300 K at h/G near 4/27
+  v=11 m=17 K=12376 G=308219: ordered pairs 544, ratio 1.095; mean |S|^2/K = 1.004; loudest 0.312 K at h/G near 2/27
+  v=12 m=19 K=50388 G=1055729: ordered pairs 2352, ratio 0.978; mean |S|^2/K = 0.999; loudest 0.283 K at h/G near 13/27
+  v=13 m=21 K=203490 G=3691475: ordered pairs 9616, ratio 0.857
+Local factor times size factor, against the note itself (in units of K)
+  v=12: note, q, p, local, size, product
+    0.283   27  14  0.264  0.831  0.220
+    0.283   27  13  0.264  0.831  0.220
+    0.189   81  65  0.162  0.688  0.111
+    0.189   81  16  0.162  0.688  0.111
+    0.182  243 149  0.176  0.996  0.175
+    0.182  243  94  0.176  0.996  0.175
+    0.178   81  13  0.208  0.971  0.202
+    0.178   81  68  0.208  0.971  0.202
+    loudest at q=16: 0.165 at p=1; local 0.132, size 0.684, product 0.090
+    loudest at q=32: 0.172 at p=19; local 0.089, size 0.538, product 0.048
+    loudest at q=64: 0.166 at p=25; local 0.043, size 0.385, product 0.017
+    denominators prime to 6: loudest 1.1 sqrt(K); G mod 5 = 4
+  v=13: note, q, p, local, size, product
+    0.256   27  10  0.252  0.785  0.198
+    0.256   27  17  0.252  0.785  0.198
+    0.171  243 145  0.165  0.994  0.164
+    0.171  243  98  0.165  0.994  0.164
+    0.166   81  77  0.156  0.630  0.099
+    0.166   81   4  0.156  0.630  0.099
+    0.163   81  17  0.199  0.957  0.190
+    0.163   81  64  0.199  0.957  0.190
+    loudest at q=16: 0.151 at p=11; local 0.117, size 0.626, product 0.073
+    loudest at q=32: 0.149 at p=17; local 0.076, size 0.479, product 0.037
+    loudest at q=64: 0.133 at p=13; local 0.038, size 0.333, product 0.013
+    denominators prime to 6: loudest 8.0 sqrt(K); G mod 5 = 0
+Small prime factors of G
+  v=9 G=36067: no prime factor below 2000
+  v=10 G=124585: p=5: 4.3 sqrt(K)
+  v=11 G=308219: no prime factor below 2000
+  v=12 G=1055729: p=131: 2.6 sqrt(K)
+  v=13 G=3691475: p=5: 8.0 sqrt(K); p=149: 2.1 sqrt(K); p=991: 1.6 sqrt(K)
+  v=14 G=8977273: p=37: 0.6 sqrt(K)
+Mean and extremes over all residues
+  depth 1: mean 1.3333; (4/3)^k = 1.3333; least 0.75, greatest 1.50 of the mean
+  depth 2: mean 1.7778; (4/3)^k = 1.7778; least 0.56, greatest 1.69 of the mean
+  depth 3: mean 2.3704; (4/3)^k = 2.3704; least 0.42, greatest 1.69 of the mean
+  depth 4: mean 3.1605; (4/3)^k = 3.1605; least 0.63, greatest 1.90 of the mean
+  depth 5: mean 4.2140; (4/3)^k = 4.2140; least 0.47, greatest 1.90 of the mean
+  depth 6: mean 5.6187; (4/3)^k = 5.6187; least 0.53, greatest 1.78 of the mean
+  depth 7: mean 7.4915; (4/3)^k = 7.4915; least 0.53, greatest 1.87 of the mean
+  depth 8: mean 9.9887; (4/3)^k = 9.9887; least 0.50, greatest 1.80 of the mean
+Single trees to depth 50: z_k = (3 N_k - 4 N_{k-1}) / sqrt(2 N_{k-1}), k = 13..50
+  root    1: rms 0.36, 0.32, 0.34 in three depth ranges; greatest |z| 0.81; lag-1 correlation -0.54
+  root    5: rms 0.60, 0.62, 0.56 in three depth ranges; greatest |z| 1.26; lag-1 correlation -0.48
+  root    7: rms 0.70, 0.52, 0.83 in three depth ranges; greatest |z| 1.30; lag-1 correlation -0.51
+  root   -1: rms 0.36, 0.24, 0.24 in three depth ranges; greatest |z| 0.69; lag-1 correlation +0.28
+  root   11: rms 0.72, 0.55, 0.58 in three depth ranges; greatest |z| 1.36; lag-1 correlation -0.44
+  root   25: rms 0.76, 0.54, 0.55 in three depth ranges; greatest |z| 1.32; lag-1 correlation -0.42
+  root   13: rms 0.93, 0.79, 0.83 in three depth ranges; greatest |z| 1.83; lag-1 correlation -0.47
+  root   17: rms 0.90, 0.82, 0.53 in three depth ranges; greatest |z| 1.90; lag-1 correlation -0.42
+  root   35: rms 0.58, 0.61, 0.40 in three depth ranges; greatest |z| 1.16; lag-1 correlation -0.13
+  root  101: rms 0.51, 0.42, 0.62 in three depth ranges; greatest |z| 1.39; lag-1 correlation -0.18

@@ -1,0 +1,6 @@
+v=12 m=19 G=1055729 K=50388
+  family A: kept 0.743; loudest left  30.83 sqrt(K) at h=200011: 97/512 (offset -0.16; q/G = 0.00048)
+  family B: kept 0.464; loudest left   6.57 sqrt(K) at h=469946: no 3-smooth denominator below G/20
+v=14 m=22 G=8977273 K=319770
+  family A: kept 0.969; loudest left  79.55 sqrt(K) at h=3585649: 409/1024 (offset -0.08; q/G = 0.00011)
+  family B: kept 0.924; loudest left  28.13 sqrt(K) at h=4358270: 26845/55296 (offset +0.08; q/G = 0.00616)

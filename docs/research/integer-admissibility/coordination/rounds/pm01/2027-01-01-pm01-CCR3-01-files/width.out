@@ -1,0 +1,14 @@
+v=12 m=19 G=1055729 K=50388: 172266 fractions
+  width  2: kept 0.464; loudest left   6.57 sqrt(K) at h = G*73/164 +17.8; mean |S|^2/K left 0.400
+  width  4: kept 0.178; loudest left   6.57 sqrt(K) at h = G*73/164 +17.8; mean |S|^2/K left 0.484
+  width  8: kept 0.014; loudest left   5.54 sqrt(K) at h = G*215/233 +120.5; mean |S|^2/K left 0.526
+  width 16: kept 0.000; loudest left   0.95 sqrt(K) at h = G*59/128 -16.1; mean |S|^2/K left 0.904
+  width 32: kept 0.000; loudest left 224.47 sqrt(K) at h = G*0 +0.0; mean |S|^2/K left nan
+  width 64: kept 0.000; loudest left 224.47 sqrt(K) at h = G*0 +0.0; mean |S|^2/K left nan
+v=14 m=22 G=8977273 K=319770: 172266 fractions
+  width  2: kept 0.924; loudest left  28.13 sqrt(K) at h = G*124/241 -8.8; mean |S|^2/K left 0.616
+  width  4: kept 0.851; loudest left  28.13 sqrt(K) at h = G*124/241 -8.8; mean |S|^2/K left 0.629
+  width  8: kept 0.716; loudest left  28.13 sqrt(K) at h = G*124/241 -8.8; mean |S|^2/K left 0.644
+  width 16: kept 0.489; loudest left  28.13 sqrt(K) at h = G*124/241 -8.8; mean |S|^2/K left 0.679
+  width 32: kept 0.202; loudest left  28.13 sqrt(K) at h = G*124/241 -8.8; mean |S|^2/K left 0.708
+  width 64: kept 0.019; loudest left  11.52 sqrt(K) at h = G*33/140 -105.5; mean |S|^2/K left 0.702
