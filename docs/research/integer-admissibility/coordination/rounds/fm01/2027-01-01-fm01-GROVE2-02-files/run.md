@@ -21,3 +21,13 @@ Columns `min,max` are actual extrema, `argmin,argmax` list every witness as a sp
 ## Run 2 · preregistration · larger widths
 
 Same population, tests, program and criteria, widths 47 through 60 inclusive. Use `timeout 750 ./columns 47 60 710 > larger.csv 2> larger.log` with the same compiler, source and connected background execution as Run 1. The cap is 780 seconds and 1 GB, no concurrent search. Preserve complete rows and progress if interrupted. In particular scrutinize the transition to more than 32 rows and compare the search-only observations at 48 with the exact extrema. I expect both attainment claims to persist. A counterexample is retained even if a later width times out. The independent direct comparison of all inputs remains confined to widths up to 20 in Run 1.
+
+### Run 2 outcome · complete
+
+Registration 1331fa28ac06, unchanged code 1c4d31f8a491, [14 integer rows](larger.csv) 2704e41fa3b6. Exit zero within two minutes, terminal width 60. The 81,760 carry-window checks and all witness and coverage checks passed. Both attainment predictions held throughout. The extrema at 48 are 387 and 848, matching the earlier search. At 60 the search visited 3,821,312,887 nodes, scored 6 leaves, excluded 288,230,376,151,711,738 representatives and accounted for both signs, giving $2^{59}$ odd seeds.
+
+## Run 3 · preregistration · finish the 64-bit range
+
+Same extremum questions, intervals for pruning, controls and adverse routing as Run 1. New widths 61 through 64 inclusive. Expect both claims to hold and the extrema at 64 to match the authors' search. Keep any mismatch. First rebuild from the frozen source with `patch -s -o wide.cpp columns.cpp < wide.diff` and `clang++ -std=c++20 -O3 -Wall -Wextra wide.cpp -o wide`. The [patch](wide.diff) uses the largest residue instead of representing $2^{64}$, with unsigned reduction and an extra table row. The reconstructed source was checked byte for byte before execution. No shift by 64. Check all output seeds later with unbounded integers.
+
+Use `timeout 1400 ./wide 61 64 1360 > wide.csv 2> wide.log` in a connected background process. Same compiler and architecture of the search. Cap 1 GB and 1,440 seconds. Retain completed widths and checkpoints even on a time stop. No search beyond this word size. Report an unfinished width as open.
