@@ -13,3 +13,15 @@
 ### Outcome 1
 
 Completed with exit 0 in about 4 seconds. Peak resident size 1720320 bytes. [All 36 rows](bands.csv) cover 10837926 strip starts and 17956862 integer starts. All four benchmark pairs agree. The only integer miss of the upper value among these rows is at 7. No tower starting point returned within its window, and the top interval had at most one strip point in every row. The lower and upper tests passed at every recorded depth. At 24 exactly two strip starts attain 20 and 4956 integer starts attain 11. Ties count starts, not orbits. No rows were discarded.
+
+## Run 2 · Registered before launch on 2027-01-01 Pacific
+
+**Purpose.** Check the 27 lift at every exponent 10 through 137 and independently verify all 4547 proposed repairs $2^{137}+27+i2^{117}$ for $0\le i\le4546$. Predict that 27 attains the ceiling through 136 then scores 59, and exactly three repairs score 60 with least index 2232. The unchanged lift at 137 and the census miss at 7 are adverse controls.
+
+**Stronger finite test of the same maximum.** Target all $8\le n\le4096$. Put $t_j=\lfloor\log_2(5^j)\rfloor$. For each $k\ge3$ with $t_k<4096$, test at $n=\max(8,t_k+1)$. Within the first $t_k$ digits prescribe one odd position at $t_j$ or $t_j+1$ for $0\le j<k$. Enumerate the first $\min(k,17)$ switches in binary reflected Gray order, fixing the rest at $t_j$. Stop at the first residue $r$ modulo $2^{t_k}$ with
+```math
+ r+2k/5 < 2^n \min_{1\le j\le k}(2^{t_j+1}/5^j-1).
+```
+Reconstruct that residue from the entire affine numerator and verify the start $2^n+r$ by ordinary forward iteration. A mask, depth and block count recover the exact witness. The review explains transfer to the same ceiling at subsequent exponents. Predict coverage from 17 onward. Early mask failures would be unsurprising because the phase bound is conservative. A miss is not a refutation and remains open unless covered by a different verified witness. An inconsistent reconstruction or count stops the run. Preserve adverse and null rows.
+
+**Execution.** Second bounded run, CPython 3.9.6, no dependencies. [witness.py](witness.py) revision `aa1182279be5`. Connected service, CPU and wall limit 240 seconds, memory budget 512 MiB with streaming enumeration. Use `ulimit -t 240` and `python3 -u witness.py >working_data/witness.log 2>&1` with a subprocess timeout as in run 1. Status by `tail working_data/witness.log`. Write `working_data/witness.csv` to retain here as `witness.csv`. Rows give test, band exponent, block count, number tried, witness mask or index, actual and target totals. A dash means inapplicable or no witness. All block rows and offset-27 counts are flushed on completion. The repair scan records each success and a terminal counter.
