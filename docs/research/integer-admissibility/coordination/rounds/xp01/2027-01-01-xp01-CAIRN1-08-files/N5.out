@@ -1,0 +1,18 @@
+bbar is the image of beta: False
+N(beta) = 2  N(bbar) = 2
+(bbar - 1)/beta coordinates: [ 0.  0. -0. -1.] integral: True
+place 0: |beta|=2.376078978289 |bbar|=2.376078978289
+place 1: |beta|=0.595187944212 |bbar|=0.595187944212
+zeta=(1, 0, 0, 0): |mu|_v = |beta|_v^2 at both places: True; (mu - 1)/beta integral: True
+zeta=(-1, 0, 0, 0): |mu|_v = |beta|_v^2 at both places: True; (mu - 1)/beta integral: True
+zeta=(0, 1, 0, 0): |mu|_v = |beta|_v^2 at both places: True; (mu - 1)/beta integral: True
+zeta=(0, -1, 0, 0): |mu|_v = |beta|_v^2 at both places: True; (mu - 1)/beta integral: True
+beta^2 = (2, 2, 1, -2)  tau*u = (2, 2, 1, -2)  equal: True  N(u) = 1
+a=0.865451640968 b=0.518878050688 a-b=0.346573590280 (log 2)/2=0.346573590280
+T place 0 sign +1: |mu|=1.414213562373 |alpha|^2=1.414213562373
+T place 0 sign -1: |mu|=1.414213562373 |alpha|^2=1.414213562373
+T place 1 sign +1: |mu|=1.414213562373 |alpha|^2=1.414213562373
+T place 1 sign -1: |mu|=1.414213562373 |alpha|^2=1.414213562373
+T place 0: (mu+ - 1)/alpha + alpha = 1.11e-16; (mu- - 1)/alpha - alpha^3 = 2.48e-16
+T place 1: (mu+ - 1)/alpha + alpha = 1.11e-16; (mu- - 1)/alpha - alpha^3 = 2.48e-16
+N(alpha) = 2
