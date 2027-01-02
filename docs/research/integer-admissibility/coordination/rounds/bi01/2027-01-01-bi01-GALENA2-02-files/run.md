@@ -54,3 +54,16 @@ clang++ -std=c++17 -O3 lower.cpp -o lower && timeout 300 ./lower > lower.log
 ```
 
 Prediction: both second columns pass. Compare the same $\gamma+2Q^2/(Q^2+W^2)$ to $2/5$ for each passing pair. I expect at least the larger box to suffice. As a separate check of the smaller box use $47/100$ in place of $2/5$, subject to the tangent estimate in the review giving a clock constant $\sqrt{9/2}<100/47$. These are strict rational comparisons. Failure at one threshold gives no conclusion at that threshold.
+
+### 3. Outcome
+
+Completed once with the variant above, registered at `92a2360f1165`. Both boxes reached their final layers. All invariants and both shell comparisons passed. The sign columns, counts of states and shell sizes repeated exactly. At scale $10^9$ the second minima were 500000000 at $(-10,-8192)$ and $(-13,-131072)$ respectively. In the following table $Q$ and $W$ use that scale. The last column is the rational comparison value $\gamma+2Q^2/(Q^2+W^2)$ rounded down per million.
+
+| $H$ | $10^9 Q$ | $10^9 W$ | millionths |
+|---:|---:|---:|---:|
+| 10 | 282320586 | 658510671 | 440533 |
+| 13 | 273012412 | 673432021 | 367307 |
+
+For exact reproduction with the displayed integers $u,v$ and $r=1000\gamma$, compare $r(u^2+v^2)+2000u^2$ to $400(u^2+v^2)$ or $470(u^2+v^2)$. The smaller box misses $2/5$ and passes $47/100$. The larger passes $2/5$ on its own. The review uses the larger for its primary conclusion.
+
+Three checks in this series. No additional searches. The tables and counts here are the retained evidence. Intermediate progress and executables are disposable.
