@@ -113,3 +113,9 @@ For the maximum, adding $s=-3$ to $s=0,1$ at $b=7$ left the benchmark unchanged 
 | 76 | 49 | 2115 | 2119 | 7 | -11 | 4 |
 
 So 11 strict failures for **both** high rules and one tie with an outside phase. The smallest positive margin in favor of the benchmark was one at 77 and 79. At 2048 it was 1,561,774 against 1,561,405. For full rows regenerate with the registered command. These are comparisons inside the specified family only, sufficient to certify a failure but insufficient to identify the absolute maximum or minimum.
+
+## Run 8 · preregistration · endpoint checks for the reviewer's deductions
+
+**Last bounded check.** Over all odd residues at $8\le j\le16$ compare internal changes at $x,3x,9x$ by bit strings. Test that the two-row sum is at most $n+\lfloor n/3\rfloor$, is attained at $x=1/9$, and has double changes only from interface 3 on and at spacing at least three. After omitting interface 1, predict that the minima over blocks of lengths 1, 2 and 3 are respectively 0, 1 and 3 at the seed 1. For each $8\le j\le1024$, $J=\lceil16j/25\rceil$, check the signed-window comparisons at shifts $-2,-1,1,2,3$ against 0 and the exact decomposition of $S_J$ into bottom pads, internal total and omitted high interfaces for seed 1. Test the two-row bound on the omitted interfaces for every row, including the final edge. Predict no violation. Stop and report any failure. This checks the new local deductions, without using C65, C72 or C74 as hypotheses.
+
+**Execution.** Python 3.12.16 standard library. Freeze [endpoints.py](endpoints.py), then `timeout 60 python3.12 -u endpoints.py > endpoints.log 2>&1` in this directory. One connected process, 90 seconds and 1 GB. Progress after every small width and every 128 large widths. Record counts and any failing case here. No raw log needed on success.
