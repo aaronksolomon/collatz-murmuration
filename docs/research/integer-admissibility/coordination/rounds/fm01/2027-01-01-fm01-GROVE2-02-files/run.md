@@ -74,3 +74,15 @@ Post-discovery follow-up to Run 6, with no further exhaustive claim outside the 
 **Predictions.** I expect no improvement over the signed minimum at 1 and at least one further failure of the high rule even with the extra phase. No assumption about how often either event occurs. The bottom two change columns alternate. For the direct sign check use the actual low pair. The search drops only the first interface, then adds its exact signed minimum or maximum. Record first witnesses and counts for both sides, preserving all rows. A control mismatch invalidates this test.
 
 **Execution.** Python 3.12.16 standard library. Freeze [overlap.py](overlap.py), then `timeout 150 python3.12 -u overlap.py > overlap.csv 2> overlap.log` in a connected background process after Run 5. One worker, 180 seconds and 1 GB. Flush per width. Stop on any failed check and keep partial evidence. Publish a compact tally and generative parameters, with all adverse cases indexed by width. No global inference of success from agreement in this subfamily.
+
+### Run 3 outcome · complete through the last width
+
+Registered 05ef6ce24a81, patch f3fd80d2cc88, [complete rows](wide.csv) 0d3fd6a78626. Exit zero, about eleven minutes. All 81,760 small checks, coverage counts and direct witness comparisons passed. Width 64 visited 29,774,570,357 nodes and scored 8 leaves. Strict bounds accounted for 4,611,686,018,427,387,896 further representatives. Together with the opposite signs that covers $2^{63}$ odd residues. The same accounting is in each CSV row.
+
+C74 survived. The high prediction **failed** at 63 and 64. The earlier search at 64 achieved the correct minimum of 669 but its best high score of 1,501 was short by one. At 63 and 64 the only maximizing seed is $1/189$ at the respective precision. Run 6 supplies an independent short check of the strict comparisons. Uniqueness uses the exhaustive program.
+
+### Run 4 outcome · complete
+
+Registered 982c00a51159, code 3524241a7ea5, [14 interval rows](checks.csv) 87dae63dcff1. Exit zero within one minute. All **182** listed extremal witnesses matched direct arbitrary-precision scores across widths 8–64. The special-class checks and all 81,760 stronger endpoint comparisons passed. In the C75 domain, additional maximizers outside its four classes occurred at 16, 17, 22 and 26 while a named maximizer was present. At 63 and 64 no named maximizer remained.
+
+For the two rational sequences, all 14,075,946 comparisons in the certified periodic range matched. Both total-error tests passed, and the share for $5/7$ exceeded one half at every tested size. The worst absolute deviation per row was between 0.774 and 0.775, at $5/7$ and $j=2048$. There were disagreements above the real cutoff but outside the certified range at every width. The two prediction numerators in the CSV have the common denominator in that row. The lower excess is twice the difference from half on $k\le\lfloor h\rfloor$. The mismatch count tests $k-1>h$ against the purely periodic pattern, using the clipped height. The first pair gives zero-based time and interface $k$ between bits $k-1,k$.
