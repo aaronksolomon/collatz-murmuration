@@ -25,3 +25,12 @@ Reading of the pairs group's sharper interval (GORGE2/01 run B, with A; CAIRN1/0
 **Command.** `python3 shellcheck.py`
 
 **Stop rule.** A failed evenness check or a wrong control voids the run. Any disagreement with `shell.csv` is reported as found.
+
+### Outcome, appended 19:22
+
+- **Run.** Started 19:16:51 and ended 19:19:27 Pacific, 156 s. Exit 0. No odd numerator.
+- **Control.** The start numerators are 556510300, 1240628012 and 350345299, as required.
+- **Comparison.** Lines 1 to 151 of [R7.out](R7.out) are identical to GORGE2/01's `shell.csv` (checked with `diff`). That covers every step line, port count, skip count, extreme price and witness, and all twelve `q` rows.
+- **Intersection.** $578071368\le 2^{31}q\le586152914$.
+- **Corners.** $1.1687767065\le E_{+1}N_-\le1.1960248842$. The floor and ceiling at $10^{-6}$ are 1168776 and 1196025.
+- **Use.** [CCR2/04](../2027-01-01-xp01-CCR2-04-rev.md) §1.
