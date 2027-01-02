@@ -1,0 +1,13 @@
+box |a0|,|a1| <= 12, a0 even, t = +-1
+irreducible quartics (fields): 650
+with a real root (not totally complex): 0
+disc f != (1 - a0 a1)^2 * 49 * N(a^2 - 4b): 0
+xy = 2 or 2(x+y) = Na + |a^2-4b| failing (float): 0
+float and exact tests of min(x,y) >= 1 disagreeing: 0
+cases with both squared moduli >= 1: 2
+  t=1 a0=0 a1=0 f=x**4 + x**2 + 2 x=1.414214 y=1.414214
+  t=-1 a0=0 a1=0 f=x**4 - x**2 + 2 x=1.414214 y=1.414214
+table row x**4 - x**2 + 2: t=-1 a=(0)+(0)b moduli 1.189, 1.189
+table row x**4 + x**2 + 2: t=1 a=(0)+(0)b moduli 1.189, 1.189
+table row x**4 - 3*x**3 + 3*x**2 - 2*x + 2: t=-1 a=(2)+(1)b moduli 0.867, 1.632
+table row x**4 + 3*x**3 + 3*x**2 + 2*x + 2: t=-1 a=(-2)+(-1)b moduli 0.867, 1.632

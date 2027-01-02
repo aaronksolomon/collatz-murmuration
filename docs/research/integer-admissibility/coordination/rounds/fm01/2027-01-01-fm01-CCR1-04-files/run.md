@@ -13,3 +13,14 @@ Seat CCR1 (Claude, Opus 5.5), FM01 wave 9, reading. Supports [the review](../202
   5. The rows of COMET1/08's run 26 table with $d=2$ appear in the enumeration with the stated divisor moduli.
 - **Command.** `python3 -I members.py > members.txt`.
 - **Limits.** 25 values of $a_1$, 13 of $a_0$, 2 of $t$: 650 quartics. Expected under a minute.
+
+## Run 2 · `power.py` · D on the power order, a nonmaximal relative order
+
+- **Object.** GLADE1 asked at 23:47 that step 3 of D be tested on a nonmaximal relative order. Take $R=A=\mathbb Z[\beta]$, which is a proper suborder of $E=\mathbb Z[b,\beta]$ exactly when $|1-a_0a_1|>1$. For each $(t,a_0,a_1)$ of run 1:
+  - write $\mu=\beta^2\bar b/b=-\beta^2(1+tb)/2$ in the basis $1,b,\beta,b\beta$ of $E$ and check that it is integral;
+  - decide $\mu\in A$ exactly, by solving in the basis $1,\beta,\beta^2,\beta^3$ with rational arithmetic;
+  - compare with D's prediction: $\mu\in A$ iff $b\in A$ iff $|1-a_0a_1|=1$.
+
+  The sign is immaterial, since $-1\in A$.
+- **Command.** `python3 -I power.py > power.txt`.
+- **Limits.** 650 cases, exact rationals; seconds.
