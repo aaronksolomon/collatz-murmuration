@@ -58,3 +58,5 @@ $f(X)=(X^2-sX)^2+T(X^2-sX)+2$ at $(s,T)=(1,5),(-1,7)$ with $\beta=X$ and $\mu=\p
 ```sh
 timeout 60 node controls.js > controls.csv
 ```
+
+**Outcome.** [All rows](controls.csv) complete, normal exit. The only rows with 16 matches at depth four are $(s,T,\mathrm{sign},q)=(1,5,+,1),(1,5,-,15),(-1,7,+,9),(-1,7,-,7)$. The final row lists the twelve surviving $t$. Exactly $2,6,10,14$ fail. Both forecasts pass. Thus the local maximum from A is attained after a shared prefix, and the other odd residue classes require a different statement.
