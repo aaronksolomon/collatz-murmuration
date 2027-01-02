@@ -1,0 +1,11 @@
+B=4 phi=54 Delta1=1.852e-02 Delta2=1.019e-01 at lag,pattern=(9, True, True) Delta3=1.343e-01 at (4, 6, False, False, False)  3^-B=1.235e-02
+B=5 phi=162 Delta1=6.173e-03 Delta2=4.012e-02 at lag,pattern=(11, False, False) Delta3=7.562e-02 at (5, 20, False, True, False)  3^-B=4.115e-03
+B=6 phi=486 Delta1=2.058e-03 Delta2=5.041e-02 at lag,pattern=(23, False, False) Delta3=1.013e-01 at (2, 23, False, False, False)  3^-B=1.372e-03
+B=7 phi=1458 Delta1=6.859e-04 Delta2=1.818e-02 at lag,pattern=(23, False, False) Delta3=4.784e-02 at (2, 23, True, False, False)  3^-B=4.572e-04
+B=8 phi=4374 Delta1=2.286e-04 Delta2=6.973e-03 at lag,pattern=(15, False, False) Delta3=2.086e-02 at (22, 32, True, True, True)  3^-B=1.524e-04
+B=9 phi=13122 Delta1=7.621e-05 Delta2=2.324e-03 at lag,pattern=(15, False, False) Delta3=1.191e-02 at (22, 32, False, False, True)  3^-B=5.081e-05
+B=10 phi=39366 Delta1=2.540e-05 Delta2=5.462e-04 at lag,pattern=(26, True, True) Delta3=1.170e-02 at (13, 38, False, True, False)  3^-B=1.694e-05
+B=11 phi=118098 Delta1=8.468e-06 Delta2=5.038e-04 at lag,pattern=(41, True, True) Delta3=4.232e-03 at (16, 28, True, True, True)  3^-B=5.645e-06
+B=12 phi=354294 Delta1=2.823e-06 Delta2=1.679e-04 at lag,pattern=(41, True, True)  3^-B=1.882e-06
+B=13 phi=1062882 Delta1=9.408e-07 Delta2=1.741e-05 at lag,pattern=(41, False, False)  3^-B=6.272e-07
+exit 0

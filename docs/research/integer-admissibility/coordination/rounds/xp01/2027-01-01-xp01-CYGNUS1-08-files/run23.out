@@ -1,0 +1,58 @@
+Part A: binary, seed 1, orbit of 3 modulo 2^j
+  j=8 J=6 ET_exact=True VarT=3.0938 V0=5.9053 ratio=0.52389 diff=-2.8116 diff/(J log^4 2J)=-0.01229
+  j=8 J=8 ET_exact=True VarT=3.1250 V0=7.6561 ratio=0.40817 diff=-4.5311 diff/(J log^4 2J)=-0.00958
+  j=8 J=16 ET_exact=True VarT=4.8125 V0=14.6562 ratio=0.32836 diff=-9.8437 diff/(J log^4 2J)=-0.00426
+  j=9 J=6 ET_exact=True VarT=3.8594 V0=6.7490 ratio=0.57185 diff=-2.8896 diff/(J log^4 2J)=-0.01263
+  j=9 J=9 ET_exact=True VarT=4.5938 V0=9.7500 ratio=0.47115 diff=-5.1563 diff/(J log^4 2J)=-0.00821
+  j=9 J=18 ET_exact=True VarT=8.0469 V0=18.7500 ratio=0.42917 diff=-10.7031 diff/(J log^4 2J)=-0.00361
+  j=10 J=7 ET_exact=True VarT=5.0469 V0=8.7191 ratio=0.57883 diff=-3.6723 diff/(J log^4 2J)=-0.01082
+  j=10 J=10 ET_exact=True VarT=6.4766 V0=12.0937 ratio=0.53553 diff=-5.6172 diff/(J log^4 2J)=-0.00697
+  j=10 J=20 ET_exact=True VarT=11.5000 V0=23.3437 ratio=0.49264 diff=-11.8437 diff/(J log^4 2J)=-0.00320
+  j=11 J=8 ET_exact=True VarT=6.2656 V0=10.9374 ratio=0.57286 diff=-4.6717 diff/(J log^4 2J)=-0.00988
+  j=11 J=11 ET_exact=True VarT=7.9141 V0=14.6875 ratio=0.53883 diff=-6.7734 diff/(J log^4 2J)=-0.00675
+  j=11 J=22 ET_exact=True VarT=14.9258 V0=28.4375 ratio=0.52486 diff=-13.5117 diff/(J log^4 2J)=-0.00299
+  j=12 J=8 ET_exact=True VarT=7.3750 V0=12.0311 ratio=0.61300 diff=-4.6561 diff/(J log^4 2J)=-0.00985
+  j=12 J=12 ET_exact=True VarT=10.3438 V0=17.5312 ratio=0.59002 diff=-7.1875 diff/(J log^4 2J)=-0.00587
+  j=12 J=24 ET_exact=True VarT=18.9336 V0=34.0312 ratio=0.55636 diff=-15.0977 diff/(J log^4 2J)=-0.00280
+  j=13 J=9 ET_exact=True VarT=9.5176 V0=14.6251 ratio=0.65077 diff=-5.1075 diff/(J log^4 2J)=-0.00813
+  j=13 J=13 ET_exact=True VarT=12.9434 V0=20.6250 ratio=0.62756 diff=-7.6816 diff/(J log^4 2J)=-0.00524
+  j=13 J=26 ET_exact=True VarT=24.1260 V0=40.1250 ratio=0.60127 diff=-15.9990 diff/(J log^4 2J)=-0.00252
+  j=14 J=9 ET_exact=True VarT=10.7383 V0=15.8438 ratio=0.67776 diff=-5.1055 diff/(J log^4 2J)=-0.00813
+  j=14 J=14 ET_exact=True VarT=15.9497 V0=23.9687 ratio=0.66544 diff=-8.0190 diff/(J log^4 2J)=-0.00465
+  j=14 J=28 ET_exact=True VarT=28.6514 V0=46.7187 ratio=0.61327 diff=-18.0674 diff/(J log^4 2J)=-0.00246
+  j=15 J=10 ET_exact=True VarT=13.2029 V0=18.8125 ratio=0.70182 diff=-5.6096 diff/(J log^4 2J)=-0.00696
+  j=15 J=15 ET_exact=True VarT=18.6450 V0=27.5625 ratio=0.67646 diff=-8.9175 diff/(J log^4 2J)=-0.00444
+  j=15 J=30 ET_exact=True VarT=34.0427 V0=53.8125 ratio=0.63262 diff=-19.7698 diff/(J log^4 2J)=-0.00235
+  j=16 J=11 ET_exact=True VarT=15.3196 V0=22.0313 ratio=0.69536 diff=-6.7117 diff/(J log^4 2J)=-0.00668
+  j=16 J=16 ET_exact=True VarT=21.3486 V0=31.4062 ratio=0.67976 diff=-10.0576 diff/(J log^4 2J)=-0.00436
+  j=16 J=32 ET_exact=True VarT=38.7925 V0=61.4062 ratio=0.63174 diff=-22.6138 diff/(J log^4 2J)=-0.00236
+  j=17 J=11 ET_exact=True VarT=16.7892 V0=23.5000 ratio=0.71443 diff=-6.7108 diff/(J log^4 2J)=-0.00668
+  j=17 J=17 ET_exact=True VarT=25.3130 V0=35.5000 ratio=0.71304 diff=-10.1870 diff/(J log^4 2J)=-0.00388
+  j=17 J=34 ET_exact=True VarT=46.2435 V0=69.5000 ratio=0.66537 diff=-23.2565 diff/(J log^4 2J)=-0.00216
+  j=18 J=12 ET_exact=True VarT=19.9308 V0=27.0937 ratio=0.73563 diff=-7.1629 diff/(J log^4 2J)=-0.00585
+  j=18 J=18 ET_exact=True VarT=29.3415 V0=39.8437 ratio=0.73641 diff=-10.5023 diff/(J log^4 2J)=-0.00354
+  j=18 J=36 ET_exact=True VarT=53.0076 V0=78.0938 ratio=0.67877 diff=-25.0861 diff/(J log^4 2J)=-0.00208
+  j=19 J=13 ET_exact=True VarT=23.2593 V0=30.9375 ratio=0.75181 diff=-7.6782 diff/(J log^4 2J)=-0.00524
+  j=19 J=19 ET_exact=True VarT=33.0022 V0=44.4375 ratio=0.74267 diff=-11.4353 diff/(J log^4 2J)=-0.00344
+  j=19 J=38 ET_exact=True VarT=60.6581 V0=87.1875 ratio=0.69572 diff=-26.5294 diff/(J log^4 2J)=-0.00198
+  j=20 J=13 ET_exact=True VarT=24.9779 V0=32.6563 ratio=0.76487 diff=-7.6783 diff/(J log^4 2J)=-0.00524
+  j=20 J=20 ET_exact=True VarT=37.1047 V0=49.2812 ratio=0.75292 diff=-12.1766 diff/(J log^4 2J)=-0.00329
+  j=20 J=40 ET_exact=True VarT=67.8465 V0=96.7812 ratio=0.70103 diff=-28.9348 diff/(J log^4 2J)=-0.00196
+Part B: ternary single level, S = sum_{t<J} f(2^t X / 3^j), X uniform on units mod 3^j
+  j=6 J=6 E S=-1.235e-02 VarS=1.47721 J/4=1.5 ratio=0.984809
+  j=6 J=24 E S=-4.938e-02 VarS=6.45024 J/4=6.0 ratio=1.075039
+  j=7 J=7 E S=+4.801e-03 VarS=1.75066 J/4=1.75 ratio=1.000379
+  j=7 J=28 E S=+1.920e-02 VarS=6.83639 J/4=7.0 ratio=0.976628
+  j=8 J=8 E S=-1.829e-03 VarS=2.01554 J/4=2.0 ratio=1.007772
+  j=8 J=32 E S=-7.316e-03 VarS=8.48280 J/4=8.0 ratio=1.060350
+  j=9 J=9 E S=+6.859e-04 VarS=2.24665 J/4=2.25 ratio=0.998510
+  j=9 J=36 E S=+2.743e-03 VarS=8.84041 J/4=9.0 ratio=0.982268
+  j=10 J=10 E S=-2.540e-04 VarS=2.50089 J/4=2.5 ratio=1.000356
+  j=10 J=40 E S=-1.016e-03 VarS=10.01870 J/4=10.0 ratio=1.001870
+  j=11 J=11 E S=+9.314e-05 VarS=2.74959 J/4=2.75 ratio=0.999849
+  j=11 J=44 E S=+3.726e-04 VarS=11.02447 J/4=11.0 ratio=1.002225
+  j=12 J=12 E S=-3.387e-05 VarS=2.99951 J/4=3.0 ratio=0.999836
+  j=12 J=48 E S=-1.355e-04 VarS=11.99062 J/4=12.0 ratio=0.999218
+  j=13 J=13 E S=+1.223e-05 VarS=3.25000 J/4=3.25 ratio=0.999999
+  j=13 J=52 E S=+4.892e-05 VarS=12.99802 J/4=13.0 ratio=0.999848
+exit 0
