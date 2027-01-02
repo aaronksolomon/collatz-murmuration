@@ -13,3 +13,5 @@ Independent reading of GLADE1/02 I and I′ and COMET1/08 (iv), wave 9. See the 
 ```sh
 timeout 60 python3 lifts.py > lifts.csv
 ```
+
+**Outcome.** Exit status 0, all eight rows and all checks complete. [Results](lifts.csv). For $q=3,5,11,13$ the maximum is 12, attained at eight graphs per row when the local coefficients vary. For the same initial integer (identity graph) it is 8. In the other four rows the maximum is 16. For instance the four-digit graph $w=5y$ at $q=3,m=7,b=1$ achieves 12. It need not be a prefix of a global critical system. The control $q=m=7,b=1$ on the identity graph matches all sixteen. Both predictions hold.
