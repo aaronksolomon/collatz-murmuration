@@ -45,3 +45,16 @@ timeout 60 node cross.js > cross.csv
 ```
 
 **Outcome.** [C output](cross.csv) finished with `done`. Each `inverse` row gives $q$, counts at $0,2,\ldots,16$ and the identity-graph maximum. All eight rows agree with A. All three nonempty divisor rows and all eight norm pairs agree with B. All 100 printed word rows agree between B and C, including the 12 ramified rows. No excesses or failed checks. In particular at $q=3$ and multiplier $1+\tau$, the two signs of the divisor give 144 and 196 at depth 80, as in GLADE1/02. These are checks by two implementations in this review. They do not count as two independent readers.
+
+## D · Are the boundary cases realized?
+
+**Before execution.** [controls.js](controls.js) iterates in the integral power basis modulo
+$f(X)=(X^2-sX)^2+T(X^2-sX)+2$ at $(s,T)=(1,5),(-1,7)$ with $\beta=X$ and $\mu=\pm(s-X)^2$. For each odd $q=1,3,\ldots,15$, directly compare branch words on positive inputs from 1 to $2^r$ at each $r=1,2,3,4$. Also use $f=X^2+X+2$ with $\beta=-\tau,\mu=1-\beta,q=3$ to test the four digits after an initial even digit on $2t$, $1\le t\le16$. Divide in the power basis by subtracting the constant coefficient times $f/2$ and shifting.
+
+**Decision.** Predict full agreement through four digits exactly at $q\equiv\pm(s-2)^2\bmod16$ with the sign of the multiplier. Thus each excluded class has a genuine critical example. Predict exactly 12 of the 16 even lifts match through digit five. Keep any discrepancy. Discard on arithmetic failure, abnormal exit or missing record.
+
+**Limits.** As in C, local V8, BigInt products and checked exact small integers, direct call to `controls()`, one pass of 32 parameter rows plus one cylinder, 60 seconds, 8 GB ceiling. Reproduce with
+
+```sh
+timeout 60 node controls.js > controls.csv
+```
