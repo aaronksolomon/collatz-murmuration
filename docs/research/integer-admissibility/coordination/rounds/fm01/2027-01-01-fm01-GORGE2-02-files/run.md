@@ -15,3 +15,17 @@ timeout 60 python3 lifts.py > lifts.csv
 ```
 
 **Outcome.** Exit status 0, all eight rows and all checks complete. [Results](lifts.csv). For $q=3,5,11,13$ the maximum is 12, attained at eight graphs per row when the local coefficients vary. For the same initial integer (identity graph) it is 8. In the other four rows the maximum is 16. For instance the four-digit graph $w=5y$ at $q=3,m=7,b=1$ achieves 12. It need not be a prefix of a global critical system. The control $q=m=7,b=1$ on the identity graph matches all sixteen. Both predictions hold.
+
+## B · Norm forms and common integer starts
+
+**Before execution.** [orders.py](orders.py) enumerates all imaginary quadratic order discriminants $-d$ for $3\le d\le400$. Write $t=d\bmod2$ and take the basis $1,\omega$ with trace $t$, norm $(d+t^2)/4$. Solve $(2a+tb)^2+db^2=4h$ exactly at $h=2,4$. For each divisor and multiplier test $(\mu-1)\bar\beta\in 2R$. Pair records give $d$ and the two coordinates of each in this order.
+
+Independently iterate in $\mathbb Z[\tau]$ for each divisor sign on $\tau$ and each multiplier sign on $1+\tau$. Compare both $q=3,5$ from the same integer using $+1$, through 80 digits. The control with sign fields $0,0$ uses $\mathbb Z[\alpha]$, $\alpha^2=\tau$, divisor $\alpha$, multiplier $1-\tau$ through 12 digits. In both rings keep the two lifts of every surviving seed and recompute words from the seed in integral coordinates. Compare with a scan of every residue at each length through 12. Residue zero represents $2^r$ for prefix counts.
+
+**Decision.** Compare the order census with CYGNUS1/07 23:40 (eight pairs, all at 7) and the two $q=3$ positive multiplier counts at depth 80 with GLADE1/02 23:54 (144 and 196 in divisor order $+,-$). Predict at most $4F_{r-1}$ matching residues for $r\ge2$ with $F_0=0,F_1=1$. Report any excess or discrepancy. Discard on failed internal checks, exceeding 20000 survivors per system at a depth, missing final marker or abnormal exit.
+
+**Limits.** Same environment and 8 GB ceiling as A, single process, 120 seconds, no inputs. Checkpoints on finding norm-two divisors and at the printed word lengths.
+
+```sh
+timeout 120 python3 orders.py > orders.csv
+```
