@@ -306,3 +306,10 @@ Short exact checks of identities, each under ten seconds, recorded here because 
   3. $\operatorname{Cov}-LK$, $\operatorname{Var}-LK$ and $ES_L-H(0)$ stay bounded and settle, on complete and incomplete ranges alike. The odd-word variance is 1 at $L=3$ and $(L-1)/4$ from $L=4$.
   4. $P_3f=-f/3$ exactly; $\langle f,f(3x)\rangle=-1/12$; $\operatorname{Var}-B/8$ and the cross covariance are bounded.
 - **Command.** `python3 run30.py > run30.out`. **Limits.** 30 minutes, 8 GB. Run 30 (first of wave 8).
+
+**Run 30 result (2027-01-01).** Every prediction held.
+1. $\int g^2=5/4$, $\int g(x)g(3x)\,dx=7/12$, ratio exactly $7/15$; the series gives 0.466668.
+2. $g$ real to $4\cdot10^{-15}$; $\hat g(m)=\phi(m)/m$ on odd $m$ to $10^{-15}$, even coefficients 0; $R(3)=0.463175$ against $0.463176$; $R(9)=1/9$.
+3. Complete ranges, $L=6$ to 20. $\operatorname{Cov}(1,3)-LK$ settles at 0.8958 for the statistic with $H\ne0$ ($H(0)=1/4$) and at $0.3889=7/18$ for changes; at lag $(1,9)$, 0.9699 and $0.5926=16/27$. $\operatorname{Var}-LK(1,1)$ is constant, $1/16$ and $0$. $ES_L-H(0)=0$ exactly. On $[0,X)$, $X=\lfloor0.7\cdot2^{L+1}\rfloor$, the remainders also settle (0.955 and 0.371) but to different constants. Odd words: variance 1 at $L=3$, then $(L-1)/4$.
+4. $P_3f=-f/3$ exactly on the grid; $\langle f,f(3x)\rangle=-1/12$; $\operatorname{Var}-B/8\to0.0781$ and the cross covariance $\to0.1406$ for $B\le13$, both bounded.
+Output [run30.out](run30.out). Wave 8 used one run.
